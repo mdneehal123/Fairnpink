@@ -94,7 +94,7 @@ ARTICLES = [
         <p>Skin usually feels softer within the first week. Judge the look of tone and spots after four to eight weeks. See <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long glutathione cream takes to work</a>.</p>'''),
     ('fair-n-pink-cream-side-effects', 'Fair N Pink cream side effects and safety',
      'Fair N Pink Cream Side Effects: Is It Safe to Use?',
-     'Fair N Pink cream side effects: normal tingling vs a reaction, who should ask a doctor first, a 24-hour patch test, using other actives and what to do.',
+     'Fair N Pink cream side effects: normal tingling vs a reaction, why it is not a steroid cream, seasons and waxing, a 24-hour patch test and what to do.',
      'Safety', 'Who should be careful, how to patch test and what to do if skin reacts.', '''
         <p>Most people use Fair N Pink Advance Radiance Cream without problems, but some feel mild tingling, warmth or redness in the first few days, and its fragrance can bother sensitive skin. Patch test for 24 hours before your first use, and stop if your skin reacts.</p>
         <h2>Possible reactions</h2>
@@ -127,7 +127,23 @@ ARTICLES = [
         <h2>Everyday precautions</h2>
         <p>Keep the cream away from your eyes and from broken skin. Use sunscreen every morning. Store the jar closed, in a cool and dry place, and do not use a jar that arrived with a broken seal.</p>
         <p>This cream is a cosmetic and is not meant to treat any medical condition.</p>
+        <h2>Why "fairness cream" side effects stories are a different thing</h2>
+        <p>Many reports about cream side effects in India are about unlabelled "whitening" or "fairness" creams that turned out to contain steroids, mercury or hydroquinone. Those can thin or damage skin. Fair N Pink Advance Radiance Cream contains no steroids, mercury, hydroquinone or parabens, and its key actives are glutathione, niacinamide and alpha arbutin. Its real risks are the ordinary ones of any cosmetic: irritation, a fragrance reaction, or an allergy you did not know you had.</p>
+        <h2>Side effects by season and situation</h2>
+        <div class="tbl"><table>
+          <thead><tr><th>Situation</th><th>What can happen</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Hot, sweaty summer days</td><td>Stinging when sweat mixes with the cream</td><td>Use a thin layer and keep the thicker use for night</td></tr>
+            <tr><td>Dry winter air</td><td>Tightness or a tingle on dry patches</td><td>Add a plain moisturiser on top (<a href="/journal/glutathione-cream-in-winter/">winter tips</a>)</td></tr>
+            <tr><td>After waxing, threading, shaving or bleach</td><td>Burning on freshly waxed, shaved or bleached skin</td><td>Wait 24 to 48 hours (<a href="/journal/face-cream-after-facial-threading-waxing/">after threading or waxing</a>)</td></tr>
+            <tr><td>Acne-prone skin</td><td>Clogged feeling if you use too much</td><td>Pea-sized amount only; see a doctor for painful acne</td></tr>
+          </tbody>
+        </table></div>
         <h2>FAQ</h2>
+        <h3>Can Fair N Pink cream cause pimples?</h3>
+        <p>Any cream can feel heavy on acne-prone skin if you use too much. Keep to a pea-sized amount, wash gently, and see a doctor if pimples are painful or keep coming.</p>
+        <h3>Can I use it after waxing or threading?</h3>
+        <p>Wait 24 to 48 hours, until the skin is calm. Apply it only to skin that is not red, broken or stinging.</p>
         <h3>Does Fair N Pink cream contain steroids or mercury?</h3>
         <p>No. It contains no steroids, mercury, hydroquinone or parabens. The full ingredient list is printed on every box; see <a href="/ingredients/">ingredients</a>.</p>
         <h3>Will my skin get darker if I stop using it?</h3>
@@ -144,6 +160,7 @@ ARTICLES = [
         <p>Glutathione is an antioxidant that the body makes on its own from three amino acids. In skincare it appears in creams made for brighter-looking skin, and it is a common ingredient in face creams sold in India.</p>
         <h2>What a glutathione cream is used for</h2>
         <p>People use glutathione creams to help dull, tired-looking skin look brighter and more even. In most creams it is paired with other ingredients. In <a href="/">Fair N Pink Advance Radiance Cream</a> it sits alongside niacinamide and alpha arbutin.</p>
+        <p>Wondering what to pay? See <a href="/journal/glutathione-cream-price-in-india/">glutathione cream price in India</a>, with price per gram and what drives the cost.</p>
         <h2>What it cannot do</h2>
         <p>A cream works on the surface of the skin. It cannot change your natural skin tone, and claims of dramatic change in a few days are not realistic. Research on glutathione applied to the skin is still limited compared with older ingredients such as niacinamide, so treat it as one part of a routine and not a miracle.</p>
         <h2>How to use a glutathione cream</h2>
@@ -183,7 +200,7 @@ ARTICLES = [
         <p>If dark patches appeared suddenly, are spreading, or have not changed after two to three months of careful use with sunscreen, see a dermatologist. Conditions such as melasma need a doctor's advice, not a stronger cosmetic.</p>'''),
     ('how-to-reduce-dark-spots-on-face', 'How to reduce dark spots on the face: a simple routine',
      'How to Reduce Dark Spots on Face: A Daily Routine for India',
-     'How to help dark spots on the face look lighter: what causes them on Indian skin, a morning and night routine, home remedies to skip and when to see a doctor.',
+     'How to reduce dark spots on face in India: types of spots, a morning and night routine, which home remedies are safe, what to avoid and when to see a doctor.',
      'Skin care', 'Four habits that matter more than any single product.', '''
         <p>To help dark spots on the face look lighter, wear sunscreen every morning, wash gently, use a cream with ingredients such as niacinamide and alpha arbutin twice a day, and stop picking or scrubbing. Dark spots usually come from sun exposure, old pimples or irritation; they fade slowly, and they fade faster when you stop the things that caused them.</p>
         <h2>What causes dark spots on Indian skin?</h2>
@@ -197,7 +214,7 @@ ARTICLES = [
         <p>This is the step that decides everything else. Sunlight darkens existing spots and creates new ones. Use a broad-spectrum sunscreen every morning, including on cloudy days, and reapply if you are outdoors for long.</p>
         <h2>2. A gentle cleanser</h2>
         <p>Wash your face morning and night with a mild cleanser. Scrubbing hard or using harsh soaps irritates the skin, and irritated skin often leaves darker marks behind.</p>
-        <h2>3. A cream with proven ingredients</h2>
+        <h2>3. A cream with well-studied ingredients</h2>
         <p>Look for niacinamide and alpha arbutin, which are used to help skin look more even and to reduce the look of dark spots. <a href="/">Fair N Pink Advance Radiance Cream</a> contains both, with glutathione. Apply a pea-sized amount twice a day.</p>
         <h2>4. Hands off</h2>
         <p>Do not pick or squeeze pimples. Picking is a common cause of the marks left after acne. Read more in <a href="/journal/glutathione-cream-for-pimple-marks/">dark marks after pimples</a>.</p>
@@ -220,7 +237,29 @@ ARTICLES = [
           <li>Home remedies such as lemon juice, which can irritate skin and make marks darker</li>
         </ul>
         <p>If spots are spreading, changing shape or appeared suddenly, see a dermatologist.</p>
+        <h2>Types of dark spots and what usually helps</h2>
+        <div class="tbl"><table>
+          <thead><tr><th>Type</th><th>Looks like</th><th>What usually helps</th></tr></thead>
+          <tbody>
+            <tr><td>Sun spots and tan</td><td>Brown spots or an even darkening on the cheeks, nose and forehead</td><td>Daily sunscreen, a cap or umbrella, and a cream with niacinamide or alpha arbutin</td></tr>
+            <tr><td>Pimple marks</td><td>Flat brown or dark marks where pimples were</td><td>Hands off, gentle care, sunscreen and patience; see <a href="/journal/glutathione-cream-for-pimple-marks/">pimple marks</a></td></tr>
+            <tr><td>Freckles</td><td>Small, even spots that darken in summer</td><td>Sunscreen keeps them lighter; they often do not go away</td></tr>
+            <tr><td>Melasma</td><td>Larger patches on both cheeks, forehead or upper lip</td><td>A dermatologist, plus strict sun protection</td></tr>
+          </tbody>
+        </table></div>
+        <h2>Home remedies: what is safe and what is not</h2>
+        <ul>
+          <li><b>Usually safe:</b> plain aloe vera gel, rose water as a toner, or a simple moisturiser, as long as they do not sting. They help skin feel comfortable; they do not fade spots on their own.</li>
+          <li><b>Skip:</b> lemon juice, toothpaste, baking soda, raw garlic and strong scrubs. They can irritate skin and leave marks darker.</li>
+          <li><b>Never:</b> unlabelled creams from a market stall or creams with steroids unless a doctor prescribes them.</li>
+        </ul>
+        <h2>When a dermatologist can do more</h2>
+        <p>If spots are deep, have been there for years, or are melasma, a dermatologist can check what kind they are and suggest options that are not available as cosmetics. Go sooner if a spot is new, growing, changing colour, itching or bleeding.</p>
         <h2>FAQ</h2>
+        <h3>Can home remedies remove dark spots?</h3>
+        <p>No home remedy reliably fades dark spots. Gentle ones such as aloe vera are fine for comfort, but lemon juice and scrubs can irritate skin and make marks darker. Daily sunscreen does more than any remedy.</p>
+        <h3>What is the difference between dark spots and melasma?</h3>
+        <p>Dark spots are usually small and come from sun or old pimples. Melasma is larger, patchy and linked to hormones and sun, often on both cheeks. Melasma needs a dermatologist.</p>
         <h3>Can dark spots be removed permanently?</h3>
         <p>No cream can promise that. Many spots look lighter over weeks with daily sunscreen and a good routine, but new sun exposure can darken them again, so sunscreen stays part of the routine.</p>
         <h3>Are home remedies like lemon or toothpaste safe for dark spots?</h3>
@@ -331,14 +370,14 @@ ARTICLES = [
         <p>Yes. It is made for every skin tone. On any tone, the aim is a brighter, more even look, not a lighter skin colour.</p>'''),
     ('how-long-does-glutathione-cream-take-to-work', 'How long does glutathione cream take to work?',
      'How Long Does Glutathione Cream Take to Work? Week by Week',
-     'How long glutathione cream takes to work on the face: what to expect in weeks 1, 4 and 8, how to track it honestly, what slows it and when to see a doctor.',
+     'How long glutathione cream takes to work on the face: weeks 1, 4 and 8, timelines for tan, pimple marks and dark areas, seasons, and when to see a doctor.',
      'Results', 'A realistic week-by-week guide, and what slows results down.', '''
         <p>Give a glutathione cream <b>four to eight weeks</b> of regular use before you judge it. Skin renews itself roughly once a month, so nothing applied to the surface can show a real change in a few days.</p>
         <h2>Week by week</h2>
         <ul>
           <li><b>Week 1:</b> skin usually feels softer and better moisturised. That is the cream base at work, not a change in tone.</li>
           <li><b>Weeks 2 to 3:</b> skin may start to look fresher, especially if you are also using sunscreen daily.</li>
-          <li><b>Week 4:</b> the first fair check. Compare with a photo from day one, taken in the same daylight.</li>
+          <li><b>Week 4:</b> the first honest check. Compare with a photo from day one, taken in the same daylight.</li>
           <li><b>Week 8:</b> dark spots and marks take the longest. Some fade, some do not.</li>
         </ul>
         <h2>What slows results down</h2>
@@ -359,7 +398,24 @@ ARTICLES = [
         <p>No. A pea-sized amount twice a day is enough. More cream only finishes the jar sooner.</p>
         <h2>What if nothing changes?</h2>
         <p>Results differ from person to person, and a cosmetic cannot change your natural skin tone. If dark patches have not changed after two to three months of careful use with sunscreen, see a dermatologist. See also <a href="/how-to-use/">how to use Fair N Pink cream</a> and our <a href="/journal/how-to-reduce-dark-spots-on-face/">daily routine for dark spots</a>.</p>
+        <h2>How long for each concern</h2>
+        <div class="tbl"><table>
+          <thead><tr><th>Concern</th><th>First change, if any</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Dull, tired-looking skin</td><td>Often within the first few weeks</td><td>Mostly from better moisture and daily care</td></tr>
+            <tr><td>Recent sun tan</td><td>Around 4 to 8 weeks</td><td>Only with sunscreen every morning (<a href="/journal/glutathione-cream-for-sun-tan/">sun tan guide</a>)</td></tr>
+            <tr><td>Pimple marks</td><td>8 weeks or more</td><td>Older and deeper marks take longer (<a href="/journal/glutathione-cream-for-pimple-marks/">pimple marks</a>)</td></tr>
+            <tr><td>Dark neck, knuckles or upper lip</td><td>Slow, and may not change much</td><td>Friction, hormones or hair removal often play a part</td></tr>
+            <tr><td>Melasma</td><td>Not a cream-only problem</td><td>See a dermatologist</td></tr>
+          </tbody>
+        </table></div>
+        <h2>Why results differ in summer and winter</h2>
+        <p>Indian summers bring strong sun almost every day, so new tan can replace what is fading and progress looks slow. In milder months, or if you are mostly indoors, the same routine can look like it is working faster. Judge your results over the same season, and keep sunscreen going all year.</p>
         <h2>FAQ</h2>
+        <h3>How long does glutathione cream take to work on tan?</h3>
+        <p>Recent tan may start to look lighter in about four to eight weeks of twice-daily use, but only if you wear sunscreen every morning. Without it, new tan keeps coming back.</p>
+        <h3>Why is my glutathione cream not working after a month?</h3>
+        <p>One month is early. Check that you are using it twice a day, wearing sunscreen every morning and comparing photos in the same light. Give it eight weeks before deciding.</p>
         <h3>When will I see results from glutathione cream?</h3>
         <p>Skin often feels softer in the first week. Give it four to eight weeks of twice-daily use with sunscreen before you judge any change in brightness or dark spots; results differ from person to person.</p>
         <h3>Should I use it morning and night?</h3>
@@ -373,6 +429,7 @@ ARTICLES = [
         <p>Yes. A glutathione face cream is a cosmetic made for daily use, and regular use is what gives it a chance to work. Most people apply it twice a day.</p>
         <h2>Morning or night?</h2>
         <p>Both, if your skin is comfortable with it. If you want to use it only once a day, choose night. Your skin is clean, the cream stays on for hours and there is no sun, sweat or makeup in the way.</p>
+        <p>Daily use is safer with a well-labelled cream. See <a href="/journal/best-glutathione-cream-in-india/">how to choose a glutathione cream</a>.</p>
         <h2>If you use it in the morning</h2>
         <p>Always put sunscreen on top. A brightening cream without sunscreen is undone by the sun the same day.</p>
         <h2>A simple daily routine</h2>
@@ -393,6 +450,7 @@ ARTICLES = [
         <p>Yes, and you should. Sunscreen is the most important partner for any cream used for brighter-looking skin, because sun exposure is the main cause of dullness, tanning and dark patches.</p>
         <h2>Which goes first?</h2>
         <p>The cream goes first, on clean skin. Sunscreen always goes last in the morning, so it sits on top and is not rubbed away.</p>
+        <p>Sunscreen is step one in our <a href="/journal/how-to-reduce-dark-spots-on-face/">routine to reduce dark spots on the face</a>.</p>
         <h2>How long to wait</h2>
         <p>Give the cream a minute or two to settle, then apply sunscreen. You do not need a long gap.</p>
         <h2>What kind of sunscreen</h2>
@@ -542,10 +600,10 @@ ARTICLES = [
         <h3>Can I use it with another night cream?</h3>
         <p>You usually do not need two. If very dry skin wants more, a plain, fragrance-free moisturiser on top is enough; avoid adding another brightening cream on the same night.</p>'''),
     ('glutathione-cream-price-in-india', 'Glutathione cream price in India: what you are paying for',
-     'Glutathione Cream Price in India (2026): How to Compare',
-     'Glutathione cream price in India: why it varies, how to work out price per gram, what to check before you pay, and where Fair N Pink at ₹999 for 10 g fits.',
+     'Glutathione Cream Price in India: How to Compare per Gram',
+     'Glutathione cream price in India: why it varies, price per gram, Fair N Pink packs from ₹999 (₹899 online), budgeting for the routine and red flags.',
      'Price', 'Why prices vary so much, and how to compare creams fairly.', '''
-        <p>Glutathione face creams in India are sold at very different prices, from a few hundred rupees to several thousand. The fair way to compare them is by price per gram, the full ingredient list and who sells the cream, because the name on the front is the same but what is in the jar and who stands behind it are not.</p>
+        <p>Glutathione face creams in India are sold at very different prices, from a few hundred rupees to several thousand. The sensible way to compare them is by price per gram, the full ingredient list and who sells the cream, because the name on the front is the same but what is in the jar and who stands behind it are not.</p>
         <h2>What decides the price</h2>
         <ul>
           <li><b>Net weight.</b> Jars range from small to large. Always check the grams before you compare two prices.</li>
@@ -568,7 +626,29 @@ ARTICLES = [
         <p>You will also see prices for glutathione tablets, drips and injections. These are not cosmetics and should not be compared with a face cream on price alone. They are taken into the body, and you should speak to a doctor before considering them.</p>
         <h2>Does a higher price mean a better cream?</h2>
         <p>Not on its own. What matters is whether the cream suits your skin and whether you use it regularly with sunscreen. See <a href="/journal/glutathione-cream-for-face/">what a glutathione cream can and cannot do</a> and our <a href="/journal/best-glutathione-cream-in-india/">checklist for choosing a glutathione cream</a>.</p>
+        <h2>Fair N Pink price by pack</h2>
+        <div class="tbl"><table>
+          <thead><tr><th>Pack</th><th>Price</th><th>Paid online</th><th>Per jar, paid online</th></tr></thead>
+          <tbody>
+            <tr><td>1 jar (10 g)</td><td>₹999</td><td>₹899</td><td>₹899</td></tr>
+            <tr><td>Pack of 2</td><td>₹1,899</td><td>₹1,749</td><td>about ₹875</td></tr>
+            <tr><td>Pack of 3</td><td>₹2,699</td><td>₹2,449</td><td>about ₹816</td></tr>
+          </tbody>
+        </table></div>
+        <p>Prices include taxes and free shipping. Cash on Delivery is available through Delhivery where it delivers; paying online by UPI, card or netbanking costs less. See <a href="/journal/fair-n-pink-cream-price/">Fair N Pink cream price and packs</a>.</p>
+        <h2>Budget for the whole routine, not only the cream</h2>
+        <p>A glutathione cream needs a few months of regular use and a sunscreen every morning to show what it can do. When you set a budget, include a gentle face wash and a sunscreen you will actually wear daily, and plan for two to three months rather than one jar. Spending more on the cream and skipping sunscreen is the most common way to waste money.</p>
+        <h2>Price red flags</h2>
+        <ul>
+          <li>Promises of fairness, whitening or results in a set number of days.</li>
+          <li>No ingredient list, net weight, batch number or maker's address on the pack.</li>
+          <li>A big jar at a very low price with no named company behind it.</li>
+        </ul>
         <h2>FAQ</h2>
+        <h3>Is a pack of 2 or 3 cheaper?</h3>
+        <p>Yes. Paid online, one jar of Fair N Pink works out to ₹899, about ₹875 a jar in a pack of 2 and about ₹816 a jar in a pack of 3.</p>
+        <h3>Why do some glutathione creams cost so little?</h3>
+        <p>Usually smaller jars, fewer supporting ingredients or no brand behind them. Check the grams, the full ingredient list and the maker's name before you compare prices.</p>
         <h3>What is the price of glutathione cream in India?</h3>
         <p>It varies widely with the jar size, the other ingredients and the seller. Fair N Pink Advance Radiance Cream costs ₹999 for a 10 g jar on fairnpink.in, or ₹899 paid online, with packs of 2 and 3 costing less per jar. See the <a href="/journal/fair-n-pink-cream-price/">Fair N Pink price and packs</a>.</p>
         <h3>Is a cheap glutathione cream safe?</h3>

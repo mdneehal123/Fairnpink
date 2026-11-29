@@ -66,7 +66,7 @@ MORE_ARTICLES = [
 
     ('best-glutathione-cream-in-india', 'Best glutathione cream in India: what to look for before you buy',
      'Best Glutathione Cream in India: 7 Checks Before You Buy',
-     'How to choose a glutathione cream in India: supporting ingredients, what must not be in it, texture, price per gram, cream vs serum, and realistic results.',
+     'Best glutathione cream in India: 7 checks before you buy, from ingredients and what must not be in it to price per gram, genuine packs, seasons and results.',
      'Buying guide', 'Seven checks before you pay for a glutathione cream.', '''
         <p>A good glutathione cream pairs glutathione with well-studied ingredients such as niacinamide and alpha arbutin, lists everything it contains, is free from steroids and mercury, and is sold by a company you can contact. No glutathione cream changes your natural skin tone; a good one helps skin look brighter and more even over weeks.</p>
         <h2>1. What else is in the jar</h2>
@@ -95,7 +95,27 @@ MORE_ARTICLES = [
         </ol>
         <h2>An example that meets these checks</h2>
         <p><a href="/glutathione-cream-for-face/">Fair N Pink Advance Radiance Cream</a> has glutathione, niacinamide and alpha arbutin, prints its ingredients on every box, contains no steroids, mercury, hydroquinone or parabens, and is sold by Beauty Mart Pvt Ltd, Bhatkal. A 10 g jar costs ₹999, or ₹899 paid online, with free shipping and Cash on Delivery. See <a href="/journal/glutathione-cream-price-in-india/">how glutathione cream prices compare in India</a>.</p>
+        <h2>Where to buy, and how to spot a fake jar</h2>
+        <ul>
+          <li>Buy from the brand's own website or a seller the brand names. A deal that is far below the usual price from an unknown seller is a warning sign.</li>
+          <li>Check that the seal is unbroken when the parcel arrives, and that the box shows a batch number, a use-before date and the maker's name and address.</li>
+          <li>Compare the box and jar with the brand's own photos. For Fair N Pink, see <a href="/original/">how to check your jar</a>.</li>
+          <li>Cash on Delivery lets you see the parcel before paying, which helps when you order from a site for the first time.</li>
+        </ul>
+        <h2>Glutathione cream through the Indian year</h2>
+        <div class="tbl"><table>
+          <thead><tr><th>Season</th><th>What to look for</th></tr></thead>
+          <tbody>
+            <tr><td>Summer and monsoon</td><td>A light, non-greasy texture that sits well under sunscreen</td></tr>
+            <tr><td>Winter</td><td>Enough moisture, or room for a plain moisturiser on top on dry days (<a href="/journal/glutathione-cream-in-winter/">winter use</a>)</td></tr>
+            <tr><td>All year</td><td>Sunscreen every morning; without it, tan and spots keep coming back</td></tr>
+          </tbody>
+        </table></div>
         <h2>FAQ</h2>
+        <h3>How do I know a glutathione cream is genuine?</h3>
+        <p>Buy from the brand or a seller it names, check the seal, batch number and use-before date, and compare the pack with the brand's photos. Be wary of very low prices from unknown sellers.</p>
+        <h3>Which glutathione cream is good for men?</h3>
+        <p>The same checks apply. Men with oily skin usually prefer a light cream; skip it on freshly shaved or nicked skin for that day. See <a href="/journal/glutathione-cream-for-men/">glutathione cream for men</a>.</p>
         <h3>Which is the best glutathione cream for face in India?</h3>
         <p>There is no single best cream for everyone. The best one for you lists all its ingredients, pairs glutathione with ingredients such as niacinamide, is free from steroids and mercury, suits your skin type and is sold by a company you can contact.</p>
         <h3>Does glutathione cream make skin fair?</h3>
@@ -301,6 +321,7 @@ MORE_ARTICLES = [
           <li>A smaller jar of a richer formula, or a bigger tube of a simpler one</li>
           <li>Free or low-cost delivery when buying from the brand</li>
         </ul>
+        <p>Comparing prices? Our guide to <a href="/journal/glutathione-cream-price-in-india/">glutathione cream price in India</a> shows how to compare per gram and per pack.</p>
         <h2>How to judge value</h2>
         <ol>
           <li>Read the full ingredient list.</li>
@@ -397,6 +418,7 @@ MORE_ARTICLES = [
         <p>After threading or waxing, wait about 24 hours before applying a face cream with active ingredients or fragrance; after a regular facial, wait until the next night, and after a bleach or chemical peel, wait two to three days or as your parlour or dermatologist advises. Until then, keep it simple: cool water, a plain fragrance-free moisturiser or aloe gel, and sunscreen if you step out.</p>
         <h2>Why the wait matters</h2>
         <p>Threading and waxing pull out hair from the root and remove a thin top layer of skin, leaving tiny openings that can sting and redden. A facial often includes scrubbing, steam, massage and extraction, which leave skin warm and more reactive for a few hours. Active ingredients and fragrance are perfectly fine on calm skin, but on freshly treated skin they are more likely to cause burning, redness or small bumps, especially in hot, humid Indian weather when skin is already sweating.</p>
+        <p>Not sure if a tingle is normal? Our <a href="/journal/fair-n-pink-cream-side-effects/">side effects guide</a> explains normal tingling vs a reaction.</p>
         <h2>How long to wait: a quick guide</h2>
         <table>
           <thead><tr><th>Treatment</th><th>Wait before an active cream</th><th>Use in the meantime</th></tr></thead>
@@ -612,6 +634,7 @@ MORE_ARTICLES = [
           <li><b>Sun on the road:</b> riding a bike, standing at bus stops or working outdoors means hours of sun, which builds tan on the forehead, nose and cheeks.</li>
           <li><b>Beard area:</b> cream can sit in stubble, so it needs to be rubbed in properly or used on the cheeks and forehead only.</li>
         </ul>
+        <p>On cost, read <a href="/journal/glutathione-cream-price-in-india/">glutathione cream price in India</a> before you buy.</p>
         <h2>2. A simple daily routine for men</h2>
         <ol>
           <li><b>Morning:</b> wash with a mild face wash and lukewarm water. Pat dry.</li>
@@ -685,6 +708,7 @@ MORE_ARTICLES = [
           <li><b>Heaters and blowers:</b> room heaters and car heaters dry the air even more.</li>
           <li><b>Less sweating:</b> skin that felt oily in summer may now feel normal or dry, so the amount you need changes.</li>
         </ul>
+        <p>Winter can make progress look different. See <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long glutathione cream takes to work</a>, week by week.</p>
         <h2>2. A winter routine with glutathione cream</h2>
         <ol>
           <li><b>Wash with lukewarm water</b> and a mild, creamy face wash. Skip foaming soaps that leave skin squeaky.</li>
@@ -907,6 +931,7 @@ MORE_ARTICLES = [
         <p>Most complaints from oily skin, such as a sticky feel, midday shine or small bumps, come from using too much cream, layering several heavy products, or applying it on a face that still has sweat and dirt on it. The steps below fix those three things first.</p>
         <h2>1. Why oily skin still needs a cream</h2>
         <p>Washing too often or skipping moisturiser can leave the skin feeling tight, and many people then wash even more. A thin layer of a light cream keeps the surface comfortable so you are not stuck in that cycle. Oily skin also tans and gets dark marks after pimples, which is where a cream made for brighter-looking, more even skin can fit, used together with daily sunscreen.</p>
+        <p>Before you pick one, read <a href="/journal/best-glutathione-cream-in-india/">how to choose the best glutathione cream in India</a>: seven checks that matter more than the brand name.</p>
         <h2>2. How much to apply</h2>
         <p>On oily skin, half of a pea-sized amount is usually enough for the whole face. Warm it between two fingertips, dot it on the cheeks, forehead and chin, and spread it thin. If your face still looks shiny after five minutes, you used too much; use less the next day rather than wiping it off.</p>
         <p>Combination skin can use a little more on the cheeks and very little on the forehead and nose, where oil is usually highest.</p>
@@ -971,6 +996,7 @@ MORE_ARTICLES = [
           </tbody>
         </table>
         <p>Together they suit people who want a brighter, more even look and less dullness, used with sunscreen. Neither changes your natural skin colour. For the third ingredient often paired with them, see <a href="/journal/niacinamide-and-alpha-arbutin/">niacinamide and alpha arbutin</a>.</p>
+        <p>Shopping for a cream with both? Our <a href="/journal/best-glutathione-cream-in-india/">best glutathione cream in India</a> checklist covers what else should, and should not, be in the jar.</p>
         <h2>2. One product or two?</h2>
         <p>If you already use a cream that contains both, you do not need a separate niacinamide serum as well. Layering two niacinamide products adds cost and can make sensitive skin flush or sting. One well-made product used every day beats three products used now and then.</p>
         <p>If you use separate products, a niacinamide serum and a glutathione cream for example, that is fine too. Follow the order below.</p>
@@ -1199,6 +1225,7 @@ MORE_ARTICLES = [
             <tr><td>Velvety, thick dark skin in the folds</td><td>Soft, thick, darker skin on the back of the neck, sometimes also in underarms</td><td>See a doctor; it can be linked to weight, insulin resistance, PCOS or medicines</td></tr>
           </tbody>
         </table>
+        <p>Neck skin changes slowly. Read <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long glutathione cream takes to work</a> for realistic timelines.</p>
         <h2>2. A simple dark neck routine</h2>
         <ol>
           <li><b>Morning:</b> rinse the neck, apply a thin layer of cream if you like, then sunscreen SPF 30 or more on the front, sides and back of the neck.</li>
@@ -2935,6 +2962,7 @@ MORE_ARTICLES = [
           </tbody>
         </table>
         <p>For other areas that darken from friction and sun, see <a href="/journal/glutathione-cream-for-dark-neck/">glutathione cream for dark neck</a>.</p>
+        <p>For timelines, see <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long does glutathione cream take to work</a>.</p>
         <h2>2. A gentle routine for the upper lip</h2>
         <ol>
           <li><b>Patch test</b> the cream on the side of the jaw for 2 to 3 days first; the upper lip is more sensitive.</li>
@@ -3136,6 +3164,7 @@ MORE_ARTICLES = [
           </tbody>
         </table>
         <p>For tan on other areas, read <a href="/journal/glutathione-cream-for-sun-tan/">glutathione cream for sun tan</a>.</p>
+        <p>For a full routine, read <a href="/journal/how-to-reduce-dark-spots-on-face/">how to reduce dark spots on face</a>.</p>
         <h2>2. A simple daily routine for the forehead</h2>
         <ol>
           <li><b>Patch test</b> the cream on the side of the jaw for 2 to 3 days first.</li>
@@ -3195,6 +3224,7 @@ MORE_ARTICLES = [
           </tbody>
         </table>
         <p>The simplest plan for most men: shave in the morning, cream at night.</p>
+        <p>For what is normal and what is a reaction, see <a href="/journal/fair-n-pink-cream-side-effects/">Fair N Pink cream side effects</a>.</p>
         <h2>2. A simple daily routine for men who shave</h2>
         <ol>
           <li><b>Patch test</b> the cream on the side of the neck below the jaw for 2 to 3 days first.</li>
@@ -3255,6 +3285,7 @@ MORE_ARTICLES = [
           </tbody>
         </table>
         <p>For marks left by pimples, read <a href="/journal/glutathione-cream-for-pimple-marks/">glutathione cream for pimple marks</a>.</p>
+        <p>If you also have spots elsewhere, see <a href="/journal/how-to-reduce-dark-spots-on-face/">how to reduce dark spots on face</a>.</p>
         <h2>2. A simple daily routine for the chin</h2>
         <ol>
           <li><b>Patch test</b> the cream on the side of the jaw for 2 to 3 days first.</li>
@@ -4534,6 +4565,7 @@ MORE_ARTICLES = [
             <tr><td>What it cannot do</td><td>Change skin colour, remove tan or spots</td><td>Change your natural skin colour</td></tr>
           </tbody>
         </table>
+        <p>If skin stings after bleach, read <a href="/journal/fair-n-pink-cream-side-effects/">Fair N Pink cream side effects and safety</a> for what to do.</p>
         <h2>2. Why you should wait 24 to 48 hours</h2>
         <p>Bleach can leave the top layer of skin a little irritated and dry, even when it looks fine in the mirror. Putting any active cream on that skin, including one with glutathione, niacinamide and alpha arbutin, can make it sting more and may leave red or darker patches on Indian skin. Giving the skin a day or two to settle is the gentle choice. If you still feel burning, tightness or see redness after 48 hours, wait longer.</p>
         <h2>3. The right order on bleach day</h2>
