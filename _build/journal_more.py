@@ -5599,6 +5599,156 @@ MORE_ARTICLES = [
         <p>No. Raw babchi seed oil can irritate and make skin more sensitive to sun. Do not apply it to your face without a doctor's advice.</p>
         <h3>Does glutathione cream make skin fair?</h3>
         <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-malai', 'Can you use malai with glutathione cream?',
+     'Glutathione Cream with Malai: Right Order | Fair N Pink',
+     'Can you use malai with glutathione cream? Yes, as a 10-minute rinse-off pack first, then wash, dry and apply the cream. Skin types, hygiene and limits.',
+     'Ingredients', 'Malai and glutathione cream: malai as a short rinse-off pack, the cream after on clean, dry skin, which skin types it suits, how to keep it fresh, and what malai cannot do for dark spots.', '''
+        <p>Yes, you can use malai with glutathione cream, as long as the malai is a short rinse-off pack and the cream goes on afterwards on clean, dry skin. Do not mix malai into the cream jar or sleep with it on: it is a fresh dairy food and turns sour quickly in Indian weather.</p>
+        <p>Malai, the thick layer that forms on top of boiled milk, is a grandmother's favourite for dry winter skin, often with a pinch of haldi or a spoon of besan. Its milk fat can make dry, rough skin feel softer for a few hours. It does not fade dark spots or tan, so think of it as a comfort step and leave the spot care to your cream and sunscreen.</p>
+        <h2>1. What malai can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Softens dry skin"</td><td>Yes, for a while after a rinse-off pack, especially in winter</td></tr>
+            <tr><td>"Gives instant glow"</td><td>It can make flaky skin look smoother for a few hours; the effect fades after washing</td></tr>
+            <tr><td>"Removes tan and dark spots"</td><td>No. Malai does not fade tan or marks</td></tr>
+            <tr><td>"Makes skin fair"</td><td>No. No food or cream changes natural skin colour</td></tr>
+            <tr><td>"Good for every skin type"</td><td>No. On oily or acne-prone skin, milk fat can feel heavy and lead to bumps</td></tr>
+          </tbody>
+        </table>
+        <h2>2. The right order on a malai night</h2>
+        <ol>
+          <li><b>Take fresh malai</b> from milk boiled the same day, about one teaspoon, with a clean spoon.</li>
+          <li><b>Patch test first:</b> a little on the jawline for 10 minutes, then wait a day.</li>
+          <li><b>Apply a thin layer</b> on a clean face, away from the eyes, and leave it for about 10 minutes. Do not let it crack and dry.</li>
+          <li><b>Rinse with lukewarm water</b>, then use a gentle face wash so no fat or milk smell stays on skin.</li>
+          <li><b>Pat dry</b> and wait a minute until your face is fully dry.</li>
+          <li><b>Apply a thin layer of glutathione cream</b> over the face and neck as the last step.</li>
+          <li><b>Next morning:</b> face wash, cream, and a broad-spectrum sunscreen of SPF 30 or more.</li>
+        </ol>
+        <p>Once or twice a week is enough. For daily steps, see <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>3. Keep it fresh: malai hygiene</h2>
+        <ul>
+          <li><b>Use it the same day.</b> If it smells sour, looks yellow or watery, throw it away.</li>
+          <li><b>Keep the bowl in the fridge</b> and take out only what you need with a clean spoon, not fingers.</li>
+          <li><b>Never put malai, or anything from the kitchen, into the cream jar.</b> It adds water and germs and can spoil the cream.</li>
+          <li><b>Skip it</b> if you have a milk allergy or if dairy on skin has made you itch before.</li>
+        </ul>
+        <h2>4. Which skin types malai suits</h2>
+        <table>
+          <thead><tr><th>Skin type</th><th>Malai pack before the cream?</th></tr></thead>
+          <tbody>
+            <tr><td>Dry</td><td>Yes, once or twice a week, mainly in winter; see <a href="/journal/glutathione-cream-for-dry-skin/">dry skin</a></td></tr>
+            <tr><td>Normal</td><td>Now and then, on dry or heater days</td></tr>
+            <tr><td>Combination</td><td>Cheeks only, not the T-zone; see <a href="/journal/glutathione-cream-for-combination-skin/">combination skin</a></td></tr>
+            <tr><td>Oily or acne-prone</td><td>Usually skip; try a light clay pack such as <a href="/journal/glutathione-cream-with-multani-mitti/">multani mitti</a></td></tr>
+            <tr><td>Sensitive</td><td>Patch test first; stop at any redness or itching. See <a href="/journal/glutathione-cream-for-sensitive-skin/">sensitive skin</a></td></tr>
+          </tbody>
+        </table>
+        <h2>5. Malai with haldi, besan or honey</h2>
+        <ul>
+          <li><b>Haldi:</b> only a tiny pinch, or it can leave a yellow tint. See <a href="/journal/glutathione-cream-with-turmeric/">turmeric with glutathione cream</a>.</li>
+          <li><b>Besan:</b> makes a thicker pack; wash it off gently, without scrubbing. See <a href="/journal/glutathione-cream-with-besan/">besan with glutathione cream</a>.</li>
+          <li><b>Honey:</b> mild and soothing for most skin; see <a href="/journal/glutathione-cream-with-honey/">honey with glutathione cream</a>.</li>
+          <li><b>Skip lemon.</b> It can sting and irritate; read <a href="/journal/lemon-with-glutathione-cream/">lemon with glutathione cream</a>.</li>
+        </ul>
+        <p>Want something lighter from the kitchen? Compare <a href="/journal/glutathione-cream-with-raw-milk/">raw milk</a> and <a href="/journal/glutathione-cream-with-curd/">curd</a>.</p>
+        <h2>6. Using malai with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It has no dairy, and you do not need malai for the cream to work. If your skin is dry, a malai pack once or twice a week before the cream can make it feel more comfortable; the cream, used for weeks with sunscreen every morning, is what helps dark spots and uneven tone look lighter.</p>
+        <ul>
+          <li>Do the pack at night, not before going out in the sun.</li>
+          <li>Do not use malai to calm stinging or a rash. Wash your face, stop new products, and see a doctor if it does not settle.</li>
+          <li>In winter, a plain moisturiser after the cream may help more than extra packs; see <a href="/journal/glutathione-cream-in-winter/">glutathione cream in winter</a>.</li>
+        </ul>
+        <h2>7. When to see a dermatologist</h2>
+        <p>See a dermatologist for painful or cystic acne, brown patches on both cheeks that may be melasma, or if any home pack causes itching, rash or swelling. If you are pregnant or breastfeeding, ask your doctor before using any face cream with active ingredients.</p>
+        <h2>FAQ</h2>
+        <h3>Can I leave malai on overnight with glutathione cream?</h3>
+        <p>No. In Indian heat it can turn sour, smell and clog pores. Rinse it off after about 10 minutes, then apply the cream.</p>
+        <h3>Can I mix malai into my glutathione cream?</h3>
+        <p>No. Kitchen ingredients add water and germs to the jar and can spoil the cream. Keep them as a separate rinse-off step.</p>
+        <h3>Is malai good for oily skin?</h3>
+        <p>Usually not. Milk fat can feel heavy and lead to bumps on oily or acne-prone skin. A gentle face wash suits oily skin better.</p>
+        <h3>How often can I use a malai pack?</h3>
+        <p>Once or twice a week is plenty for dry or normal skin. Patch test first and stop if you see bumps or itching.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-centella', 'Can you use centella (cica) with glutathione cream?',
+     'Glutathione Cream with Centella (Cica) | Fair N Pink',
+     'Can you use centella (cica) with glutathione cream? Yes: thin cica serum first, then the cream, or cica alone on calm-down nights. Order, skin types, limits.',
+     'Ingredients', 'Centella (cica) and glutathione cream: how to layer a cica serum or gel under the cream, when a cica product helps (red, easily upset skin), who should patch test, and what cica cannot do.', '''
+        <p>Yes, you can use centella (cica) with glutathione cream. Apply a thin cica serum or gel on clean, dry skin first, wait a minute, then the glutathione cream on top; or, on nights your skin feels upset, use a plain cica cream on its own and skip the glutathione cream.</p>
+        <p>Centella asiatica, called gotu kola, mandukaparni or brahmi booti in different parts of India, is the plant behind "cica" products from Korean skincare. It is known as a calming ingredient that helps skin feel comfortable and supports the skin barrier. It is not a spot or tan ingredient, which is why it pairs well with a cream that is.</p>
+        <h2>1. What centella can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Calms red, irritated skin"</td><td>It can help skin feel soothed and less tight; it is not a medicine for a rash</td></tr>
+            <tr><td>"Repairs the skin barrier"</td><td>It can support a comfortable, well-moisturised barrier along with a moisturiser</td></tr>
+            <tr><td>"Removes acne marks and dark spots"</td><td>No. Calm skin may look more even, but cica does not fade marks on its own</td></tr>
+            <tr><td>"Makes skin fair or glass-like overnight"</td><td>No. Nothing changes natural skin colour, and no product works overnight</td></tr>
+          </tbody>
+        </table>
+        <h2>2. The right order: cica serum and glutathione cream</h2>
+        <ol>
+          <li><b>Wash</b> with a gentle face wash and pat dry.</li>
+          <li><b>Apply 2 to 3 drops of cica serum, essence or gel</b> on dry skin. Press it in with your palms.</li>
+          <li><b>Wait a minute</b> until it no longer feels wet.</li>
+          <li><b>Apply a thin layer of glutathione cream</b> over the face and neck.</li>
+          <li><b>If your skin is dry</b>, a plain moisturiser on top at night; see <a href="/journal/glutathione-cream-and-moisturiser/">which goes first</a>.</li>
+          <li><b>Every morning:</b> broad-spectrum sunscreen of SPF 30 or more, even indoors near windows.</li>
+        </ol>
+        <p>Rule of thumb: thin and watery first, thick and creamy last. Full daily steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>3. Cica cream vs cica serum: which to pick</h2>
+        <table>
+          <thead><tr><th>Product</th><th>How to use with glutathione cream</th><th>Best for</th></tr></thead>
+          <tbody>
+            <tr><td>Cica serum or essence</td><td>Under the glutathione cream</td><td>Oily, combination and humid weather</td></tr>
+            <tr><td>Cica gel</td><td>Under the cream, or alone in summer</td><td>Oily skin, after sun or a sweaty day</td></tr>
+            <tr><td>Cica cream or balm</td><td>On its own on calm-down nights, or as the last layer on very dry nights</td><td>Dry or easily upset skin, winter</td></tr>
+          </tbody>
+        </table>
+        <p>Two thick creams on top of each other can feel heavy and may clog pores, so pick one rich layer per night.</p>
+        <h2>4. Which skin types it suits</h2>
+        <ul>
+          <li><b>Sensitive or easily red:</b> a good match, but patch test first; start with the cica product alone for a few nights. See <a href="/journal/glutathione-cream-for-sensitive-skin/">sensitive skin</a>.</li>
+          <li><b>Acne-prone:</b> a light cica gel is usually fine; watch for new bumps over two weeks. See <a href="/journal/glutathione-cream-for-acne-prone-skin/">acne-prone skin</a>.</li>
+          <li><b>Dry:</b> pair a cica serum with a moisturiser; see <a href="/journal/glutathione-cream-for-dry-skin/">dry skin</a>.</li>
+          <li><b>Oily:</b> one thin gel layer is enough in humid months.</li>
+        </ul>
+        <h2>5. Cica with other popular layers</h2>
+        <ul>
+          <li><b>Hyaluronic acid serum:</b> both are gentle; use one or both under the cream. See <a href="/journal/glutathione-cream-with-hyaluronic-acid-serum/">hyaluronic acid serum</a>.</li>
+          <li><b>Snail mucin:</b> another light Korean layer; one hydrating essence is usually enough. See <a href="/journal/glutathione-cream-with-snail-mucin/">snail mucin</a>.</li>
+          <li><b>Retinol:</b> cica is often used on retinol off-nights to keep skin comfortable; read <a href="/journal/glutathione-cream-with-retinol/">glutathione cream with retinol</a>.</li>
+          <li><b>Aloe vera gel:</b> a simple, low-cost soother; see <a href="/journal/glutathione-cream-with-aloe-vera-gel/">aloe vera gel</a>.</li>
+        </ul>
+        <h2>6. Using centella with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not list centella. If your skin gets red or tight easily, a cica serum underneath can make the routine more comfortable. The cream, used for weeks with sunscreen every morning, is what helps dark spots and uneven tone look lighter.</p>
+        <ul>
+          <li>After threading, waxing or a facial, use only a plain soothing layer for a day; see <a href="/journal/face-cream-after-facial-threading-waxing/">face cream after facial, threading or waxing</a>.</li>
+          <li>If the cream stings, wash it off, use only a plain cica or aloe product, and try again after a few days with a smaller amount.</li>
+        </ul>
+        <h2>7. How to choose a cica product</h2>
+        <ul>
+          <li>Look for "Centella asiatica extract", "madecassoside" or "asiaticoside" on the ingredient list.</li>
+          <li>Prefer fragrance-free if your skin is sensitive.</li>
+          <li>Skip labels that promise whitening, "overnight" or "permanent" results; those are red flags.</li>
+          <li>Buy sealed packs and check the use-before date.</li>
+        </ul>
+        <h2>8. When to see a dermatologist</h2>
+        <p>Cica is for everyday comfort, not for skin conditions. See a dermatologist for a rash that spreads, burning that does not settle, painful acne, or brown patches that may be melasma. Ask your doctor before new active creams in pregnancy.</p>
+        <h2>FAQ</h2>
+        <h3>Can I mix cica serum into my glutathione cream?</h3>
+        <p>Better not in the jar. Layer it on your skin instead: cica serum first, then the cream.</p>
+        <h3>Should cica go before or after glutathione cream?</h3>
+        <p>A cica serum or gel goes before the cream. A thick cica cream or balm goes last, or on its own on calm-down nights.</p>
+        <h3>Can I use centella every day with glutathione cream?</h3>
+        <p>Most people can, as it is gentle. Patch test first and stop if you see itching, redness or bumps.</p>
+        <h3>Does centella remove dark spots?</h3>
+        <p>No. It helps skin feel calm and comfortable. Daily sunscreen and a steady routine for weeks help marks look lighter.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
 ]
 SHORT.update({
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
@@ -5686,5 +5836,7 @@ SHORT.update({
  'glutathione-cream-for-blackheads': 'Not directly. Glutathione cream is for dark spots and uneven tone; blackheads are clogged pores. A gentle face wash twice a day and a salicylic acid product two or three times a week help blackheads, and the cream can sit in the same routine.',
  'glutathione-cream-with-fitkari': 'Better not as a face routine step. Fitkari (alum) dries and can sting skin and does not fade dark spots or tan. If you use it on shaving nicks, rinse it off, moisturise, and apply glutathione cream later, once skin has stopped stinging.',
  'glutathione-cream-with-bakuchiol': 'Yes. At night, apply a thin bakuchiol serum on clean, dry skin, wait a minute, then a thin layer of glutathione cream. Start 2 or 3 nights a week after a patch test, and wear sunscreen every morning. Raw babchi oil is not the same; keep it off your face.',
+ 'glutathione-cream-with-malai': 'Yes, as a short rinse-off pack. Leave fresh malai on for about 10 minutes, wash it off, let your face dry, then apply glutathione cream. Never mix malai into the jar or sleep with it on, and skip it on oily or acne-prone skin.',
+ 'glutathione-cream-with-centella': 'Yes. Apply a thin cica (centella) serum or gel on clean, dry skin, wait a minute, then the glutathione cream on top. On nights your skin feels upset, use a plain cica cream alone. Patch test first and wear sunscreen every morning.',
 })
 ARTICLES = ARTICLES + MORE_ARTICLES
