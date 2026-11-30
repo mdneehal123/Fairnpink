@@ -5781,6 +5781,142 @@ MORE_ARTICLES = [
         <p>No. It helps skin feel calm and comfortable. Daily sunscreen and a steady routine for weeks help marks look lighter.</p>
         <h3>Does glutathione cream make skin fair?</h3>
         <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-coffee', 'Can you use coffee with glutathione cream?',
+     'Glutathione Cream with Coffee: Safe Face Pack | Fair N Pink',
+     'Can you use coffee with glutathione cream? Yes, as a short rinse-off coffee pack first, then the cream. Safe recipe, no scrubbing, who should skip and limits.',
+     'Ingredients', 'Coffee and glutathione cream: how to use a gentle coffee face pack before the cream, why a coffee scrub is too rough for the face, who should skip it, and what coffee can and cannot do for tan and dark circles.', '''
+        <p>Yes, you can use coffee with glutathione cream, as a separate step. Apply a smooth coffee pack on clean skin for about 10 minutes, rinse it off with cool water without rubbing, pat dry, and then apply a thin layer of glutathione cream, with sunscreen every morning.</p>
+        <p>Coffee packs and coffee scrubs are popular at home because coffee powder is in every kitchen. Caffeine can make skin look a little less puffy for a short while, and the pack feels fresh. But coffee is not a tan or spot remover, and the gritty scrub most videos show is too rough for the face.</p>
+        <h2>1. What coffee can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Coffee reduces puffiness"</td><td>Caffeine may make puffy skin look a little flatter for a few hours; it does not last</td></tr>
+            <tr><td>"Coffee removes dark circles"</td><td>No. It may help puffy under-eyes look fresher for a while; dark circles have many causes</td></tr>
+            <tr><td>"Coffee scrub removes tan"</td><td>No. Scrubbing can irritate skin and leave it looking patchier. Tan fades slowly with sunscreen</td></tr>
+            <tr><td>"Coffee makes skin fair"</td><td>No. Coffee and glutathione cream do not change your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <h2>2. A gentle coffee pack, step by step</h2>
+        <ol>
+          <li><b>Use very fine instant coffee powder</b>, not coarse ground beans. Half a teaspoon is enough.</li>
+          <li><b>Mix with a base</b>: a spoon of curd for dry or normal skin, or rose water for oily skin. A few drops of honey are fine if you like. Stir until there are no grains.</li>
+          <li><b>Wash your face</b> with a gentle face wash and pat dry.</li>
+          <li><b>Spread a thin layer</b> with your fingers, avoiding the eyes and lips. Do not rub or scrub.</li>
+          <li><b>Rinse after about 10 minutes</b> with cool water, before it dries hard, and pat dry with a clean towel.</li>
+          <li><b>Wait a few minutes</b>, then apply a thin layer of glutathione cream over the face and neck.</li>
+          <li><b>Every morning:</b> broad-spectrum sunscreen of SPF 30 or more.</li>
+        </ol>
+        <p>Keep the pack to once a week. For the bases, see <a href="/journal/glutathione-cream-with-curd/">curd</a>, <a href="/journal/rose-water-with-glutathione-cream/">rose water</a> and <a href="/journal/glutathione-cream-with-honey/">honey</a>. Full daily steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>3. Why a coffee scrub is a bad idea for the face</h2>
+        <ul>
+          <li><b>Coffee grounds have sharp edges</b> that can scratch facial skin and leave it red and sensitive.</li>
+          <li><b>Rubbed skin stings</b> when you put any active cream on it the same night.</li>
+          <li><b>Scrubbing does not lift tan or spots.</b> It can leave rough, uneven patches that look worse, especially on acne marks.</li>
+          <li><b>If you love the scrub,</b> keep it for rough heels, knees or elbows, gently, and not on the face.</li>
+        </ul>
+        <h2>4. Coffee under the eyes</h2>
+        <p>Many people dab cooled coffee or a coffee pack under the eyes for puffiness. If you try it, use a cotton pad dipped in cooled, plain brewed coffee for 5 minutes, keep it off the eyelids and lash line, and rinse. Do not apply glutathione cream on the eyelids. For the honest picture, read <a href="/journal/glutathione-cream-for-dark-circles/">glutathione cream for dark circles</a>. A cold spoon or <a href="/journal/ice-cube-with-glutathione-cream/">an ice cube in a cloth</a> does much the same job.</p>
+        <h2>5. Which skin types it suits</h2>
+        <table>
+          <thead><tr><th>Skin type</th><th>Coffee pack?</th><th>Tip</th></tr></thead>
+          <tbody>
+            <tr><td>Normal</td><td>Once a week</td><td>Curd or rose water base</td></tr>
+            <tr><td>Oily</td><td>Once a week</td><td>Rose water base; follow with a thin layer of cream only</td></tr>
+            <tr><td>Dry</td><td>Occasionally</td><td>Curd base, and a moisturiser after the cream at night</td></tr>
+            <tr><td>Sensitive or easily red</td><td>Better skip</td><td>See <a href="/journal/glutathione-cream-for-sensitive-skin/">sensitive skin</a></td></tr>
+            <tr><td>Active pimples</td><td>Skip on spots</td><td>See <a href="/journal/glutathione-cream-for-acne-prone-skin/">acne-prone skin</a></td></tr>
+          </tbody>
+        </table>
+        <h2>6. Using coffee with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not contain coffee or caffeine. Used for weeks with sunscreen every morning, the cream is what helps dark spots and uneven tone look lighter; a coffee pack is only an occasional fresh-feeling extra.</p>
+        <ul>
+          <li>Never mix coffee powder into the jar. It adds water and germs and can spoil the cream.</li>
+          <li>Do not use a coffee pack on the same day as threading, waxing, bleach or a facial; see <a href="/journal/face-cream-after-facial-threading-waxing/">face cream after facial, threading or waxing</a>.</li>
+          <li>If your face feels warm or tingly after the pack, skip the cream that night and use a plain moisturiser.</li>
+        </ul>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Test the pack on a small area of the jawline first, rinse after 10 minutes and wait a day. Stop if you see redness, itching or bumps. See a dermatologist for painful acne, a rash that spreads, puffiness that does not go away, or brown patches on both cheeks that may be melasma. Ask your doctor before new active creams in pregnancy.</p>
+        <h2>FAQ</h2>
+        <h3>Can I mix coffee powder into my glutathione cream?</h3>
+        <p>No. Keep coffee as a separate rinse-off pack. Anything mixed into the jar can spoil the cream and irritate your skin.</p>
+        <h3>Should I apply glutathione cream before or after a coffee pack?</h3>
+        <p>After. Pack first, rinse, pat dry, wait a few minutes, then the cream.</p>
+        <h3>Can I use a coffee pack every day?</h3>
+        <p>Better not. Once a week is enough; more often can leave skin dry or irritated.</p>
+        <h3>Does coffee remove tan?</h3>
+        <p>No. Tan looks lighter slowly over weeks with daily sunscreen and steady care. Scrubbing it with coffee can make skin look patchier.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('sheet-mask-with-glutathione-cream', 'Can you use a sheet mask with glutathione cream?',
+     'Sheet Mask with Glutathione Cream: Order | Fair N Pink',
+     'Can you use a sheet mask with glutathione cream? Yes: sheet mask first, pat in the essence, then the cream. Order, how often, which masks to skip and tips.',
+     'Routine', 'Sheet masks and glutathione cream: the right order, how long to keep a mask on, how often to use one, which masks to pair carefully, and what a sheet mask can and cannot do before an event.', '''
+        <p>Yes, you can use a sheet mask with glutathione cream. Use the sheet mask first on clean skin for the time on the pack, remove it, pat the leftover essence in, and once your face feels only slightly tacky, apply a thin layer of glutathione cream on top, with sunscreen every morning.</p>
+        <p>A sheet mask is a cotton, gel or fibre sheet soaked in a watery essence. It is a hydrating step that can leave skin feeling soft and looking fresh for the evening. It is not a spot or tan treatment, which is why it works best as an occasional extra before your regular cream.</p>
+        <h2>1. What a sheet mask can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Instant glow"</td><td>Skin can look plumper and dewier for a few hours because it is well hydrated</td></tr>
+            <tr><td>"Removes dark spots"</td><td>No. One mask does not fade marks; steady care and sunscreen over weeks do</td></tr>
+            <tr><td>"Glutathione sheet mask makes skin fair"</td><td>No. Nothing changes your natural skin colour, and no product works overnight</td></tr>
+            <tr><td>"Use one every day"</td><td>Not needed. Once or twice a week is plenty for most skin</td></tr>
+          </tbody>
+        </table>
+        <h2>2. The right order: sheet mask and glutathione cream</h2>
+        <ol>
+          <li><b>Wash</b> with a gentle face wash and pat dry.</li>
+          <li><b>Unfold the mask</b> and line up the eye and mouth holes. Smooth out air bubbles with your fingers.</li>
+          <li><b>Keep it on for the time printed on the pack</b>, usually 15 to 20 minutes. Take it off before it starts to dry; a drying mask can pull water back out of the skin.</li>
+          <li><b>Pat in the leftover essence</b> on the face and neck. Do not rinse unless the pack says so.</li>
+          <li><b>Wait a minute or two</b> until skin feels only slightly tacky, not wet.</li>
+          <li><b>Apply a thin layer of glutathione cream</b> over the face and neck.</li>
+          <li><b>If your skin is dry</b>, add a plain moisturiser on top; see <a href="/journal/glutathione-cream-and-moisturiser/">which goes first</a>.</li>
+          <li><b>Every morning:</b> broad-spectrum sunscreen of SPF 30 or more.</li>
+        </ol>
+        <p>Rule of thumb: watery first, creamy last. Full daily steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>3. Which sheet masks to pair carefully</h2>
+        <table>
+          <thead><tr><th>Mask label says</th><th>With glutathione cream</th></tr></thead>
+          <tbody>
+            <tr><td>Hyaluronic acid, aloe, centella (cica), rice, plain hydrating</td><td>Fine the same night; these are gentle</td></tr>
+            <tr><td>Glutathione, niacinamide, vitamin C or "brightening"</td><td>Usually fine; if skin tingles, skip the cream that night</td></tr>
+            <tr><td>AHA, BHA, glycolic, lactic or "peeling"</td><td>Use on a different night from other acids; skip the cream if skin stings</td></tr>
+            <tr><td>Strong fragrance or "cooling" menthol</td><td>Better skip if your skin is sensitive</td></tr>
+            <tr><td>"Whitening" or "overnight fair" promises</td><td>Red flag; avoid the brand</td></tr>
+          </tbody>
+        </table>
+        <p>For layering serums, read <a href="/journal/glutathione-cream-with-hyaluronic-acid-serum/">hyaluronic acid serum</a> and <a href="/journal/glutathione-cream-with-glycolic-acid/">glycolic acid</a>.</p>
+        <h2>4. How often to use a sheet mask</h2>
+        <ul>
+          <li><b>Most skin:</b> once or twice a week, on any night.</li>
+          <li><b>Dry winter skin or AC office days:</b> up to three times a week with plain hydrating masks.</li>
+          <li><b>Oily or acne-prone skin:</b> once a week; pick light, fragrance-free masks and watch for bumps. See <a href="/journal/glutathione-cream-for-acne-prone-skin/">acne-prone skin</a>.</li>
+          <li><b>Humid summer or monsoon:</b> wipe away extra essence before the cream so the face does not feel heavy.</li>
+        </ul>
+        <h2>5. Before a wedding, party or photos</h2>
+        <p>A sheet mask the night before, or a few hours before getting ready, can make skin look fresh and help makeup sit more smoothly. Try any new mask at least a week earlier, never for the first time on the event day. In the morning, let the essence and cream settle before sunscreen and makeup; see <a href="/journal/glutathione-cream-before-makeup/">glutathione cream before makeup</a>. Do not combine a new mask with threading, waxing or a facial on the same day.</p>
+        <h2>6. Using a sheet mask with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. A simple hydrating mask underneath can make the routine feel more comfortable on dry nights. The cream, used for weeks with sunscreen every morning, is what helps dark spots and uneven tone look lighter.</p>
+        <ul>
+          <li>Use only a thin layer of cream after a mask; skin is already well hydrated.</li>
+          <li>Throw the mask away after one use, and never reuse or store an opened pack.</li>
+          <li>If your face stings, rinse with cool water and use only a plain moisturiser that night.</li>
+        </ul>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Before using a new mask on the whole face, wipe a little essence on the jawline and wait a day. Stop if you see redness, itching or bumps. See a dermatologist for a rash that spreads, burning that does not settle, painful acne, or brown patches that may be melasma. Ask your doctor before new active products in pregnancy. For calm, easily upset skin, read <a href="/journal/glutathione-cream-for-sensitive-skin/">glutathione cream for sensitive skin</a>.</p>
+        <h2>FAQ</h2>
+        <h3>Should I apply glutathione cream before or after a sheet mask?</h3>
+        <p>After. Sheet mask first, pat in the essence, wait until skin is only slightly tacky, then the cream.</p>
+        <h3>Should I wash my face after a sheet mask?</h3>
+        <p>Usually no; pat the essence in. Rinse only if the pack tells you to, or if your face feels sticky in humid weather.</p>
+        <h3>Can I sleep with a sheet mask on?</h3>
+        <p>No. Take it off after the time on the pack, before it dries, then use your cream.</p>
+        <h3>Can I use a glutathione sheet mask and glutathione cream together?</h3>
+        <p>Usually yes. If your skin tingles or turns pink, skip the cream that night and use a plain moisturiser.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
 ]
 SHORT.update({
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
@@ -5870,5 +6006,7 @@ SHORT.update({
  'glutathione-cream-with-bakuchiol': 'Yes. At night, apply a thin bakuchiol serum on clean, dry skin, wait a minute, then a thin layer of glutathione cream. Start 2 or 3 nights a week after a patch test, and wear sunscreen every morning. Raw babchi oil is not the same; keep it off your face.',
  'glutathione-cream-with-malai': 'Yes, as a short rinse-off pack. Leave fresh malai on for about 10 minutes, wash it off, let your face dry, then apply glutathione cream. Never mix malai into the jar or sleep with it on, and skip it on oily or acne-prone skin.',
  'glutathione-cream-with-centella': 'Yes. Apply a thin cica (centella) serum or gel on clean, dry skin, wait a minute, then the glutathione cream on top. On nights your skin feels upset, use a plain cica cream alone. Patch test first and wear sunscreen every morning.',
+ 'glutathione-cream-with-coffee': 'Yes, as a separate step: apply a smooth coffee pack with curd or rose water on clean skin, rinse after about 10 minutes without scrubbing, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Never mix coffee into the jar; coffee does not remove tan.',
+ 'sheet-mask-with-glutathione-cream': 'Yes. Use the sheet mask first for the time on the pack, pat the leftover essence in, wait until skin is only slightly tacky, then apply a thin layer of glutathione cream, with sunscreen every morning. Once or twice a week is plenty; a mask hydrates, it does not fade spots.',
 })
 ARTICLES = ARTICLES + MORE_ARTICLES
