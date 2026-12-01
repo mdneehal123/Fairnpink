@@ -1429,6 +1429,15 @@ MORE_ARTICLES = [
         <h2>7. When to see a dermatologist</h2>
         <p>See a dermatologist if dry patches itch a lot, crack or bleed, look red and scaly, or keep coming back in the same places. These can be eczema, psoriasis or another condition that needs a proper diagnosis, and a cosmetic cream is not a treatment for them.</p>
         <p>Prefer to use it only before bed? See <a href="/journal/fair-n-pink-night-cream/">Fair N Pink night cream</a> for the night steps.</p>
+        <h2>December and January: the driest weeks</h2>
+        <p>In much of North and Central India, late December and early January bring the coldest nights, the longest heater hours and the driest indoor air. If your skin is dry, this is the time to simplify, not to add more.</p>
+        <ul>
+          <li><b>Use the cream on fewer, comfortable nights</b> if your cheeks sting or flake, and a plain moisturiser on the other nights.</li>
+          <li><b>Keep the heater away from your face</b> and a bowl of water in the room.</li>
+          <li><b>On Christmas and New Year trips to the hills,</b> cold wind dries skin faster. Carry your moisturiser and sunscreen; snow reflects sunlight.</li>
+          <li><b>Lohri bonfires (Thursday 14 January 2027)</b> dry the face and lips if you sit close. Moisturise when you get home.</li>
+        </ul>
+        <p>For layering details, read <a href="/journal/glutathione-cream-and-moisturiser/">glutathione cream and moisturiser</a>.</p>
         <h2>FAQ</h2>
         <h3>Is glutathione cream good for dry skin?</h3>
         <p>It can be used on dry skin when applied on damp skin with a plain moisturiser on top if needed. Its job is a more even-looking tone, not deep moisture.</p>
@@ -1438,6 +1447,8 @@ MORE_ARTICLES = [
         <p>Most people do not flake from it, but too many actives, hot water or a thick layer can cause tightness. Cut back to every other night and moisturise well.</p>
         <h3>Can I use glutathione cream twice a day on dry skin?</h3>
         <p>Yes, if your skin is comfortable. Many people with dry skin prefer it at night and only moisturiser plus sunscreen in the morning.</p>
+        <h3>Is it better to apply cream on wet or dry skin in winter?</h3>
+        <p>On slightly damp skin. Pat your face after washing so it is not dripping, then apply within a minute. Dry skin holds on to more of that water when a cream goes on top.</p>
         <h3>Will it make my skin fair?</h3>
         <p>No. No cream changes the skin colour you were born with. It can only help skin look brighter and more even over time, with daily sunscreen.</p>'''),
     ('alpha-arbutin-and-kojic-acid-together', 'Can you use alpha arbutin and kojic acid together?',
@@ -1998,6 +2009,13 @@ MORE_ARTICLES = [
         <p>For tan on the neck, read <a href="/journal/glutathione-cream-for-dark-neck/">glutathione cream for dark neck</a>; for spots that stay after the tan fades, read <a href="/journal/how-to-reduce-dark-spots-on-face/">how to reduce dark spots on face</a>.</p>
         <p>See a dermatologist if you have sunburn with blisters, patches that appear suddenly or keep spreading, brown patches on both cheeks that may be melasma, or any mole that changes in size, shape or colour.</p>
         <p>If tan is only part of the problem and your face looks patchy overall, read <a href="/journal/face-cream-for-uneven-skin-tone/">face cream for uneven skin tone</a>.</p>
+        <h2>Winter holidays and Makar Sankranti: tan you may not expect</h2>
+        <p>Winter sun feels gentle, so many people skip sunscreen, but tan still builds. Two situations in the coming weeks are worth planning for:</p>
+        <ul>
+          <li><b>Christmas and New Year trips (25 December to 1 January).</b> Beaches in Goa or Kerala, and snow at hill stations, both reflect sunlight on to the face. Use SPF 30 or more, reapply every 2 to 3 hours outdoors, and wear a cap or sunglasses.</li>
+          <li><b>Makar Sankranti, Uttarayan and Pongal (Friday 15 January 2027 in most places; some states mark 14 January).</b> Kite flying can mean a whole day on a rooftop. Put sunscreen on before you go up, reapply it, and cover the back of the neck and hands too.</li>
+        </ul>
+        <p>Once you are back, keep to your usual routine: sunscreen every morning and the cream at night. Tan from a single trip often looks lighter over the following weeks; do not scrub it. See also <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a>.</p>
         <h2>FAQ</h2>
         <h3>Can glutathione cream remove sun tan?</h3>
         <p>It can help tan look lighter over weeks, used with sunscreen every morning. It does not take tan away overnight, and it is not a replacement for sunscreen.</p>
@@ -2007,6 +2025,8 @@ MORE_ARTICLES = [
         <p>Both work. In the morning, always follow it with sunscreen. At night, apply it on clean skin after washing off the day.</p>
         <h3>Can I use glutathione cream on tanned hands and arms?</h3>
         <p>A face cream comes in a small jar, so it is not practical for large areas. For hands and arms, sunscreen and covering up help most.</p>
+        <h3>Can you get tanned in winter?</h3>
+        <p>Yes. UV reaches the skin in winter too, and snow, sand and water reflect it. Wear sunscreen on winter trips and outdoor days such as Sankranti kite flying.</p>
         <h3>Will glutathione cream make me fair?</h3>
         <p>No. It can help tan and dark spots look lighter and skin look more even, but it does not change your natural skin colour.</p>'''),
     ('rose-water-with-glutathione-cream', 'Can you use rose water with glutathione cream?',
@@ -3135,6 +3155,14 @@ MORE_ARTICLES = [
         <h2>7. Where Fair N Pink fits</h2>
         <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not need ghee on top to work. Used with sunscreen every morning, it can help skin look brighter and more even over 8 to 12 weeks; it does not change your natural skin colour. See <a href="/how-to-use/">how to use it</a>.</p>
         <p>See a dermatologist if you get a rash, itching or many new bumps after any product, or if dry patches crack, bleed or keep coming back.</p>
+        <h2>Ghee in the coldest weeks</h2>
+        <p>Late December and January are when ghee comes out for lips and heels in many homes, and when the urge to put it all over the face is strongest. Keep to the same simple rule: cream first on the face, and ghee only as a tiny dab on very dry patches, lips, heels and knuckles.</p>
+        <ul>
+          <li><b>After Lohri bonfires and kite flying on Sankranti (14 and 15 January 2027),</b> lips and the backs of the hands dry out quickly. A thin layer of ghee on them at night is a comfortable habit for most people.</li>
+          <li><b>In the day, ghee is not sunscreen.</b> Use an SPF lip balm and sunscreen outdoors.</li>
+          <li><b>If you get small bumps</b> where you used ghee, stop using it on the face.</li>
+        </ul>
+        <p>For the rest of your winter routine, see <a href="/journal/glutathione-cream-for-dry-skin/">glutathione cream for dry skin</a>.</p>
         <h2>FAQ</h2>
         <h3>Should I apply ghee before or after glutathione cream?</h3>
         <p>After, and only a tiny dab on very dry spots. Ghee underneath stops the cream from spreading evenly.</p>
@@ -3144,6 +3172,8 @@ MORE_ARTICLES = [
         <p>Only a rice-grain amount on a very dry patch. A full-face layer often clogs pores, especially on oily or acne-prone skin.</p>
         <h3>Is ghee good for dry lips in winter?</h3>
         <p>Many people find a thin layer of plain ghee on the lips at night comforting. Keep the glutathione cream off the lips.</p>
+        <h3>Can ghee cause pimples on the face?</h3>
+        <p>It can for some people, especially on oily or acne-prone skin, because it is heavy and can clog pores. Keep it to lips, heels and very dry patches, and stop if bumps appear.</p>
         <h3>Does ghee with glutathione cream make skin fair?</h3>
         <p>No. Neither changes your natural skin colour. Ghee only softens dry skin; used with sunscreen, the cream can help skin look brighter and tan look lighter over weeks.</p>'''),
     ('glutathione-cream-for-dark-forehead', 'Glutathione cream for dark forehead: causes and a gentle routine',
@@ -5031,6 +5061,14 @@ MORE_ARTICLES = [
         <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin in a cream base, so for most normal, oily and combination skin it can be your only cream. On dry winter nights, add a plain moisturiser on top. With daily sunscreen, it can help skin look brighter and more even over weeks. See <a href="/ingredients/">what is inside</a>.</p>
         <h2>8. When to see a dermatologist</h2>
         <p>See a dermatologist if your skin stays very dry, cracked or scaly even with a moisturiser, if you get many new bumps or an itchy rash after adding a product, or if you have eczema or another skin condition. Patch test any new moisturiser first, and add one new product at a time so you know what suits you.</p>
+        <h2>Adjusting the pair through December and January</h2>
+        <p>These are the driest weeks of the year in North India, with heaters running and hot baths tempting. A few small changes keep both products comfortable:</p>
+        <ol>
+          <li><b>Moisturiser every night on top,</b> even if you skip it the rest of the year, if your skin feels tight after washing.</li>
+          <li><b>A slightly richer moisturiser</b> than you use in summer, in a thin layer.</li>
+          <li><b>Morning: moisturiser, then sunscreen.</b> Foggy and hazy days still need sunscreen.</li>
+          <li><b>Party nights over Christmas and New Year:</b> cleanse before bed, then cream and moisturiser as usual. Do not add new products in the week before an event.</li>
+        </ol>
         <h2>FAQ</h2>
         <h3>Can I apply moisturiser after glutathione cream?</h3>
         <p>Yes. Apply the glutathione cream first, wait 2 to 3 minutes, then a plain moisturiser on dry areas.</p>
@@ -5040,6 +5078,8 @@ MORE_ARTICLES = [
         <p>Usually not needed. A thin layer of the cream and sunscreen is enough for most skin; add a light gel only if your skin feels tight.</p>
         <h3>Can I mix moisturiser and glutathione cream in my palm?</h3>
         <p>It is better not to. Mixing dilutes the cream and makes it hard to know how much you are using. Layer them instead.</p>
+        <h3>Do I need a heavier moisturiser with glutathione cream in winter?</h3>
+        <p>Often, yes, if your skin is dry. Use a slightly richer cream in a thin layer on top at night. Oily skin can usually keep a light gel or lotion.</p>
         <h3>Does using a moisturiser with glutathione cream make skin fair?</h3>
         <p>No. Neither changes your natural skin colour. With daily sunscreen, the cream can help tan and marks look lighter over weeks.</p>'''),
     ('glutathione-cream-with-snail-mucin', 'Can you use snail mucin with glutathione cream?',
