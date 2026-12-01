@@ -5917,6 +5917,151 @@ MORE_ARTICLES = [
         <p>Usually yes. If your skin tingles or turns pink, skip the cream that night and use a plain moisturiser.</p>
         <h3>Does glutathione cream make skin fair?</h3>
         <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-banana', 'Can you use banana with glutathione cream?',
+     'Glutathione Cream with Banana: Face Pack Steps | Fair N Pink',
+     'Can you use banana with glutathione cream? Yes, as a short rinse-off banana pack first, then the cream. Safe recipe by skin type, who should skip, and limits.',
+     'Ingredients', 'Banana and glutathione cream: how to use a soft banana face pack before the cream, which base suits your skin type, who should skip it, and what banana can and cannot do for dry skin, tan and dark spots.', '''
+        <p>Yes, you can use banana with glutathione cream, as a separate step. Apply a smooth mashed-banana pack on clean skin for about 10 to 15 minutes, rinse it off with cool water, pat dry, and then apply a thin layer of glutathione cream, with sunscreen every morning.</p>
+        <p>Banana packs are a popular home remedy for dry, dull skin because a ripe banana is soft, cheap and in almost every Indian kitchen. The pack can leave skin feeling soft and comfortable for the evening. It is not a spot or tan treatment, so it works best as an occasional extra before your regular cream.</p>
+        <h2>1. What banana can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Banana softens dry skin"</td><td>A banana pack can leave dry skin feeling softer and less tight for a while</td></tr>
+            <tr><td>"Banana gives instant glow"</td><td>Soft, comfortable skin can look fresher for the evening; it is not a lasting change</td></tr>
+            <tr><td>"Banana peel removes dark spots"</td><td>No. Rubbing banana peel does not fade spots or acne marks; steady care and sunscreen over weeks do</td></tr>
+            <tr><td>"Banana removes tan"</td><td>No. Tan looks lighter slowly with daily sunscreen and steady care</td></tr>
+            <tr><td>"Banana makes skin fair"</td><td>No. Banana and glutathione cream do not change your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <h2>2. A gentle banana pack, step by step</h2>
+        <ol>
+          <li><b>Take a quarter of a ripe banana</b> and mash it with a fork until it is completely smooth, with no lumps.</li>
+          <li><b>Add a base</b> that suits your skin (see the table below), about one teaspoon. Stir into a soft paste.</li>
+          <li><b>Wash your face</b> with a gentle face wash and pat dry.</li>
+          <li><b>Spread a thin layer</b> with your fingers, avoiding the eyes, eyebrows, hairline and lips. Do not rub.</li>
+          <li><b>Rinse after 10 to 15 minutes</b> with cool water. Banana sticks, so splash several times and wipe softly with wet fingers; do not scrub.</li>
+          <li><b>Pat dry and wait a few minutes</b> until the skin is fully dry.</li>
+          <li><b>Apply a thin layer of glutathione cream</b> over the face and neck.</li>
+          <li><b>Every morning:</b> broad-spectrum sunscreen of SPF 30 or more.</li>
+        </ol>
+        <p>Use the pack once a week, twice at most for very dry skin. Full daily steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>3. Which base to add, by skin type</h2>
+        <table>
+          <thead><tr><th>Skin type</th><th>Mix banana with</th><th>Tip</th></tr></thead>
+          <tbody>
+            <tr><td>Dry</td><td>Curd or raw milk, a few drops of honey</td><td>Best suited; add a moisturiser after the cream at night</td></tr>
+            <tr><td>Normal</td><td>Curd or rose water</td><td>Once a week is plenty</td></tr>
+            <tr><td>Oily</td><td>Rose water, or a pinch of multani mitti</td><td>Banana alone can feel heavy; keep it to 10 minutes</td></tr>
+            <tr><td>Sensitive or easily red</td><td>Better skip</td><td>See <a href="/journal/glutathione-cream-for-sensitive-skin/">sensitive skin</a></td></tr>
+            <tr><td>Active pimples</td><td>Skip on spots</td><td>See <a href="/journal/glutathione-cream-for-acne-prone-skin/">acne-prone skin</a></td></tr>
+          </tbody>
+        </table>
+        <p>For each base on its own, read <a href="/journal/glutathione-cream-with-curd/">curd</a>, <a href="/journal/glutathione-cream-with-raw-milk/">raw milk</a>, <a href="/journal/glutathione-cream-with-honey/">honey</a> and <a href="/journal/glutathione-cream-with-multani-mitti/">multani mitti</a>.</p>
+        <h2>4. Banana peel on the face</h2>
+        <p>Videos often show people rubbing the inside of a banana peel on their face to "remove spots". There is no good reason to expect that to fade marks, and rubbing a peel that has been sitting on the kitchen counter is not very clean. If you want to try it, wash the banana first, rub very lightly for a minute, rinse, and think of it as a soft-feeling extra, not a spot remover. For marks, read <a href="/journal/glutathione-cream-for-pimple-marks/">glutathione cream for pimple marks</a>.</p>
+        <h2>5. Using banana with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not contain banana. Used for weeks with sunscreen every morning, the cream is what helps dark spots and uneven tone look lighter; a banana pack is only an occasional softening extra.</p>
+        <ul>
+          <li>Never mix banana into the jar. Fresh fruit adds water and germs and can spoil the cream within days.</li>
+          <li>Make the pack fresh each time and throw away what is left; mashed banana turns brown and spoils quickly.</li>
+          <li>Do not use a pack on the same day as threading, waxing, bleach or a facial; see <a href="/journal/face-cream-after-facial-threading-waxing/">face cream after facial, threading or waxing</a>.</li>
+          <li>If your face itches or feels warm after the pack, skip the cream that night and use a plain moisturiser.</li>
+        </ul>
+        <h2>6. A winter week with banana and the cream</h2>
+        <p>December to February is when banana packs make the most sense in most of India, because heaters, hot baths and dry air leave skin tight. A simple week looks like this:</p>
+        <table>
+          <thead><tr><th>Day</th><th>Evening</th><th>Morning</th></tr></thead>
+          <tbody>
+            <tr><td>Most days</td><td>Gentle face wash, thin layer of the cream, moisturiser on dry patches</td><td>Face wash, moisturiser, sunscreen</td></tr>
+            <tr><td>One day a week</td><td>Face wash, banana pack 10 to 15 minutes, rinse, then the cream</td><td>Face wash, moisturiser, sunscreen</td></tr>
+          </tbody>
+        </table>
+        <p>More ideas for the season: <a href="/journal/glutathione-cream-in-winter/">glutathione cream in winter</a> and <a href="/journal/glutathione-cream-for-dry-skin/">glutathione cream for dry skin</a>.</p>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Test the pack on a small area of the jawline first, rinse after 10 minutes and wait a day. Stop if you see redness, itching or bumps. Skip banana on the skin if you have a latex allergy or have reacted to banana, kiwi or avocado before. See a dermatologist for painful acne, a rash that spreads, very dry cracked skin that does not settle, or brown patches on both cheeks that may be melasma. Ask your doctor before new active creams in pregnancy.</p>
+        <h2>FAQ</h2>
+        <h3>Can I mix banana into my glutathione cream?</h3>
+        <p>No. Keep banana as a separate rinse-off pack. Fruit mixed into the jar can spoil the cream and irritate your skin.</p>
+        <h3>Should I apply glutathione cream before or after a banana pack?</h3>
+        <p>After. Pack first, rinse well, pat dry, wait a few minutes, then the cream.</p>
+        <h3>Can I use a banana pack every day?</h3>
+        <p>Better not. Once a week is enough for most skin; very dry skin can use it twice a week.</p>
+        <h3>Is banana good for oily skin?</h3>
+        <p>It can feel heavy on oily skin. Mix it with rose water or a pinch of multani mitti and keep it to 10 minutes.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-rice-flour', 'Can you use rice flour with glutathione cream?',
+     'Glutathione Cream with Rice Flour: Safe Pack | Fair N Pink',
+     'Can you use rice flour with glutathione cream? Yes, as a soft rinse-off pack first, then the cream. Why a rice flour scrub is too rough, and a weekly plan.',
+     'Ingredients', 'Rice flour and glutathione cream: how to use a soft rice flour pack before the cream, why rubbing it as a scrub irritates the face, which base suits your skin type, and what rice flour can and cannot do for tan and dark spots.', '''
+        <p>Yes, you can use rice flour with glutathione cream, as a separate step and as a pack rather than a scrub. Spread a smooth rice flour pack on clean skin for about 10 minutes, rinse it off with cool water using light fingers, pat dry, and then apply a thin layer of glutathione cream, with sunscreen every morning.</p>
+        <p>Rice flour (chawal ka aata) packs and scrubs are popular because rice flour is cheap and soft, and Korean-style "rice" skincare is everywhere. As a gentle pack it can leave skin feeling smooth and clean. Rubbed hard as a scrub, especially every day, it irritates the face, and irritated skin often looks more uneven, not less.</p>
+        <h2>1. What rice flour can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Rice flour gives smooth skin"</td><td>A short pack can lift dust and loose dead skin so the face feels smoother for a while</td></tr>
+            <tr><td>"Rice flour removes tan"</td><td>No. Tan looks lighter slowly over weeks with daily sunscreen and steady care</td></tr>
+            <tr><td>"Rice flour clears blackheads"</td><td>Not really. A pack may make the nose look cleaner for a day; blackheads come back</td></tr>
+            <tr><td>"Daily rice scrub for glass skin"</td><td>No. Daily scrubbing dries and irritates skin; glassy-looking skin comes from hydration and gentle care</td></tr>
+            <tr><td>"Rice flour makes skin fair"</td><td>No. Rice flour and glutathione cream do not change your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <h2>2. A soft rice flour pack, step by step</h2>
+        <ol>
+          <li><b>Use fine rice flour</b> from a sealed packet. If it feels gritty between your fingers, sieve it through a fine strainer.</li>
+          <li><b>Take one teaspoon</b> and mix it with a base (see the table below) into a smooth, spreadable paste.</li>
+          <li><b>Wash your face</b> with a gentle face wash and pat dry.</li>
+          <li><b>Spread a thin layer</b> with your fingers, avoiding the eyes and lips. Let it sit; do not rub.</li>
+          <li><b>Rinse after about 10 minutes</b>, before it dries hard and cracks. Splash with cool water until it softens, then wipe with slow, light circles for a few seconds only.</li>
+          <li><b>Pat dry and wait a few minutes.</b></li>
+          <li><b>Apply a thin layer of glutathione cream</b> over the face and neck.</li>
+          <li><b>Every morning:</b> broad-spectrum sunscreen of SPF 30 or more.</li>
+        </ol>
+        <p>Once a week is enough. Full daily steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>3. Which base to add, by skin type</h2>
+        <table>
+          <thead><tr><th>Skin type</th><th>Mix rice flour with</th><th>How often</th></tr></thead>
+          <tbody>
+            <tr><td>Oily</td><td>Rose water, or rose water with a pinch of multani mitti</td><td>Once a week</td></tr>
+            <tr><td>Normal or combination</td><td>Curd or rose water</td><td>Once a week</td></tr>
+            <tr><td>Dry</td><td>Curd or raw milk with a few drops of honey</td><td>Every week or two</td></tr>
+            <tr><td>Sensitive or easily red</td><td>Better skip</td><td>See <a href="/journal/glutathione-cream-for-sensitive-skin/">sensitive skin</a></td></tr>
+          </tbody>
+        </table>
+        <p>For each base, read <a href="/journal/glutathione-cream-with-curd/">curd</a>, <a href="/journal/rose-water-with-glutathione-cream/">rose water</a> and <a href="/journal/glutathione-cream-with-multani-mitti/">multani mitti</a>. If you like rice in your routine, a gentler daily option is a rice water splash; see <a href="/journal/glutathione-cream-with-rice-water/">glutathione cream with rice water</a>.</p>
+        <h2>4. Why a rice flour scrub is the wrong habit</h2>
+        <ul>
+          <li><b>Rubbing causes tiny scratches and redness</b>, especially on the nose, chin and around the mouth.</li>
+          <li><b>Scrubbed skin stings</b> when you put an active cream on it the same night.</li>
+          <li><b>Scrubbing does not lift tan or spots.</b> On acne marks and dark patches, friction can leave skin looking patchier.</li>
+          <li><b>Never scrub</b> pimples, sunburnt skin, or skin that was threaded, waxed, shaved or bleached that day.</li>
+          <li><b>If you like a scrub feel,</b> keep it for rough elbows, knees and heels, gently, and not on the face.</li>
+        </ul>
+        <p>Blackheads respond better to steady oil control than to scrubbing; see <a href="/journal/glutathione-cream-for-blackheads/">glutathione cream for blackheads</a>.</p>
+        <h2>5. Using rice flour with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not contain rice flour. Used for weeks with sunscreen every morning, the cream is what helps dark spots and uneven tone look lighter; a rice flour pack is only an occasional smoothing extra.</p>
+        <ul>
+          <li>Never mix rice flour into the jar. Powder and water in the jar can spoil the cream.</li>
+          <li>Do not use the pack on the same day as threading, waxing, bleach or a facial; see <a href="/journal/face-cream-after-facial-threading-waxing/">face cream after facial, threading or waxing</a>.</li>
+          <li>If your face feels warm or tingly after the pack, skip the cream that night and use a plain moisturiser.</li>
+        </ul>
+        <h2>6. Before a wedding or function</h2>
+        <p>Rice flour often goes into pre-wedding packs with besan and haldi. Keep it gentle and do the last pack at least two or three days before the event, so any redness has time to settle. Do not try a new pack in the final week. Our <a href="/journal/glutathione-cream-with-besan/">besan guide</a> and <a href="/journal/glutathione-cream-before-makeup/">glutathione cream before makeup</a> cover the rest of the plan.</p>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Test the pack on a small area of the jawline first, rinse after 10 minutes and wait a day. Stop if you see redness, itching or bumps. See a dermatologist for painful acne, a rash that spreads, rough patches that do not settle, or brown patches on both cheeks that may be melasma. Ask your doctor before new active creams in pregnancy.</p>
+        <h2>FAQ</h2>
+        <h3>Can I mix rice flour into my glutathione cream?</h3>
+        <p>No. Keep rice flour as a separate rinse-off pack. Anything mixed into the jar can spoil the cream and irritate your skin.</p>
+        <h3>Should I apply glutathione cream before or after a rice flour pack?</h3>
+        <p>After. Pack first, rinse gently, pat dry, wait a few minutes, then the cream.</p>
+        <h3>Can I use a rice flour scrub every day?</h3>
+        <p>No. Daily scrubbing dries and irritates the face. A gentle pack once a week is enough.</p>
+        <h3>Is rice flour or besan better with glutathione cream?</h3>
+        <p>Both work as gentle rinse-off packs once a week. Besan feels a little creamier; rice flour can be grittier, so sieve it and do not rub.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
 ]
 SHORT.update({
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
@@ -6008,5 +6153,7 @@ SHORT.update({
  'glutathione-cream-with-centella': 'Yes. Apply a thin cica (centella) serum or gel on clean, dry skin, wait a minute, then the glutathione cream on top. On nights your skin feels upset, use a plain cica cream alone. Patch test first and wear sunscreen every morning.',
  'glutathione-cream-with-coffee': 'Yes, as a separate step: apply a smooth coffee pack with curd or rose water on clean skin, rinse after about 10 minutes without scrubbing, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Never mix coffee into the jar; coffee does not remove tan.',
  'sheet-mask-with-glutathione-cream': 'Yes. Use the sheet mask first for the time on the pack, pat the leftover essence in, wait until skin is only slightly tacky, then apply a thin layer of glutathione cream, with sunscreen every morning. Once or twice a week is plenty; a mask hydrates, it does not fade spots.',
+ 'glutathione-cream-with-banana': 'Yes, as a separate step: apply a smooth mashed-banana pack with curd, milk or rose water on clean skin, rinse after 10 to 15 minutes, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Never mix banana into the jar; banana does not remove tan or spots.',
+ 'glutathione-cream-with-rice-flour': 'Yes, as a soft rinse-off pack, not a scrub: mix fine rice flour with curd or rose water, leave it on about 10 minutes, rinse gently, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Once a week is enough; rice flour does not remove tan.',
 })
 ARTICLES = ARTICLES + MORE_ARTICLES
