@@ -6102,6 +6102,130 @@ MORE_ARTICLES = [
         <p>Both work as gentle rinse-off packs once a week. Besan feels a little creamier; rice flour can be grittier, so sieve it and do not rub.</p>
         <h3>Does glutathione cream make skin fair?</h3>
         <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('face-steaming-with-glutathione-cream', 'Can you use face steaming with glutathione cream?',
+     'Face Steaming with Glutathione Cream: Safe Order | Fair N Pink',
+     'Face steaming with glutathione cream: steam briefly, rinse, let skin cool, then a thin layer of cream. How long to steam, who should skip it, and how often.',
+     'How to use', 'Face steaming and glutathione cream: why to steam first and keep it short, why the cream goes on only after your face has cooled down, who should skip steam, and what steaming can and cannot do for tan, dark spots and blackheads.', '''
+        <p>Yes, you can use face steaming with glutathione cream, but steam first, keep it short, and apply the cream only after your face has cooled down. Steam a clean face for about 5 minutes from a safe distance, rinse with cool water, pat dry, wait until your skin no longer feels warm or flushed, and then smooth on a thin layer of glutathione cream, with sunscreen every morning.</p>
+        <p>Steaming over a bowl of hot water or a small home steamer is a common parlour and home habit in India, especially before a cleanup or a pack. Done briefly, it softens the skin and makes it feel clean. Done too long, too close or too often, it leaves skin red, dry and more sensitive to any active cream.</p>
+        <h2>1. What steaming can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Steam opens pores"</td><td>Pores do not open and close. Warmth softens oil and dead skin, so the face feels cleaner for a while</td></tr>
+            <tr><td>"Steam helps cream absorb"</td><td>Warm, flushed skin is more likely to sting. Let it cool first; the cream works fine on cool, dry skin</td></tr>
+            <tr><td>"Steam removes tan"</td><td>No. Tan looks lighter slowly over weeks with daily sunscreen and steady care</td></tr>
+            <tr><td>"Steam clears blackheads"</td><td>It softens them a little; they come back without steady oil control</td></tr>
+            <tr><td>"Steam makes skin fair"</td><td>No. Nothing in a steam or a cream changes your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <h2>2. How to steam safely, step by step</h2>
+        <ol>
+          <li>Wash your face with a gentle face wash and remove all makeup.</li>
+          <li>Pour hot (not boiling) water into a wide bowl, or switch on the steamer. Plain water is enough; you do not need herbs or salt.</li>
+          <li>Keep your face at least a forearm's length away (about 30 cm). If it feels hot, move further back.</li>
+          <li>Steam for about 5 minutes, and never more than 10. Do not cover your head with a thick towel if you feel too hot.</li>
+          <li>Splash cool water on your face and pat dry with a clean towel. Do not squeeze pimples or blackheads while skin is soft.</li>
+          <li>Wait 10 to 15 minutes until your face is no longer warm or pink.</li>
+          <li>Apply a thin layer of glutathione cream. If skin feels tight, add a plain moisturiser on top.</li>
+        </ol>
+        <h2>3. How often, by skin type</h2>
+        <table>
+          <thead><tr><th>Skin type</th><th>Steam?</th><th>How often</th></tr></thead>
+          <tbody>
+            <tr><td>Oily or combination</td><td>Yes, briefly</td><td>Once a week at most</td></tr>
+            <tr><td>Normal</td><td>Yes, briefly</td><td>Once every week or two</td></tr>
+            <tr><td>Dry</td><td>Only short and occasional</td><td>Every two to four weeks; moisturise well after</td></tr>
+            <tr><td>Sensitive, easily red, or with broken veins</td><td>Better skip</td><td>See <a href="/journal/glutathione-cream-for-sensitive-skin/">sensitive skin</a></td></tr>
+            <tr><td>Painful or inflamed acne</td><td>Skip</td><td>See <a href="/journal/glutathione-cream-for-acne-prone-skin/">acne-prone skin</a></td></tr>
+          </tbody>
+        </table>
+        <h2>4. Using steam with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. Used for weeks with sunscreen every morning, the cream is what helps dark spots and uneven tone look more even; steaming is only an occasional clean-feeling extra. The usual steps are on <a href="/how-to-use/">how to use</a>.</p>
+        <ul>
+          <li>Steam at night, not in the morning before going out in the sun.</li>
+          <li>Do not steam and then scrub, peel or use a strong acid toner on the same night. See <a href="/journal/glutathione-cream-with-glycolic-acid/">glycolic acid</a> and <a href="/journal/glutathione-cream-with-salicylic-acid/">salicylic acid</a> for how to space those.</li>
+          <li>If your face tingles when you apply the cream after steaming, wash it off gently, use a plain moisturiser, and next time wait longer or skip the steam.</li>
+          <li>A cool, hydrating step after steam is fine: a splash of rose water or a thin layer of aloe gel before the cream. See <a href="/journal/rose-water-with-glutathione-cream/">rose water</a> and <a href="/journal/glutathione-cream-with-aloe-vera-gel/">aloe vera gel</a>.</li>
+        </ul>
+        <h2>5. Steam in winter and humid weather</h2>
+        <p>In dry winter months, steam pulls moisture out of skin once it evaporates, so keep sessions short and rare and always follow with cream and moisturiser; see <a href="/journal/glutathione-cream-in-winter/">glutathione cream in winter</a>. In humid summers and the monsoon, oily skin may like a brief steam once a week, but sweat and heat already soften the skin, so you rarely need more. For a cooling change, an ice-cube routine is gentler; see <a href="/journal/ice-cube-with-glutathione-cream/">ice cube with glutathione cream</a>.</p>
+        <h2>6. Before a wedding, party or parlour visit</h2>
+        <p>Do not steam at home on the same day as threading, waxing, bleach or a parlour facial, which often includes steam already. Do your last home steam at least two or three days before an event so any redness has time to settle, and do not try steaming for the first time in the final week. See <a href="/journal/face-cream-after-facial-threading-waxing/">face cream after facial, threading or waxing</a> and <a href="/journal/glutathione-cream-before-makeup/">glutathione cream before makeup</a>.</p>
+        <h2>7. Safety and when to see a dermatologist</h2>
+        <p>Keep hot water and steamers away from children and steady on a flat surface; burns from tipped bowls are a real risk. Skip steam if you have asthma that heat triggers, rosacea, eczema or a fresh sunburn. See a dermatologist for painful acne, a rash that spreads, redness that lasts more than a day after steaming, or brown patches on both cheeks that may be melasma. Patch test any new cream on your jawline first.</p>
+        <h2>FAQ</h2>
+        <h3>Should I apply glutathione cream before or after steaming?</h3>
+        <p>After. Steam first, rinse with cool water, pat dry and let your face cool for 10 to 15 minutes, then apply a thin layer of cream.</p>
+        <h3>Can I steam my face every day?</h3>
+        <p>No. Daily steam dries and irritates the skin. Once a week is enough for oily skin and less often for dry skin.</p>
+        <h3>Does steaming help glutathione cream work better?</h3>
+        <p>Not in a way that matters. Warm, flushed skin is more likely to sting. Steady use with daily sunscreen matters far more than steam.</p>
+        <h3>Can I put lemon or salt in the steam water?</h3>
+        <p>No need. Plain water is enough. Strong additions can irritate eyes and skin.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-toner', 'Can you use toner with glutathione cream?',
+     'Glutathione Cream with Toner: Right Order | Fair N Pink',
+     'Can you use toner with glutathione cream? Yes: toner first, wait until skin is almost dry, then the cream. Which toners suit your skin and which to avoid.',
+     'How to use', 'Toner and glutathione cream: the right order, how long to wait between them, which kind of toner suits oily, dry and sensitive skin, and why alcohol and strong acid toners can make the cream sting.', '''
+        <p>Yes, you can use a toner with glutathione cream: wash your face, apply the toner, wait a minute or two until your skin is almost dry, and then smooth on a thin layer of glutathione cream, with sunscreen every morning. Choose a gentle, hydrating, alcohol-free toner; skip strong acid or alcohol toners on the nights or mornings you use the cream if your skin is easily irritated.</p>
+        <p>A toner is a watery liquid you use after face wash. Some are simple hydrating splashes (rose water, aloe, glycerin), some are oil-control toners, and some are exfoliating toners with acids such as glycolic or salicylic acid. They behave very differently with an active cream, so the type matters more than the brand.</p>
+        <h2>1. Do you even need a toner?</h2>
+        <p>Not always. A toner is optional. Many people get good results with just a gentle face wash, the glutathione cream and sunscreen. A toner can help if your skin feels tight after washing, if you like a light hydrating layer in dry weather, or if you have very oily skin and want a fresher feel. If your routine already stings or flakes, removing the toner is often the first fix.</p>
+        <h2>2. The right order, step by step</h2>
+        <ol>
+          <li>Wash with a gentle face wash and pat dry.</li>
+          <li>Pour a few drops of toner into clean palms and press it on, or sweep it on with a cotton pad. Do not rub hard.</li>
+          <li>Wait about a minute, until your skin is only slightly damp or dry.</li>
+          <li>Apply a pea-sized amount of glutathione cream in a thin layer.</li>
+          <li>Morning: finish with broad-spectrum sunscreen SPF 30 or more. Night: add a plain moisturiser on top only if skin still feels dry.</li>
+        </ol>
+        <p>Using a serum too? Thinnest goes first: toner, then serum, then cream. See <a href="/journal/glutathione-cream-with-hyaluronic-acid-serum/">hyaluronic acid serum</a> and <a href="/journal/glutathione-cream-and-moisturiser/">glutathione cream and moisturiser</a> for layering.</p>
+        <h2>3. Which toner works with the cream</h2>
+        <table>
+          <thead><tr><th>Toner type</th><th>With glutathione cream?</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Hydrating (rose water, aloe, glycerin, hyaluronic acid)</td><td>Yes, daily</td><td>Suits most skin, including dry skin in winter</td></tr>
+            <tr><td>Rice water or a mild "glow" toner</td><td>Yes</td><td>Make it fresh or use a sealed product; see <a href="/journal/glutathione-cream-with-rice-water/">rice water</a></td></tr>
+            <tr><td>Oil-control toner with niacinamide or green tea</td><td>Yes, usually</td><td>The cream already has niacinamide, so you do not need a lot more; stop if your skin turns red</td></tr>
+            <tr><td>Exfoliating acid toner (glycolic, lactic, salicylic)</td><td>On separate nights</td><td>Use it 2 to 3 nights a week and the cream on other nights at first</td></tr>
+            <tr><td>Toner with alcohol high on the list, or strong fragrance</td><td>Better avoid</td><td>Often dries and stings, especially with an active cream</td></tr>
+          </tbody>
+        </table>
+        <h2>4. Toner by skin type</h2>
+        <ul>
+          <li><b>Oily or combination:</b> a light, alcohol-free toner after face wash at night, the cream in a thin layer. See <a href="/journal/glutathione-cream-for-oily-skin/">glutathione cream for oily skin</a>.</li>
+          <li><b>Dry:</b> a hydrating toner pressed on, cream on slightly damp skin, moisturiser on top in winter. See <a href="/journal/glutathione-cream-for-dry-skin/">glutathione cream for dry skin</a>.</li>
+          <li><b>Sensitive:</b> start the cream alone for two weeks, then add only a plain hydrating toner. See <a href="/journal/glutathione-cream-for-sensitive-skin/">sensitive skin</a>.</li>
+          <li><b>Acne-prone:</b> an acid toner can help, but on its own nights, not stacked with everything else. See <a href="/journal/glutathione-cream-with-salicylic-acid/">salicylic acid</a>.</li>
+        </ul>
+        <h2>5. Using a toner with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin, and no toner is needed for it to work. Used for weeks with sunscreen every morning, it can help dark spots and uneven tone look lighter. A hydrating toner simply makes the routine feel more comfortable; full steps are on <a href="/how-to-use/">how to use</a>.</p>
+        <ul>
+          <li>Never pour toner into the jar or mix the two in your palm.</li>
+          <li>Do not use an acid toner on the same day as threading, waxing or bleach.</li>
+        </ul>
+        <h2>6. Common mistakes</h2>
+        <ul>
+          <li><b>Applying the cream on a soaking-wet face</b> right after toner: it slides around and some people feel more tingling. Wait a minute.</li>
+          <li><b>Stacking an acid toner, a scrub and an active cream</b> on the same night: the most common cause of stinging and peeling.</li>
+          <li><b>Rubbing hard with cotton</b>: pressing with palms is gentler.</li>
+          <li><b>Skipping sunscreen</b> because the routine feels complete: daily sunscreen matters more than any toner. See <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a>.</li>
+        </ul>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Patch test any new toner and cream on your jawline for 2 to 3 days. Stop if you see redness, itching or bumps. See a dermatologist for painful acne, a rash that spreads, or brown patches on both cheeks that may be melasma. Ask your doctor before starting new active products in pregnancy.</p>
+        <h2>FAQ</h2>
+        <h3>Should I apply toner before or after glutathione cream?</h3>
+        <p>Before. Toner is thinner and goes on first; wait a minute, then the cream.</p>
+        <h3>Can I use rose water as a toner with glutathione cream?</h3>
+        <p>Yes. Plain rose water without alcohol is a gentle hydrating toner. Press it on, let it settle, then the cream.</p>
+        <h3>Can I use a glycolic acid toner with glutathione cream?</h3>
+        <p>Yes, but on separate nights at first. If your skin handles both well after a few weeks, you can bring them closer, but stop if it stings.</p>
+        <h3>Is toner necessary for glowing skin?</h3>
+        <p>No. A gentle face wash, a good cream and daily sunscreen matter far more. A toner is optional comfort.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
 ]
 SHORT.update({
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
@@ -6195,5 +6319,7 @@ SHORT.update({
  'sheet-mask-with-glutathione-cream': 'Yes. Use the sheet mask first for the time on the pack, pat the leftover essence in, wait until skin is only slightly tacky, then apply a thin layer of glutathione cream, with sunscreen every morning. Once or twice a week is plenty; a mask hydrates, it does not fade spots.',
  'glutathione-cream-with-banana': 'Yes, as a separate step: apply a smooth mashed-banana pack with curd, milk or rose water on clean skin, rinse after 10 to 15 minutes, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Never mix banana into the jar; banana does not remove tan or spots.',
  'glutathione-cream-with-rice-flour': 'Yes, as a soft rinse-off pack, not a scrub: mix fine rice flour with curd or rose water, leave it on about 10 minutes, rinse gently, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Once a week is enough; rice flour does not remove tan.',
+ 'face-steaming-with-glutathione-cream': 'Yes, but steam first and keep it to about 5 minutes from a safe distance, rinse with cool water, let your face cool for 10 to 15 minutes, then apply a thin layer of glutathione cream, with sunscreen every morning. Once a week is enough; sensitive skin should skip steam.',
+ 'glutathione-cream-with-toner': 'Yes. Wash, press on a gentle alcohol-free toner, wait a minute until skin is almost dry, then apply a thin layer of glutathione cream, with sunscreen every morning. Use exfoliating acid toners on separate nights at first.',
 })
 ARTICLES = ARTICLES + MORE_ARTICLES
