@@ -471,7 +471,7 @@ MORE_ARTICLES = [
           <li>Ask for a patch test before a new bleach or facial product.</li>
           <li>Book treatments in the evening, so you are not heading into the afternoon sun.</li>
           <li>Before a wedding or festival, schedule waxing and facials at least two to three days ahead, so any redness settles before the event and your usual cream routine is back on track.</li>
-          <li>In monsoon and humid months, keep the treated area dry and clean, since sweat and dampness make bumps after waxing more likely.</li>
+          <li>In monsoon and humid months, keep the lasered area dry and clean, since sweat and dampness make bumps after waxing more likely.</li>
         </ul>
         <h2>FAQ</h2>
         <h3>Can I apply glutathione cream right after a facial?</h3>
@@ -6226,6 +6226,137 @@ MORE_ARTICLES = [
         <p>No. A gentle face wash, a good cream and daily sunscreen matter far more. A toner is optional comfort.</p>
         <h3>Does glutathione cream make skin fair?</h3>
         <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-after-chemical-peel', 'Can you use glutathione cream after a chemical peel?',
+     'Glutathione Cream After Chemical Peel: When to Restart',
+     'Can you use glutathione cream after a chemical peel? Not until peeling and redness settle. What to use in the gap, how to restart and when to call your doctor.',
+     'How to use', 'Chemical peel and glutathione cream: why to pause it, what to use while skin peels, a day-by-day restart plan and the sun rules that matter most after a peel.', '''
+        <p>Yes, you can go back to glutathione cream after a chemical peel, but only once your skin has finished peeling and no longer stings, feels tight or looks pink. Until then, follow the aftercare your dermatologist or clinic gave you, which usually means a gentle cleanser, a plain moisturiser and strict sunscreen, with no active creams at all.</p>
+        <p>Chemical peels are now common in Indian clinics and some salons, often for tan, pimple marks or a dull look before a wedding. A peel deliberately loosens the top layer of skin, so for some days the skin is thinner, drier and much more sensitive to sun and to any active ingredient. That is why the pause matters more than what you use afterwards.</p>
+        <h2>1. Peel vs cream: different jobs</h2>
+        <table>
+          <thead><tr><th></th><th>Chemical peel</th><th>Glutathione cream</th></tr></thead>
+          <tbody>
+            <tr><td>Who does it</td><td>A dermatologist or trained professional, in a clinic</td><td>You, at home, daily</td></tr>
+            <tr><td>How it works</td><td>An acid solution loosens dead skin over a few days</td><td>A leave-on cream that works slowly over weeks</td></tr>
+            <tr><td>After it</td><td>Peeling, dryness, pinkness and sun sensitivity for days</td><td>Usually mild; occasional tingling on dry skin</td></tr>
+            <tr><td>What it cannot do</td><td>Change natural skin colour, or replace sunscreen</td><td>Change natural skin colour, or work without sunscreen</td></tr>
+          </tbody>
+        </table>
+        <p>A peel is a medical-style procedure, so your doctor's aftercare comes first. This guide only covers how to fit a daily cream back in.</p>
+        <h2>2. Why you should pause the cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. These are usually gentle, but on freshly peeled skin almost anything can sting. Irritated skin can also leave darker patches behind on Indian skin, which is the opposite of what you wanted from the peel. So stop the cream from about two days before the peel, or as your clinic advises, and keep it off until the skin has settled.</p>
+        <h2>3. What to use while your skin is peeling</h2>
+        <ol>
+          <li><b>Cleanse gently</b> with lukewarm water and a mild, non-foaming or low-foam face wash. No scrubbing, no face towel rubbing.</li>
+          <li><b>Moisturise often</b> with a plain, fragrance-free moisturiser, or whatever your clinic gave you.</li>
+          <li><b>Do not pull or pick</b> at flaking skin, however tempting. Let it come off on its own.</li>
+          <li><b>Sunscreen every morning</b>, SPF 30 or higher, and reapply if you go out. Stay in the shade and use a cap or umbrella.</li>
+          <li><b>Skip everything else</b>: scrubs, face packs, steam, bleach, waxing, threading and other active serums.</li>
+        </ol>
+        <h2>4. A gentle restart plan</h2>
+        <table>
+          <thead><tr><th>Stage</th><th>What your skin is doing</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Peel day and the next few days</td><td>Tight, pink, starting to flake</td><td>Clinic aftercare only: cleanser, moisturiser, sunscreen</td></tr>
+            <tr><td>Peeling phase</td><td>Flaking, dry, sensitive to sun</td><td>Same as above; no actives, no picking</td></tr>
+            <tr><td>Skin looks and feels normal again</td><td>No flakes, no stinging when you wash</td><td>Ask your clinic if you can restart; patch test the cream on the jawline</td></tr>
+            <tr><td>First week back</td><td>Settled but still new</td><td>Thin layer once a day at night, plain moisturiser on top if dry</td></tr>
+            <tr><td>After that</td><td>Back to normal</td><td>Your usual routine, as on <a href="/how-to-use/">how to use the cream</a>, with sunscreen</td></tr>
+          </tbody>
+        </table>
+        <p>A light peel often settles within about a week, while deeper peels take longer. Go by how your skin feels and what your clinic tells you, not by a fixed date.</p>
+        <h2>5. Sun after a peel: the most important part</h2>
+        <p>New skin after a peel tans and darkens easily, and Indian sun is strong even in winter. Many dark patches after peels come from going out in the sun too soon.</p>
+        <ul>
+          <li>Sunscreen every morning, including indoors near windows, and reapply every 2 to 3 hours outside.</li>
+          <li>Avoid beach trips, long two-wheeler rides and outdoor events in the first days after a peel.</li>
+          <li>Plan peels so the peeling days do not fall right before a wedding or festival.</li>
+        </ul>
+        <p>More on this in <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a>.</p>
+        <h2>6. At-home peels and acid toners</h2>
+        <p>Many people use at-home peel solutions or strong acid serums. The same rule applies: never use them on the same night as other actives when you are starting out, and stop if skin stings. Read <a href="/journal/glutathione-cream-with-glycolic-acid/">glutathione cream with glycolic acid</a> and <a href="/journal/glutathione-cream-with-salicylic-acid/">glutathione cream with salicylic acid</a> for safe spacing. Stronger peels belong in a clinic, not at home.</p>
+        <h2>7. When to call your doctor</h2>
+        <p>Contact your dermatologist if you get blisters, oozing, crusts, swelling, burning that gets worse, or dark patches after a peel. Also ask before a peel if you are pregnant, have active acne, cold sores, eczema, or are on prescription skin medicines. For patches on both cheeks that may be melasma, a dermatologist can plan the whole treatment; a cream alone is not enough. For spots in general, see <a href="/journal/how-to-reduce-dark-spots-on-face/">how to reduce dark spots on face</a>.</p>
+        <h2>FAQ</h2>
+        <h3>Can I apply glutathione cream right after a chemical peel?</h3>
+        <p>No. Use only the cleanser, moisturiser and sunscreen your clinic recommends until peeling and redness have settled, then restart the cream slowly.</p>
+        <h3>How long after a peel can I use glutathione cream?</h3>
+        <p>When the skin looks and feels normal again, with no flaking or stinging. For a light peel this is often around a week; deeper peels take longer. Ask your clinic.</p>
+        <h3>Should I stop glutathione cream before a peel?</h3>
+        <p>Usually yes, for a couple of days before, or as long as your clinic says. Tell them every product you use.</p>
+        <h3>Will a peel and glutathione cream make my skin fair?</h3>
+        <p>No. Neither changes your natural skin colour. With sunscreen, they can help tan and marks look lighter over weeks.</p>
+        <h3>Can I use aloe vera gel after a peel?</h3>
+        <p>Plain aloe gel without fragrance or alcohol is often fine, but patch test first and follow your clinic's advice. See <a href="/journal/glutathione-cream-with-aloe-vera-gel/">glutathione cream with aloe vera gel</a>.</p>'''),
+    ('glutathione-cream-after-laser-hair-removal', 'Can you use glutathione cream after laser hair removal?',
+     'Glutathione Cream After Laser Hair Removal: Safe Timing',
+     'Can you use glutathione cream after laser hair removal? Wait until redness settles. What to pause before a session, what to use after and why sun matters.',
+     'How to use', 'Laser hair removal and glutathione cream: when to pause it before a session, what to use after, how to restart, and the sun rules between sessions.', '''
+        <p>Yes, you can use glutathione cream after laser hair removal, but not on the lasered area until redness, warmth and any small bumps have settled, which is often a day or two. Before each session, ask your clinic whether to pause active creams, since many ask you to stop them for a few days so the skin is calm on the day.</p>
+        <p>Laser hair removal on the face, upper lip, chin, underarms and legs is now common in Indian cities. The laser targets the hair root with heat, so the skin around it can feel warm, look pink and get small raised bumps for a while. Lasered skin is also more sensitive to sun. A daily brightening cream fits in fine, as long as you work around the sessions.</p>
+        <h2>1. Laser vs cream: what each does</h2>
+        <table>
+          <thead><tr><th></th><th>Laser hair removal</th><th>Glutathione cream</th></tr></thead>
+          <tbody>
+            <tr><td>Purpose</td><td>Reduces hair growth over several sessions</td><td>Helps skin look brighter and more even over weeks, with sunscreen</td></tr>
+            <tr><td>Who does it</td><td>A trained professional, ideally under a dermatologist</td><td>You, at home</td></tr>
+            <tr><td>Common after-effects</td><td>Warmth, pinkness and bumps around follicles for a day or two</td><td>Usually mild</td></tr>
+            <tr><td>Does it change skin colour?</td><td>No</td><td>No</td></tr>
+          </tbody>
+        </table>
+        <p>Laser does not make skin lighter. Some people feel the area looks "cleaner" because dark hair and shaving shadow show less, which is a different thing.</p>
+        <h2>2. Before a session</h2>
+        <ol>
+          <li><b>Tell the clinic everything you use</b>, including <a href="/">Fair N Pink Advance Radiance Cream</a> (L-glutathione, niacinamide and alpha arbutin) and any retinol, acids or prescription creams.</li>
+          <li><b>Pause active creams on the area</b> for the number of days the clinic asks; a few days is common.</li>
+          <li><b>Avoid tanning</b> in the weeks before. Tanned skin can make laser sessions harder, so sunscreen and shade matter.</li>
+          <li><b>Shave if asked</b>, but do not wax, thread or bleach the area before laser; the clinic will explain why.</li>
+          <li><b>Arrive with clean, bare skin</b>: no cream, makeup or deodorant on the area.</li>
+        </ol>
+        <h2>3. After a session: the first days</h2>
+        <ol>
+          <li><b>Cool the skin</b> with a cool, clean, damp cloth if it feels warm. No ice directly on skin.</li>
+          <li><b>Use only what the clinic suggests</b>, often a plain, fragrance-free moisturiser or soothing gel.</li>
+          <li><b>Skip hot showers, steam, saunas, swimming and the gym</b> for a day or so if advised.</li>
+          <li><b>No scrubs, bleach, peels, waxing or threading</b> on the area until the next session plan says so.</li>
+          <li><b>Sunscreen every morning</b> on lasered face or arms, SPF 30 or higher.</li>
+        </ol>
+        <h2>4. When to restart the cream</h2>
+        <table>
+          <thead><tr><th>Area</th><th>Restart when</th><th>Tip</th></tr></thead>
+          <tbody>
+            <tr><td>Upper lip and chin</td><td>Pinkness and bumps have gone, often after a day or two</td><td>Use a rice-grain amount; see <a href="/journal/glutathione-cream-for-dark-upper-lip/">dark upper lip</a></td></tr>
+            <tr><td>Full face or sides of face</td><td>Skin feels normal when you wash it</td><td>Thin layer at night first, then your usual routine</td></tr>
+            <tr><td>Underarms</td><td>No redness or stinging</td><td>Let the cream dry before deodorant; skip deodorant on the laser day</td></tr>
+            <tr><td>If skin stays red or bumpy</td><td>Wait longer</td><td>Ask your clinic before using anything active</td></tr>
+          </tbody>
+        </table>
+        <p>If the cream tingles more than usual on the first night back, wash it off and wait another night or two. For the daily steps, see <a href="/how-to-use/">how to use the cream</a>.</p>
+        <h2>5. Between sessions</h2>
+        <p>Sessions are usually several weeks apart. In between, you can use your normal routine: the cream as the label says, plus sunscreen every morning. Keep up shade and sunscreen most of all, because tan between sessions is a common reason for delays. If you shave between sessions, the same rules as in <a href="/journal/glutathione-cream-after-shaving/">glutathione cream after shaving</a> apply.</p>
+        <h2>6. Hair removal options compared</h2>
+        <table>
+          <thead><tr><th>Method</th><th>Gap before the cream</th><th>Guide</th></tr></thead>
+          <tbody>
+            <tr><td>Shaving</td><td>A few minutes to a night, on calm skin</td><td><a href="/journal/glutathione-cream-after-shaving/">After shaving</a></td></tr>
+            <tr><td>Threading or waxing</td><td>About 24 hours</td><td><a href="/journal/face-cream-after-facial-threading-waxing/">After threading and waxing</a></td></tr>
+            <tr><td>Face bleach</td><td>About 24 to 48 hours</td><td><a href="/journal/glutathione-cream-after-bleach/">After bleach</a></td></tr>
+            <tr><td>Laser</td><td>Until redness settles, and as the clinic says</td><td>This guide</td></tr>
+          </tbody>
+        </table>
+        <h2>7. When to see a dermatologist</h2>
+        <p>Contact your clinic or a dermatologist if you get blisters, crusts, burning that lasts, swelling, or new dark or light patches after laser. Also see a doctor if facial hair growth is new, thick or comes with irregular periods, since that can have a medical cause. If you are pregnant, ask your doctor before laser or any active cream.</p>
+        <h2>FAQ</h2>
+        <h3>Can I apply glutathione cream on the same day as laser?</h3>
+        <p>No. Keep the lasered area bare before the session, and use only the clinic's aftercare until redness has settled.</p>
+        <h3>Should I stop glutathione cream before laser hair removal?</h3>
+        <p>Many clinics ask you to pause active creams on the area for a few days before. Follow the gap your clinic gives.</p>
+        <h3>Can glutathione cream help dark underarms after laser?</h3>
+        <p>Once the skin has settled, it can help the area look a little more even over weeks. Shaving shadow often fades as hair reduces, but laser and cream do not change natural skin colour.</p>
+        <h3>Can I use sunscreen after laser?</h3>
+        <p>Yes. Sunscreen every morning is one of the most important steps on lasered face and arms.</p>
+        <h3>Can men use the cream after beard-line laser?</h3>
+        <p>Yes, with the same wait. See <a href="/journal/glutathione-cream-for-men/">glutathione cream for men</a>.</p>'''),
 ]
 SHORT.update({
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
@@ -6321,5 +6452,7 @@ SHORT.update({
  'glutathione-cream-with-rice-flour': 'Yes, as a soft rinse-off pack, not a scrub: mix fine rice flour with curd or rose water, leave it on about 10 minutes, rinse gently, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Once a week is enough; rice flour does not remove tan.',
  'face-steaming-with-glutathione-cream': 'Yes, but steam first and keep it to about 5 minutes from a safe distance, rinse with cool water, let your face cool for 10 to 15 minutes, then apply a thin layer of glutathione cream, with sunscreen every morning. Once a week is enough; sensitive skin should skip steam.',
  'glutathione-cream-with-toner': 'Yes. Wash, press on a gentle alcohol-free toner, wait a minute until skin is almost dry, then apply a thin layer of glutathione cream, with sunscreen every morning. Use exfoliating acid toners on separate nights at first.',
+ 'glutathione-cream-after-chemical-peel': 'Yes, but only after peeling and redness have settled. Until then use just a gentle cleanser, a plain moisturiser and sunscreen, as your clinic advises; then patch test and restart the cream with a thin layer at night, with sunscreen every morning.',
+ 'glutathione-cream-after-laser-hair-removal': 'Yes, once redness, warmth and bumps on the lasered area have settled, often after a day or two. Pause active creams before a session if your clinic asks, use only plain aftercare in between, and wear sunscreen every morning.',
 })
 ARTICLES = ARTICLES + MORE_ARTICLES
