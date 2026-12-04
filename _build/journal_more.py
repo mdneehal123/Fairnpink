@@ -6357,6 +6357,150 @@ MORE_ARTICLES = [
         <p>Yes. Sunscreen every morning is one of the most important steps on lasered face and arms.</p>
         <h3>Can men use the cream after beard-line laser?</h3>
         <p>Yes, with the same wait. See <a href="/journal/glutathione-cream-for-men/">glutathione cream for men</a>.</p>'''),
+    ('glutathione-cream-with-apple-cider-vinegar', 'Can you use apple cider vinegar with glutathione cream?',
+     'Glutathione Cream with Apple Cider Vinegar | Fair N Pink',
+     'Can you use apple cider vinegar with glutathione cream? Better not on the face. Why ACV toner can burn, what it cannot do for spots and a gentler routine.',
+     'Ingredients', 'Apple cider vinegar and glutathione cream: why an ACV toner or spot dab can sting and burn the face, what it cannot do for tan and dark spots, how to use it safely if you insist, and gentler options that suit the cream.', '''
+        <p>It is better not to use apple cider vinegar (ACV) on your face with glutathione cream. ACV is acidic and its strength varies from bottle to bottle, so as a toner or spot dab it can sting, dry or even burn the skin, and irritated skin often ends up looking darker and patchier, not brighter.</p>
+        <p>ACV toners are all over reels and blogs as a cheap "glow" or "spot remover" hack. The idea comes from the fact that vinegar is an acid, and some acids are used in skincare. But skincare acids are made at a controlled strength and pH; a kitchen bottle diluted by eye is not.</p>
+        <h2>1. What apple cider vinegar can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"ACV toner gives glowing skin"</td><td>It may make skin feel tight and squeaky for a while; that is dryness, not glow</td></tr>
+            <tr><td>"ACV removes dark spots"</td><td>No. Dark spots look lighter slowly over weeks with daily sunscreen and steady care</td></tr>
+            <tr><td>"ACV balances skin pH"</td><td>Healthy skin rebalances itself after washing; a strong acid splash can upset it instead</td></tr>
+            <tr><td>"ACV dries pimples"</td><td>It can sting open pimples and leave a burn mark that lasts longer than the pimple</td></tr>
+            <tr><td>"ACV makes skin fair"</td><td>No. ACV and glutathione cream do not change your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <p>For honest timing on spots and tan, read <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long glutathione cream takes to work</a> and <a href="/journal/how-to-reduce-dark-spots-on-face/">how to reduce dark spots on face</a>.</p>
+        <h2>2. Why ACV and an active cream are a poor pair</h2>
+        <ul>
+          <li><b>Unknown strength.</b> Kitchen ACV is not made for skin, and "a little water" means different things to different people.</li>
+          <li><b>Stinging on top of stinging.</b> If your face already tingles from new actives, an acid splash first makes the cream feel worse.</li>
+          <li><b>Irritation darkens marks.</b> On Indian skin, redness and burns often leave brown marks behind, which is the opposite of what you want.</li>
+          <li><b>Never as a spot treatment.</b> Undiluted ACV left on a pimple or dark spot overnight can cause a chemical burn.</li>
+          <li><b>Never on broken skin</b>, sunburn, or skin that was threaded, waxed, shaved or bleached that day.</li>
+        </ul>
+        <h2>3. If you still want to try it: the cautious way</h2>
+        <ol>
+          <li><b>Do it on a night you skip the glutathione cream.</b></li>
+          <li><b>Dilute a lot:</b> one teaspoon of ACV in at least four teaspoons of clean water. Weaker is safer.</li>
+          <li><b>Patch test on the jawline</b> first and wait a day.</li>
+          <li><b>Wipe it on with cotton, wait one minute, then rinse it off</b> with plain water. Do not leave it on.</li>
+          <li><b>Pat dry and use a plain moisturiser.</b></li>
+          <li><b>Stop at once</b> if it burns, stings for more than a few seconds, or leaves redness.</li>
+        </ol>
+        <p>Once a week at most. Most people are better off skipping ACV on the face completely.</p>
+        <h2>4. Gentler options that suit the cream</h2>
+        <table>
+          <thead><tr><th>What you want</th><th>Gentler choice</th><th>Guide</th></tr></thead>
+          <tbody>
+            <tr><td>A fresh splash after washing</td><td>Rose water or an alcohol-free toner</td><td><a href="/journal/rose-water-with-glutathione-cream/">Rose water</a>, <a href="/journal/glutathione-cream-with-toner/">toner</a></td></tr>
+            <tr><td>Less oil and fewer clogged pores</td><td>A gentle salicylic acid product made for the face</td><td><a href="/journal/glutathione-cream-with-salicylic-acid/">Salicylic acid</a></td></tr>
+            <tr><td>Smoother texture</td><td>A face-strength glycolic acid product, slowly</td><td><a href="/journal/glutathione-cream-with-glycolic-acid/">Glycolic acid</a></td></tr>
+            <tr><td>Calm, soothed skin</td><td>Aloe vera gel</td><td><a href="/journal/glutathione-cream-with-aloe-vera-gel/">Aloe vera gel</a></td></tr>
+          </tbody>
+        </table>
+        <p>Lemon is in the same category as ACV; see <a href="/journal/lemon-with-glutathione-cream/">lemon with glutathione cream</a>.</p>
+        <h2>5. A simple weekly plan with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not contain vinegar or any acid toner. Used for weeks with sunscreen every morning, the cream is what helps dark spots and uneven tone look more even; you do not need ACV for that.</p>
+        <ol>
+          <li><b>Every night:</b> gentle face wash, pat dry, a thin layer of the cream on face and neck.</li>
+          <li><b>Every morning:</b> face wash, light moisturiser if needed, broad-spectrum sunscreen SPF 30 or more.</li>
+          <li><b>Once a week (optional):</b> a soft rinse-off pack such as <a href="/journal/glutathione-cream-with-curd/">curd</a> before the cream.</li>
+        </ol>
+        <p>Full steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>6. If ACV has already irritated your skin</h2>
+        <ul>
+          <li>Stop ACV and pause the cream for a few nights.</li>
+          <li>Use only a gentle face wash, a plain moisturiser and sunscreen.</li>
+          <li>Do not cover redness with lemon, toothpaste, baking soda or more home packs.</li>
+          <li>Bring the cream back slowly once skin feels completely calm.</li>
+        </ul>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Patch test any new product on the jawline first. See a dermatologist if you get blisters, crusting, burning that lasts, or a dark mark where you applied ACV. Also see one for painful acne or brown patches on both cheeks that may be melasma. Ask your doctor before new active creams in pregnancy.</p>
+        <h2>FAQ</h2>
+        <h3>Can I mix apple cider vinegar into my glutathione cream?</h3>
+        <p>No. Never add vinegar to the jar. It changes the cream and makes irritation far more likely.</p>
+        <h3>Can I use ACV toner in the morning and glutathione cream at night?</h3>
+        <p>It is still better not to. If you try it, dilute it well, rinse it off, and wear sunscreen every morning.</p>
+        <h3>Does apple cider vinegar remove tan?</h3>
+        <p>No. Tan looks lighter slowly with daily sunscreen and steady care over weeks.</p>
+        <h3>Can I drink apple cider vinegar for glowing skin?</h3>
+        <p>That is a diet question, not skincare. Ask your doctor first, especially if you have acidity or take medicines.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-baking-soda', 'Can you use baking soda with glutathione cream?',
+     'Glutathione Cream with Baking Soda: Why to Skip | Fair N Pink',
+     'Can you use baking soda with glutathione cream? No. Why the baking soda hack irritates the face and can leave marks darker, plus gentler options to use.',
+     'Ingredients', 'Baking soda and glutathione cream: why a baking soda scrub or paste is too harsh for the face, why it can leave tan and dark spots looking worse, what to do if it already stung, and gentle steps that suit the cream.', '''
+        <p>No, do not use baking soda on your face with glutathione cream. Baking soda is strongly alkaline and gritty, so a baking soda paste or scrub dries and irritates the skin, and irritated skin often leaves tan, dark spots and acne marks looking darker and patchier.</p>
+        <p>The baking soda "hack" shows up in reels for blackheads, tan, dark underarms and "instant glow". It is cheap and already in the kitchen, which makes it tempting. But your face needs a gentle, slightly acidic surface to stay calm, and baking soda pushes it the other way.</p>
+        <h2>1. What baking soda can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Baking soda scrub removes tan"</td><td>No. Scrubbing irritates skin; tan looks lighter slowly with sunscreen and steady care</td></tr>
+            <tr><td>"Baking soda clears blackheads"</td><td>The nose may look cleaner for a day, then blackheads return, often with redness</td></tr>
+            <tr><td>"Baking soda dries pimples"</td><td>It can burn the skin around a pimple and leave a darker mark</td></tr>
+            <tr><td>"Baking soda gives instant glow"</td><td>Skin may look pink and tight; that is irritation, not glow</td></tr>
+            <tr><td>"Baking soda makes skin fair"</td><td>No. Baking soda and glutathione cream do not change your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <p>For honest expectations, read <a href="/journal/glutathione-cream-for-sun-tan/">glutathione cream for sun tan</a> and <a href="/journal/glutathione-cream-for-pimple-marks/">glutathione cream for pimple marks</a>.</p>
+        <h2>2. Why baking soda is a bad fit before an active cream</h2>
+        <ul>
+          <li><b>It is very alkaline.</b> It strips the skin's natural oils and protective layer, leaving it tight and dry.</li>
+          <li><b>It is gritty.</b> Rubbing it in causes tiny scratches, especially on the nose, chin and around the mouth.</li>
+          <li><b>The cream stings afterwards.</b> On stripped skin, even a gentle cream can tingle or burn.</li>
+          <li><b>Irritation can darken marks.</b> On Indian skin, redness often fades into brown marks.</li>
+          <li><b>Mixing does not help.</b> Adding baking soda to the cream, lemon or toothpaste only makes it harsher.</li>
+        </ul>
+        <h2>3. What to use instead, by goal</h2>
+        <table>
+          <thead><tr><th>Your goal</th><th>Gentler step</th><th>Guide</th></tr></thead>
+          <tbody>
+            <tr><td>Blackheads on the nose</td><td>Gentle face wash, light oil control, no scrubbing</td><td><a href="/journal/glutathione-cream-for-blackheads/">Blackheads</a></td></tr>
+            <tr><td>Dark nose or chin</td><td>Sunscreen, gentle care, patience over weeks</td><td><a href="/journal/glutathione-cream-for-dark-nose/">Dark nose</a></td></tr>
+            <tr><td>Smoother skin</td><td>A soft rinse-off pack once a week</td><td><a href="/journal/glutathione-cream-with-besan/">Besan pack</a></td></tr>
+            <tr><td>Fresh feel in summer</td><td>Cucumber or rose water</td><td><a href="/journal/glutathione-cream-with-cucumber/">Cucumber</a></td></tr>
+          </tbody>
+        </table>
+        <h2>4. If baking soda has already irritated your skin</h2>
+        <ol>
+          <li><b>Rinse gently</b> with plain cool water and pat dry. Do not rub.</li>
+          <li><b>Pause the glutathione cream</b> and any other actives for a few nights.</li>
+          <li><b>Use only a gentle face wash and a plain moisturiser</b> morning and night.</li>
+          <li><b>Wear sunscreen every morning</b>; irritated skin marks more easily in the sun.</li>
+          <li><b>Do not try another home hack</b> such as lemon, toothpaste or vinegar on top.</li>
+          <li><b>Bring the cream back slowly</b> once your skin feels completely calm.</li>
+        </ol>
+        <p>For more on calming stinging skin, see <a href="/journal/glutathione-cream-for-sensitive-skin/">glutathione cream for sensitive skin</a>.</p>
+        <h2>5. Using Fair N Pink cream the gentle way</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not contain baking soda. Used for weeks with sunscreen every morning, it can help dark spots and uneven tone look more even; harsh scrubs do not speed that up.</p>
+        <ul>
+          <li>Every night: gentle face wash, pat dry, a thin layer of the cream on face and neck.</li>
+          <li>Every morning: broad-spectrum sunscreen SPF 30 or more.</li>
+          <li>Never add anything to the jar.</li>
+        </ul>
+        <p>Full steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>6. What about underarms, elbows and knees?</h2>
+        <p>Baking soda is often suggested for dark underarms, knees and elbows too. The same problem applies: it is harsh and can leave skin rough and itchy, especially on shaved underarms. Gentle washing, a moisturiser and patience work better on body skin as well.</p>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Patch test any new product on the jawline first. See a dermatologist if your skin blisters, crusts, burns for more than a day or leaves a dark mark after a home remedy. Also see one for painful acne, velvety dark patches on the neck or underarms, or brown patches on both cheeks that may be melasma. Ask your doctor before new active creams in pregnancy.</p>
+        <h2>FAQ</h2>
+        <h3>Can I mix baking soda into my glutathione cream?</h3>
+        <p>No. Never add baking soda to the jar; it changes the cream and makes irritation more likely.</p>
+        <h3>Is a baking soda face wash okay once a week?</h3>
+        <p>It is better to skip it. A gentle face wash does the job without stripping your skin.</p>
+        <h3>Can baking soda and lemon remove dark spots?</h3>
+        <p>No. This mix is harsher still and can leave marks looking worse. See <a href="/journal/lemon-with-glutathione-cream/">lemon with glutathione cream</a>.</p>
+        <h3>Can I use glutathione cream on skin that stings after baking soda?</h3>
+        <p>Wait until the stinging and redness have gone, usually a few days, and use only a plain moisturiser until then.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
 ]
 SHORT.update({
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
@@ -6454,5 +6598,7 @@ SHORT.update({
  'glutathione-cream-with-toner': 'Yes. Wash, press on a gentle alcohol-free toner, wait a minute until skin is almost dry, then apply a thin layer of glutathione cream, with sunscreen every morning. Use exfoliating acid toners on separate nights at first.',
  'glutathione-cream-after-chemical-peel': 'Yes, but only after peeling and redness have settled. Until then use just a gentle cleanser, a plain moisturiser and sunscreen, as your clinic advises; then patch test and restart the cream with a thin layer at night, with sunscreen every morning.',
  'glutathione-cream-after-laser-hair-removal': 'Yes, once redness, warmth and bumps on the lasered area have settled, often after a day or two. Pause active creams before a session if your clinic asks, use only plain aftercare in between, and wear sunscreen every morning.',
+ 'glutathione-cream-with-apple-cider-vinegar': 'Better not on the face. Apple cider vinegar is acidic and its strength varies, so as a toner or spot dab it can sting, dry or burn skin and leave marks darker. Use a gentle alcohol-free toner or rose water instead, the cream at night and sunscreen every morning.',
+ 'glutathione-cream-with-baking-soda': 'No. Baking soda is strongly alkaline and gritty, so a paste or scrub dries and irritates the face and can leave tan and marks looking darker. Use a gentle face wash, the glutathione cream at night and sunscreen every morning instead.',
 })
 ARTICLES = ARTICLES + MORE_ARTICLES
