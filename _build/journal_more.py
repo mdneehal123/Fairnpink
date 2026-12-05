@@ -6501,6 +6501,142 @@ MORE_ARTICLES = [
         <p>Wait until the stinging and redness have gone, usually a few days, and use only a plain moisturiser until then.</p>
         <h3>Does glutathione cream make skin fair?</h3>
         <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-methi', 'Can you use a methi face pack with glutathione cream?',
+     'Glutathione Cream with Methi Pack: How to Use | Fair N Pink',
+     'Can you use a methi (fenugreek) face pack with glutathione cream? Yes, as a rinse-off step first. A simple pack, what it cannot do and who should skip it.',
+     'Ingredients', 'Methi (fenugreek) face pack and glutathione cream: how to make a simple rinse-off pack, the right order with the cream, why never to mix it into the jar, what methi cannot do and who should skip it.', '''
+        <p>Yes, you can use a methi (fenugreek) face pack with glutathione cream, as a separate rinse-off step: apply the pack on clean skin, rinse after 10 to 15 minutes, pat dry, then a thin layer of the cream. Never mix methi paste or methi water into the jar, and wear sunscreen every morning.</p>
+        <p>Methi seeds are in almost every Indian kitchen, and soaked, ground methi is a common home pack for oily skin and pimples, often mixed with curd or honey. It can leave skin feeling clean and soft. It is still a kitchen pack, not a treatment, so it is worth using gently and with realistic expectations.</p>
+        <h2>1. What a methi pack can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Methi pack controls oil"</td><td>Skin may feel less greasy for a few hours after rinsing; oil comes back</td></tr>
+            <tr><td>"Methi clears pimples"</td><td>Not reliably. Painful or frequent pimples need a dermatologist</td></tr>
+            <tr><td>"Methi removes tan and dark spots"</td><td>No. Marks look lighter slowly with sunscreen and steady care over weeks</td></tr>
+            <tr><td>"Methi gives instant glow"</td><td>A fresh, clean feel for the evening, not a lasting change</td></tr>
+            <tr><td>"Methi makes skin fair"</td><td>No. Neither methi nor glutathione cream changes your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <p>For honest timelines, read <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long glutathione cream takes to work</a> and <a href="/journal/glutathione-cream-for-pimple-marks/">glutathione cream for pimple marks</a>.</p>
+        <h2>2. A simple methi face pack</h2>
+        <ol>
+          <li><b>Soak</b> 1 teaspoon of methi seeds in a little water overnight.</li>
+          <li><b>Grind</b> them in the morning to a smooth paste. Leave no hard bits; rough seed pieces scratch the skin.</li>
+          <li><b>Mix</b> with 1 teaspoon of plain curd for normal or oily skin, or a few drops of honey for dry skin.</li>
+          <li><b>Patch test</b> on your jawline and wait a day before using it on the whole face.</li>
+          <li><b>Apply a thin layer</b> on clean skin, avoiding the eyes and lips.</li>
+          <li><b>Rinse after 10 to 15 minutes</b> with lukewarm water, before it dries hard and starts pulling. Rinse at once if it stings.</li>
+          <li><b>Pat dry</b> and move to the cream.</li>
+        </ol>
+        <p>Use fresh paste each time and throw away what is left. Other gentle packs: <a href="/journal/glutathione-cream-with-curd/">curd</a> and <a href="/journal/glutathione-cream-with-honey/">honey</a>.</p>
+        <h2>3. Using the pack with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not contain methi.</p>
+        <table>
+          <thead><tr><th>When</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Pack evening (once or twice a week)</td><td>Methi pack, rinse, pat dry, then a thin layer of the cream on face and neck</td></tr>
+            <tr><td>Other evenings</td><td>Gentle face wash, pat dry, thin layer of the cream</td></tr>
+            <tr><td>Every morning</td><td>Gentle face wash and broad-spectrum sunscreen SPF 30 or more</td></tr>
+          </tbody>
+        </table>
+        <p>If the cream tingles after the pack, skip it that night and use a plain moisturiser instead. Full steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>4. Why not mix methi into the cream</h2>
+        <ul>
+          <li><b>It spoils the jar.</b> Wet paste and methi water bring water and germs into the cream.</li>
+          <li><b>It changes the texture.</b> Seed bits make the cream gritty and uneven.</li>
+          <li><b>It hides reactions.</b> If your skin reacts, you will not know whether it was the methi or the cream.</li>
+          <li><b>It does not help more.</b> Mixing does not make either work faster.</li>
+        </ul>
+        <h2>5. Methi for oily skin and pimples: be realistic</h2>
+        <p>Oily skin in Indian summers and monsoon often feels better with a light routine: a gentle face wash twice a day, a thin cream and sunscreen. A methi pack once a week can be part of that, but scrubbing or packing daily usually makes skin oilier and more irritated. See <a href="/journal/glutathione-cream-for-oily-skin/">glutathione cream for oily skin</a> and <a href="/journal/glutathione-cream-for-acne-prone-skin/">glutathione cream for acne-prone skin</a>.</p>
+        <h2>6. Who should skip the methi pack</h2>
+        <ul>
+          <li>People with a legume allergy. Methi is a legume, like chickpeas and peanuts, so skip it if those affect you.</li>
+          <li>Sensitive or very dry skin, especially in December and January; see the <a href="/journal/glutathione-cream-in-winter/">winter guide</a>.</li>
+          <li>Skin that is freshly waxed, threaded, shaved, bleached or sunburnt.</li>
+          <li>Broken skin or open, painful pimples.</li>
+        </ul>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Stop the pack if you see redness, itching, burning or small bumps. See a dermatologist for painful or cystic pimples, a rash that spreads, or brown patches on both cheeks that may be melasma; home packs are not the answer for those. Ask your doctor before new active creams in pregnancy.</p>
+        <h2>FAQ</h2>
+        <h3>Can I mix methi powder into my glutathione cream?</h3>
+        <p>No. Never add anything to the jar. Use the methi pack first, rinse it off, then apply the cream.</p>
+        <h3>Can I use methi water as a toner before the cream?</h3>
+        <p>Freshly made methi water dabbed on with clean cotton is fine for most skin if it does not sting. Make it fresh each time and do not store it for days.</p>
+        <h3>How often can I use a methi face pack?</h3>
+        <p>Once or twice a week is enough. Daily packs can dry and irritate the skin.</p>
+        <h3>Can I use the methi pack in the morning?</h3>
+        <p>Yes, if you rinse it off well, then use the cream if you like, and always finish with sunscreen.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-sugar-scrub', 'Can you use a sugar scrub with glutathione cream?',
+     'Glutathione Cream with Sugar Scrub: Safe or Not? | Fair N Pink',
+     'Can you use a sugar scrub with glutathione cream? Only gently, once a week at most, and not on the same night. How to scrub safely and gentler options.',
+     'Ingredients', 'Sugar scrub and glutathione cream: why sugar crystals can be harsh on the face, a gentler way to scrub, why to keep the cream for the next night, and softer packs to use instead.', '''
+        <p>You can use a sugar scrub with glutathione cream only gently and not often: once a week at most, with very light pressure, then a plain moisturiser that night and the cream from the next night. On the face, a softer exfoliant such as a rice flour or oats pack is usually kinder than sugar crystals.</p>
+        <p>Sugar and honey scrubs are a favourite home hack for lips, dull skin and tan. Sugar is cheap and dissolves in water, so it feels safer than salt or walnut scrubs. But the crystals have sharp edges, and rubbing them on the face can leave it red and sore, which is the last thing you want before an active cream.</p>
+        <h2>1. What a sugar scrub can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Sugar scrub removes tan"</td><td>No. It removes some loose dead skin; tan looks lighter slowly with sunscreen and steady care</td></tr>
+            <tr><td>"Scrub first so the cream works better"</td><td>Scrubbed skin often stings with any cream; it does not make results faster</td></tr>
+            <tr><td>"Sugar clears blackheads"</td><td>The nose may look smoother for a day; blackheads come back, often with redness</td></tr>
+            <tr><td>"Sugar and honey soften lips"</td><td>A very gentle lip scrub now and then can help flaky lips feel smoother</td></tr>
+            <tr><td>"Sugar scrub makes skin fair"</td><td>No. Neither a scrub nor glutathione cream changes your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <p>For honest expectations, read <a href="/journal/glutathione-cream-for-sun-tan/">glutathione cream for sun tan</a> and <a href="/journal/glutathione-cream-for-blackheads/">glutathione cream for blackheads</a>.</p>
+        <h2>2. If you want to use a sugar scrub on your face</h2>
+        <ol>
+          <li><b>Choose fine sugar</b>, not big crystals. Powdered sugar mixed with honey is softer still.</li>
+          <li><b>Mix</b> half a teaspoon of sugar with 1 teaspoon of honey or plain curd so it is a wet paste, not dry grains.</li>
+          <li><b>Wet your face</b> first so the scrub glides.</li>
+          <li><b>Use only your fingertips and almost no pressure</b>, in small circles, for 20 to 30 seconds. Skip active pimples and the area around the eyes.</li>
+          <li><b>Rinse</b> with lukewarm water and pat dry. Do not rub with the towel.</li>
+          <li><b>Use a plain moisturiser that night</b>, not the cream, and go back to the cream the next night.</li>
+        </ol>
+        <p>Gentler options for the face: <a href="/journal/glutathione-cream-with-rice-flour/">rice flour pack</a>, <a href="/journal/glutathione-cream-with-oats/">oats pack</a> and <a href="/journal/glutathione-cream-with-besan/">besan pack</a>.</p>
+        <h2>3. Using it with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It is applied in a thin layer at night on clean skin, and it does not need a scrub to work.</p>
+        <table>
+          <thead><tr><th>When</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Scrub night (once a week at most)</td><td>Gentle sugar scrub, rinse, plain moisturiser only</td></tr>
+            <tr><td>Other nights</td><td>Gentle face wash, pat dry, thin layer of the cream on face and neck</td></tr>
+            <tr><td>Every morning</td><td>Gentle face wash and broad-spectrum sunscreen SPF 30 or more</td></tr>
+          </tbody>
+        </table>
+        <p>Full steps are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>4. Why not mix sugar into the cream</h2>
+        <ul>
+          <li><b>It turns the cream into a scrub.</b> You would be rubbing grains into your skin every night.</li>
+          <li><b>It spoils the jar.</b> Sugar and wet fingers bring water and germs into the cream.</li>
+          <li><b>It makes stinging more likely.</b> Scratched skin reacts more to any active cream.</li>
+        </ul>
+        <h2>5. Lips, knees and elbows</h2>
+        <p>Body skin is thicker, so a sugar scrub on rough knees and elbows once a week is usually fine, followed by a moisturiser. For lips, use the gentlest touch, then lip balm; keep the cream itself off the lips. Dark knees and elbows look better over weeks with moisturiser and sun protection, not hard scrubbing.</p>
+        <h2>6. Who should skip sugar scrubs</h2>
+        <ul>
+          <li>Acne-prone skin with active pimples; scrubbing can spread irritation and leave darker marks. See <a href="/journal/glutathione-cream-for-acne-prone-skin/">glutathione cream for acne-prone skin</a>.</li>
+          <li>Sensitive skin; see <a href="/journal/glutathione-cream-for-sensitive-skin/">glutathione cream for sensitive skin</a>.</li>
+          <li>Very dry, flaky winter skin, which needs moisture, not scrubbing; see <a href="/journal/glutathione-cream-for-dry-skin/">glutathione cream for dry skin</a>.</li>
+          <li>Skin that is freshly waxed, threaded, shaved, bleached, peeled or sunburnt.</li>
+        </ul>
+        <h2>7. If a scrub has already irritated your skin</h2>
+        <p>Rinse with cool water, pause the cream and any other actives for a few nights, use only a gentle face wash and plain moisturiser, and wear sunscreen every morning. Bring the cream back once your skin feels completely calm. See a dermatologist if your skin blisters, crusts, burns for more than a day or leaves a dark mark, or for painful acne or patches that may be melasma.</p>
+        <h2>FAQ</h2>
+        <h3>Can I mix sugar into my glutathione cream?</h3>
+        <p>No. Never add anything to the jar. Scrub separately, rinse, and use the cream on another night.</p>
+        <h3>Can I apply glutathione cream right after a sugar scrub?</h3>
+        <p>It is safer to wait until the next night. Freshly scrubbed skin often stings with any cream.</p>
+        <h3>Is a sugar and lemon scrub good for tan?</h3>
+        <p>No. Lemon makes it harsher and can irritate the skin. See <a href="/journal/lemon-with-glutathione-cream/">lemon with glutathione cream</a>.</p>
+        <h3>How often should I scrub my face?</h3>
+        <p>Once a week at most, and many people need it less. Oily skin does not need more scrubbing.</p>
+        <h3>Does glutathione cream make skin fair?</h3>
+        <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
 ]
 SHORT.update({
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
@@ -6600,5 +6736,7 @@ SHORT.update({
  'glutathione-cream-after-laser-hair-removal': 'Yes, once redness, warmth and bumps on the lasered area have settled, often after a day or two. Pause active creams before a session if your clinic asks, use only plain aftercare in between, and wear sunscreen every morning.',
  'glutathione-cream-with-apple-cider-vinegar': 'Better not on the face. Apple cider vinegar is acidic and its strength varies, so as a toner or spot dab it can sting, dry or burn skin and leave marks darker. Use a gentle alcohol-free toner or rose water instead, the cream at night and sunscreen every morning.',
  'glutathione-cream-with-baking-soda': 'No. Baking soda is strongly alkaline and gritty, so a paste or scrub dries and irritates the face and can leave tan and marks looking darker. Use a gentle face wash, the glutathione cream at night and sunscreen every morning instead.',
+ 'glutathione-cream-with-methi': 'Yes, as a separate step: apply a simple methi (fenugreek) pack on clean skin, rinse after 10 to 15 minutes, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Never mix methi into the jar; a home pack will not remove spots or change skin colour.',
+ 'glutathione-cream-with-sugar-scrub': 'Only gently: a fine sugar and honey scrub once a week at most, with very light pressure, then a plain moisturiser that night and the glutathione cream from the next night. Scrubbing does not make the cream work faster, and rice flour or oats packs are softer on the face.',
 })
 ARTICLES = ARTICLES + MORE_ARTICLES
