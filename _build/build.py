@@ -792,7 +792,14 @@ page('/about/', 'About Fair N Pink | The Brand Behind Advance Radiance Cream',
      body, crumbs='About')
 
 # ---------------- Original ----------------
-body = top('Your jar', 'What your Fair N Pink jar should look like', 'The box, the jar and the seal, so you know what to expect when your parcel arrives.') + '''    <section>
+# Weekly SEO booster, 2026-12-06: direct answer, five checks, warning signs and questions.
+ORIGINAL_FAQ = [
+    ('How do I know my Fair N Pink cream is original?', 'Buy it from fairnpink.in or our WhatsApp number, check that the seal is unbroken, and compare the box and silver jar with the photo on this page. If something looks different, do not use it and send us photos.'),
+    ('Where can I buy original Fair N Pink cream?', 'On this website or on WhatsApp at +91 99808 81230. Every order we send is packed and sealed by our team in Bhatkal.'),
+    ('What is the MRP of Fair N Pink cream?', 'The MRP printed on the box is ₹1,200 a jar. On fairnpink.in one jar is ₹999, inclusive of taxes.'),
+    ('What should I do if the seal is broken?', 'Do not use the jar. Message us on WhatsApp with clear photos of the box, jar and seal, and we will help.'),
+]
+body = top('Your jar', 'What your Fair N Pink jar should look like', 'To check an original Fair N Pink cream, buy it from fairnpink.in or our WhatsApp number, then match the box, the silver jar and the unbroken seal with this page. If anything looks different, do not use the jar: send us photos.') + '''    <section>
       <div class="split">
         <img src="/assets/jar-and-box.webp" alt="Fair N Pink Advance Radiance Cream: silver jar with clear faceted lid beside its white box with the red leaf logo" width="1000" height="1000">
         <div class="prose">
@@ -808,10 +815,26 @@ body = top('Your jar', 'What your Fair N Pink jar should look like', 'The box, t
 ''' % NET + sec('Not sure about a jar?', 'Send us photos', '', '''      <div class="prose">
         <p>Every order placed on fairnpink.in is packed and sent sealed by our team in Bhatkal. If a jar looks different from this page or the seal is broken, do not use it: send us clear photos of the box and jar on WhatsApp and we will help.</p>
         <p><a class="btn inline" href="%s" target="_blank" rel="noopener">Send photos on WhatsApp</a></p>
-      </div>''' % wa_link('Hello, I want to check my Fair N Pink jar. Photos attached.')) + CTA
-page('/original/', 'Fair N Pink Cream Box, Jar and Seal: What to Expect',
-     'What a Fair N Pink Advance Radiance Cream box, jar and seal look like, and what to do if a jar looks different or the seal is broken.',
-     body, crumbs='Check your jar')
+      </div>''' % wa_link('Hello, I want to check my Fair N Pink jar. Photos attached.')) + sec('Quick check', 'Five checks before you open a jar', '', '''      <div class="prose">
+        <ol>
+          <li><b>Where you bought it.</b> Orders on fairnpink.in and our WhatsApp number are packed and sent sealed by our own team in Bhatkal.</li>
+          <li><b>The box.</b> White, with the Fair N Pink name and red three-leaf mark at the top, the words Advance Radiance Cream, a red band, the net weight (''' + NET + ''') and a barcode.</li>
+          <li><b>The MRP.</b> The MRP printed on the box is ₹1,200 a jar. A price far below what the brand charges is a reason to ask questions before you buy.</li>
+          <li><b>The jar and seal.</b> A silver jar with a mirror-finish band and a clear faceted lid, and a seal that is not broken or lifted.</li>
+          <li><b>The cream.</b> A soft pink cream. If the colour or smell seems odd, or the jar looks used, do not apply it.</li>
+        </ol>
+      </div>''') + sec('Be careful', 'Warning signs on a listing or a jar', '', '''      <div class="prose">
+        <ul>
+          <li>An unsealed or opened jar, or a box with labels pasted over it.</li>
+          <li>A seller with no name, address or phone number you can reach.</li>
+          <li>Claims of fairness, whitening or results in a set number of days. We never make those promises: the cream is a cosmetic that helps skin look brighter and more even with regular use and daily sunscreen.</li>
+          <li>A different jar size, colour or ingredient list. Creams with similar names are sold in other countries in different sizes and formulas; ours is Advance Radiance Cream with glutathione, niacinamide and alpha arbutin.</li>
+        </ul>
+        <p>For the full list of what is inside, see the <a href="/ingredients/">ingredients</a>. Ordering for the first time? Read <a href="/journal/buy-fair-n-pink-cream-online/">how to buy Fair N Pink cream online</a> and the <a href="/journal/fair-n-pink-cream-price/">price for every pack</a>.</p>
+      </div>''') + sec('Questions', 'Checking your jar: common questions', '', faq_html(ORIGINAL_FAQ)) + CTA
+page('/original/', 'Original Fair N Pink Cream: Check the Box, Jar and Seal',
+     'How to check an original Fair N Pink cream: what the box, jar, seal and MRP look like, warning signs on a listing, and what to do if a jar looks different.',
+     body, crumbs='Check your jar', schema=[faq_schema(ORIGINAL_FAQ)])
 
 # ---------------- FAQ ----------------
 FAQ = [

@@ -111,6 +111,7 @@ MORE_ARTICLES = [
             <tr><td>All year</td><td>Sunscreen every morning; without it, tan and spots keep coming back</td></tr>
           </tbody>
         </table></div>
+        <p>If your limit is ₹1,000, read <a href="/journal/face-cream-for-glowing-skin-under-1000/">face cream for glowing skin under ₹1,000</a> for what to expect at that price.</p>
         <h2>FAQ</h2>
         <h3>How do I know a glutathione cream is genuine?</h3>
         <p>Buy from the brand or a seller it names, check the seal, batch number and use-before date, and compare the pack with the brand's photos. Be wary of very low prices from unknown sellers.</p>
@@ -304,6 +305,7 @@ MORE_ARTICLES = [
           <li><b>Glutathione</b>, an antioxidant used in creams for a radiant-looking complexion</li>
           <li><b>Moisturising base</b> so skin feels soft by morning</li>
         </ul>
+        <p>Choosing a cream on a budget? See <a href="/journal/face-cream-for-glowing-skin-under-1000/">face cream for glowing skin under ₹1,000</a>.</p>
         <h2>The routine</h2>
         <p><b>Night:</b> mild cleanser, then a pea-sized amount of night cream.<br><b>Morning:</b> mild cleanser, a light cream, then sunscreen.</p>
         <p>Drink water, sleep seven to eight hours, and skip harsh scrubs.</p>
@@ -314,7 +316,7 @@ MORE_ARTICLES = [
      'Face Cream for Glowing Skin Under ₹1,000: Buyer\'s Guide',
      'Face cream for glowing skin under ₹1,000 in India: ingredients worth paying for, texture by skin type, red flags, price per gram and day and night use.',
      'Buying guide', 'What a good cream under ₹1,000 should contain.', '''
-        <p>Under ₹1,000 you can get a good face cream for glowing-looking skin if it contains proven ingredients such as niacinamide, alpha arbutin or glutathione, lists them clearly and is free from steroids and mercury. Value depends on the ingredients and grams, not on the price alone.</p>
+        <p>Under ₹1,000 you can get a good face cream for glowing-looking skin if it contains well-known ingredients such as niacinamide, alpha arbutin or glutathione, lists them clearly and is free from steroids and mercury. Use it with sunscreen every morning: value depends on the ingredients, the grams and daily use, not on the price alone.</p>
         <h2>What to expect at this price</h2>
         <ul>
           <li>A clear ingredient list with at least one or two active ingredients</li>
@@ -351,6 +353,15 @@ MORE_ARTICLES = [
           <li>No full ingredient list, or no company name and contact on the pack.</li>
           <li>Unsealed jars from unknown sellers, or a price far below what the brand charges.</li>
         </ul>
+        <h2>Day cream with SPF, or cream plus sunscreen?</h2>
+        <p>A day cream with a little SPF is handy, but most people do not apply enough of a cream to get the sun protection printed on it. Under ₹1,000, a face cream plus a separate sunscreen of SPF 30 or more, applied generously, usually protects better. Our guide to <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a> shows the right order.</p>
+        <h2>Where to buy at this price</h2>
+        <ul>
+          <li>Buy from the brand or a seller that shows its name, address and phone number.</li>
+          <li>Check that the jar or tube arrives sealed, and that the box shows the MRP and net weight.</li>
+          <li>Prefer sellers that offer Cash on Delivery and a clear return policy for damaged items.</li>
+        </ul>
+        <p>For Fair N Pink, see <a href="/journal/buy-fair-n-pink-cream-online/">how to buy Fair N Pink cream online</a> and <a href="/original/">how to check your jar</a>.</p>
         <h2>One cream for day and night, or two?</h2>
         <p>Under ₹1,000 it usually makes more sense to buy one good cream you can use morning and night, plus a sunscreen, than two cheaper creams. If you want a separate cream for the night, see how to choose the <a href="/journal/best-night-cream-for-glowing-skin/">best night cream for glowing skin</a>.</p>
         <h2>FAQ</h2>
@@ -361,7 +372,13 @@ MORE_ARTICLES = [
         <h3>Can I use the same cream in the day and at night?</h3>
         <p>Many creams are made for both. In the morning, always add sunscreen on top.</p>
         <h3>Do I need sunscreen as well?</h3>
-        <p>Yes. Budget for a sunscreen too. Without it, the sun keeps undoing what the cream does.</p>'''),
+        <p>Yes. Budget for a sunscreen too. Without it, the sun keeps undoing what the cream does.</p>
+        <h3>Is a cheaper cream as good as one close to ₹1,000?</h3>
+        <p>Sometimes. Compare the ingredient list and the price per gram rather than the price on the box. A small jar with useful actives can be better value than a big tube that is mostly a basic moisturiser.</p>
+        <h3>Which face cream under ₹1,000 suits oily skin?</h3>
+        <p>A light cream used in a thin layer, mostly at night in humid weather, with a gel sunscreen in the morning. See <a href="/journal/glutathione-cream-for-oily-skin/">glutathione cream for oily skin</a>.</p>
+        <h3>Can men use the same face cream for glowing skin?</h3>
+        <p>Yes. Face creams are not made for one gender; apply it after shaving once the skin has calmed.</p>'''),
 
     ('glutathione-cream-with-retinol', 'Can you use glutathione cream with retinol?',
      'Glutathione Cream With Retinol: Can You Use Them Together?',
@@ -836,6 +853,7 @@ MORE_ARTICLES = [
         <h2>8. When to see a dermatologist</h2>
         <p>See a dermatologist if your acne is painful, cystic or leaves new marks every month, if you have pitted or raised scars, or if marks do not change at all after three months of sunscreen and gentle care. Dermatologists can treat active acne and scars in ways a face cream cannot.</p>
         <p>Marks and patchy areas together? See how to choose a <a href="/journal/face-cream-for-uneven-skin-tone/">face cream for uneven skin tone</a>.</p>
+        <p>If your skin is oily as well, read <a href="/journal/glutathione-cream-for-oily-skin/">glutathione cream for oily skin</a> for how much to apply and when.</p>
         <h2>FAQ</h2>
         <h3>Does glutathione cream remove pimple marks?</h3>
         <p>No cream removes marks overnight. A cream with glutathione, niacinamide and alpha arbutin can help dark pimple marks look lighter over eight weeks or more, with daily sunscreen.</p>
@@ -946,6 +964,8 @@ MORE_ARTICLES = [
           </tbody>
         </table>
         <p>Morning and night use is explained in more detail in <a href="/journal/can-we-use-glutathione-cream-daily/">can we use glutathione cream daily</a>.</p>
+        <h2>Cream, gel or lotion: does the texture matter?</h2>
+        <p>Oily skin often prefers gels and light lotions, but a cream can suit it too when it is spread thin. What matters more is the amount you use and what else you layer with it. If a cream feels heavy in July but fine in January, keep it for nights in the humid months and use it morning and night in winter. Avoid adding oils, balms or a second heavy moisturiser on top.</p>
         <h2>4. Step by step at night</h2>
         <ol>
           <li>Wash with a mild face wash and lukewarm water. If you wore sunscreen or makeup all day, wash twice.</li>
@@ -980,7 +1000,11 @@ MORE_ARTICLES = [
         <h3>Do I need a separate moisturiser?</h3>
         <p>Usually not on oily skin. The cream is enough; add a plain moisturiser only if your skin feels tight, for example in winter or after a long day in AC.</p>
         <h3>How long before I notice a difference?</h3>
-        <p>Skin changes slowly and results differ from person to person. Give it several weeks of daily use with sunscreen before you judge it.</p>'''),
+        <p>Skin changes slowly and results differ from person to person. Give it several weeks of daily use with sunscreen before you judge it.</p>
+        <h3>Is glutathione cream good for oily, acne-prone skin?</h3>
+        <p>It can be used in a thin layer on a clean face, but it is not an acne treatment. If you break out easily, start at night only and add it slowly. See <a href="/journal/glutathione-cream-for-acne-prone-skin/">glutathione cream for acne-prone skin</a>.</p>
+        <h3>Can I use it with a salicylic acid face wash?</h3>
+        <p>Yes, many people with oily skin do. Wash, pat dry, then apply the cream. If your skin turns dry or stings, use the salicylic wash once a day only. Read <a href="/journal/glutathione-cream-with-salicylic-acid/">glutathione cream with salicylic acid</a>.</p>'''),
     ('glutathione-and-niacinamide-together', 'Glutathione and niacinamide together: can you use them, and how?',
      'Glutathione and Niacinamide Together: How to Use Both',
      'Can you use glutathione and niacinamide together? Yes. How to layer them, morning vs night, what not to mix, a simple routine table and safety tips for India.',

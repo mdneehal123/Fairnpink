@@ -34,6 +34,7 @@ ARTICLES = [
         <p>One jar holds %(net)s, so ₹999 works out to about ₹100 a gram, or about ₹90 a gram when you pay online. Only a pea-sized amount is needed for the face and neck, so judge the price by how many weeks a jar lasts you, not by its size alone. If your budget is about ₹1,000, our guide to a <a href="/journal/face-cream-for-glowing-skin-under-1000/">face cream for glowing skin under ₹1,000</a> explains what to expect at this price.</p>
         <h2>Same name, different product</h2>
         <p>Creams with similar names, such as "Fair &amp; Pink", are also sold outside India, for example in Pakistan, in different sizes and with different formulas. They are not this product and their prices are not our prices. The cream on this website is Fair N Pink Advance Radiance Cream, a %(net)s jar made by Beauty Mart Pvt Ltd, Bhatkal, Karnataka.</p>
+        <p>Wondering what you get for the price? Read <a href="/journal/fair-n-pink-cream-benefits/">Fair N Pink cream benefits</a>.</p>
         <h2>FAQ</h2>
         <h3>What is the price of Fair N Pink cream?</h3>
         <p>₹999 for one %(net)s jar on fairnpink.in, or ₹899 if you pay online. A pack of 2 is ₹1,899 and a pack of 3 is ₹2,699.</p>
@@ -47,7 +48,7 @@ ARTICLES = [
      'Fair N Pink Cream Benefits and Uses: An Honest Guide',
      'Fair N Pink cream benefits and uses: what glutathione, niacinamide and alpha arbutin do, how to use it, who it suits and what no face cream can promise.',
      'Benefits', 'What the cream is used for, and the limits of any face cream.', '''
-        <p>Fair N Pink Advance Radiance Cream is a daily face cream. People use it to help their skin look brighter, more even and better moisturised, thanks to glutathione, niacinamide and alpha arbutin. This page explains where those benefits come from and where they stop.</p>
+        <p>The main Fair N Pink cream benefits are brighter-looking, more even skin and softer, moisturised skin, from a daily face cream with glutathione, niacinamide and alpha arbutin. Used morning and night with sunscreen, it can also help dark spots and tan look lighter over weeks; it does not change your natural skin tone. This page explains where those benefits come from and where they stop.</p>
         <h2>What it is used for</h2>
         <ul>
           <li>Helping dull skin look brighter and fresher</li>
@@ -83,6 +84,20 @@ ARTICLES = [
         </ol>
         <h2>Who it suits</h2>
         <p>Men and women with most skin types can use it. Oily skin needs only a thin layer, and sensitive skin should patch test first because the cream contains fragrance. Read <a href="/journal/who-can-use-fair-n-pink-cream/">who can use Fair N Pink cream</a> and <a href="/journal/fair-n-pink-cream-side-effects/">its side effects and safety</a>.</p>
+        <h2>Uses for common concerns</h2>
+        <table>
+          <thead><tr><th>Concern</th><th>What is realistic</th><th>Read more</th></tr></thead>
+          <tbody>
+            <tr><td>Dull, tired-looking skin</td><td>Skin can look fresher and feel softer as it stays moisturised</td><td><a href="/journal/night-cream-for-dull-skin/">Night cream for dull skin</a></td></tr>
+            <tr><td>Sun tan</td><td>Recent tan can look lighter over weeks, only with sunscreen every morning</td><td><a href="/journal/glutathione-cream-for-sun-tan/">Glutathione cream for sun tan</a></td></tr>
+            <tr><td>Marks left by pimples</td><td>Flat marks can look lighter gradually; active pimples need their own care</td><td><a href="/journal/glutathione-cream-for-pimple-marks/">Glutathione cream for pimple marks</a></td></tr>
+            <tr><td>Uneven, patchy tone</td><td>Skin can look more even over two months or more</td><td><a href="/journal/face-cream-for-uneven-skin-tone/">Face cream for uneven skin tone</a></td></tr>
+            <tr><td>Dry skin in winter</td><td>A comfortable, moisturised feel; add a plain moisturiser if needed</td><td><a href="/journal/glutathione-cream-in-winter/">Glutathione cream in winter</a></td></tr>
+          </tbody>
+        </table>
+        <h2>Using it with other products</h2>
+        <p>Keep the routine simple: a mild face wash, the cream, and sunscreen in the morning. If you already use a vitamin C serum, retinol or an exfoliating acid, do not start everything on the same day; add one product at a time so you know what suits you. Apply the cream before makeup and let it settle for a minute or two. See <a href="/journal/glutathione-cream-with-retinol/">glutathione cream with retinol</a> and <a href="/journal/glutathione-cream-before-makeup/">glutathione cream before makeup</a>.</p>
+        <p>Ready to try it? See <a href="/journal/buy-fair-n-pink-cream-online/">how to buy Fair N Pink cream online</a> with Cash on Delivery, and <a href="/original/">how to check an original Fair N Pink jar</a> when it arrives.</p>
         <h2>FAQ</h2>
         <h3>Does Fair N Pink cream make skin fair?</h3>
         <p>No. Despite the name, it does not change your natural skin tone, and no honest cream promises that. It helps skin look brighter, more even and moisturised with regular use and sunscreen.</p>
@@ -91,7 +106,13 @@ ARTICLES = [
         <h3>Can I use it every day?</h3>
         <p>Yes. It is made for daily use, morning and night. If you use it once a day, use it at night.</p>
         <h3>How long before I notice a difference?</h3>
-        <p>Skin usually feels softer within the first week. Judge the look of tone and spots after four to eight weeks. See <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long glutathione cream takes to work</a>.</p>'''),
+        <p>Skin usually feels softer within the first week. Judge the look of tone and spots after four to eight weeks. See <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long glutathione cream takes to work</a>.</p>
+        <h3>Can men use Fair N Pink cream?</h3>
+        <p>Yes. The benefits are the same for men. Apply it after shaving once the skin has settled, and use a thin layer on oily skin. See <a href="/journal/glutathione-cream-for-men/">glutathione cream for men</a>.</p>
+        <h3>Is Fair N Pink cream good for pimples?</h3>
+        <p>It is not an acne treatment. Its niacinamide and alpha arbutin can help marks left by old pimples look lighter over time. For painful or frequent pimples, see a dermatologist.</p>
+        <h3>Can I use it on my body or underarms?</h3>
+        <p>It is made and sized as a face cream, so a jar is used up quickly on large areas. Underarm and body skin is also more easily irritated; patch test first and stop if it stings.</p>'''),
     ('fair-n-pink-cream-side-effects', 'Fair N Pink cream side effects and safety',
      'Fair N Pink Cream Side Effects: Is It Safe to Use?',
      'Fair N Pink cream side effects: normal tingling vs a reaction, why it is not a steroid cream, seasons and waxing, a 24-hour patch test and what to do.',
@@ -139,6 +160,7 @@ ARTICLES = [
             <tr><td>Acne-prone skin</td><td>Clogged feeling if you use too much</td><td>Pea-sized amount only; see a doctor for painful acne</td></tr>
           </tbody>
         </table></div>
+        <p>Use only a sealed jar: see <a href="/original/">how to check an original Fair N Pink cream</a> before you open it.</p>
         <h2>FAQ</h2>
         <h3>Can Fair N Pink cream cause pimples?</h3>
         <p>Any cream can feel heavy on acne-prone skin if you use too much. Keep to a pea-sized amount, wash gently, and see a doctor if pimples are painful or keep coming.</p>
@@ -196,6 +218,7 @@ ARTICLES = [
           <li>Use sunscreen every morning. Sun exposure brings dark spots back faster than any cream can fade them.</li>
           <li>Patch test first. A little warmth or tingling in the first days is common with niacinamide and usually settles.</li>
         </ul>
+        <p>For what this pair does in one daily cream, read <a href="/journal/fair-n-pink-cream-benefits/">Fair N Pink cream benefits</a>.</p>
         <h2>When to see a dermatologist</h2>
         <p>If dark patches appeared suddenly, are spreading, or have not changed after two to three months of careful use with sunscreen, see a dermatologist. Conditions such as melasma need a doctor's advice, not a stronger cosmetic.</p>'''),
     ('how-to-reduce-dark-spots-on-face', 'How to reduce dark spots on the face: a simple routine',
@@ -524,14 +547,21 @@ ARTICLES = [
         <p>Paying online saves ₹100 on one jar, ₹150 on a pack of 2 and ₹250 on a pack of 3. You can pay by UPI, card or netbanking in a secure Razorpay window, and you see a payment ID as soon as it succeeds. We never ask for your UPI PIN or card details.</p>
         <h2>Delivery</h2>
         <p>Orders are dispatched within 24 hours, except on Sundays and national holidays, and reach most pincodes in 3 to 7 working days. Shipping is free on every order. See the <a href="/shipping-policy/">shipping policy</a>.</p>
-        <h2>Ordering in festival season (November to December 2026)</h2>
-        <p>Because delivery takes 3 to 7 working days, plan ahead for a date that matters to you:</p>
+        <h2>Ordering in the holiday and wedding season (December 2026 to January 2027)</h2>
+        <p>Because delivery takes 3 to 7 working days, and Sundays are not dispatch days, plan ahead for a date that matters to you:</p>
         <ul>
-          <li><b>Diwali (Sunday 8 November) and Bhai Dooj (Wednesday 11 November):</b> an order placed in the first days of November may reach you only after Diwali, especially in smaller towns, as Sundays are not dispatch days. Order as early as you can.</li>
-          <li><b>Weddings in late November and December:</b> order at least two weeks before the function, so you can patch test and settle into the routine first.</li>
-          <li><b>Christmas (Friday 25 December) and New Year:</b> order by mid-December to leave time for delivery.</li>
+          <li><b>Weddings in December and January:</b> order at least two weeks before the function, so you can patch test and settle into the routine first.</li>
+          <li><b>Christmas (Friday 25 December) and New Year:</b> order by mid-December to leave time for delivery, especially in smaller towns.</li>
+          <li><b>Lohri, Makar Sankranti and Pongal in mid-January:</b> courier networks get busy around year end, so order in the first days of January.</li>
         </ul>
         <p>A cream helps skin feel smoother and more comfortable within days, but dark spots and tan take eight weeks or more of daily use with sunscreen, so do not expect a change in time for an event next week.</p>
+        <h2>Before you order: a quick checklist</h2>
+        <ol>
+          <li>Check that your pincode accepts Cash on Delivery if you want to pay at the door; the order form tells you.</li>
+          <li>Pick the pack size. One jar suits a first try; bigger packs make sense once you know the cream suits your skin.</li>
+          <li>Type a mobile number you can answer, so the courier can reach you.</li>
+          <li>When the parcel arrives, check that the seal is unbroken before you open the jar.</li>
+        </ol>
         <h2>Cancellations and damaged parcels</h2>
         <p>You can cancel any time before dispatch. If a jar arrives damaged, message us within 24 hours with an opening video. Details are in the <a href="/refund-policy/">cancellation and refund policy</a>.</p>
         <h2>Why buy from the brand</h2>
@@ -555,7 +585,13 @@ ARTICLES = [
         <h3>How much does it cost?</h3>
         <p>₹999 for one jar, ₹1,899 for two and ₹2,699 for three, or less when you pay online. See the <a href="/journal/fair-n-pink-cream-price/">Fair N Pink cream price</a> for every pack.</p>
         <h3>Is it safe to pay online?</h3>
-        <p>Payments go through a secure Razorpay window, and you see a payment ID as soon as the payment succeeds. Never share your UPI PIN or OTP with anyone.</p>'''),
+        <p>Payments go through a secure Razorpay window, and you see a payment ID as soon as the payment succeeds. Never share your UPI PIN or OTP with anyone.</p>
+        <h3>Is free delivery available on every order?</h3>
+        <p>Yes. Shipping is free on every pack, whether you pay online or with Cash on Delivery.</p>
+        <h3>Can I order Fair N Pink cream without a UPI app or card?</h3>
+        <p>Yes. Choose Cash on Delivery where it is available, or order on WhatsApp and we confirm how you would like to pay.</p>
+        <h3>What if Cash on Delivery is not available at my pincode?</h3>
+        <p>The order form tells you before you place the order. You can then pay online by UPI, card or netbanking, which also gives you the online saving.</p>'''),
     ('fair-n-pink-night-cream', 'Can Fair N Pink be used as a night cream?',
      'Fair N Pink Night Cream: How to Use It at Night',
      'Yes, Fair N Pink cream works as a night cream. How to apply it before bed, night routine by skin type, night-only use, mixing with other products, plus FAQs.',
@@ -590,6 +626,7 @@ ARTICLES = [
         <h2>Can you layer it with other night products?</h2>
         <p>Keep it simple. Use the cream as your last step. Avoid strong peels or scrubs on the same night, and if you use a prescription cream, ask your doctor how to combine them.</p>
         <p>For the complete routine, see <a href="/how-to-use/">how to use Fair N Pink cream</a>, and for pairing it with retinol, acids or oils, see our <a href="/glutathione-night-cream/">glutathione night cream</a> page. Know it as <a href="/journal/fair-and-pink-cream/">Fair and Pink cream</a>? It is the same product. Ready to start? Check the <a href="/journal/fair-n-pink-cream-price/">Fair N Pink cream price</a> for each pack, or see <a href="/journal/buy-fair-n-pink-cream-online/">how to buy Fair N Pink cream online</a> with Cash on Delivery.</p>
+        <p>What to expect from the cream day and night is covered in <a href="/journal/fair-n-pink-cream-benefits/">Fair N Pink cream benefits and uses</a>.</p>
         <h2>FAQ</h2>
         <h3>Can I use Fair N Pink cream every night?</h3>
         <p>Yes. It is made for daily use. If your skin is sensitive, start every other night for the first week, then every night if it feels comfortable.</p>
@@ -644,6 +681,7 @@ ARTICLES = [
           <li>No ingredient list, net weight, batch number or maker's address on the pack.</li>
           <li>A big jar at a very low price with no named company behind it.</li>
         </ul>
+        <p>Shopping on a budget? See our <a href="/journal/face-cream-for-glowing-skin-under-1000/">face cream for glowing skin under ₹1,000</a> buyer's guide.</p>
         <h2>FAQ</h2>
         <h3>Is a pack of 2 or 3 cheaper?</h3>
         <p>Yes. Paid online, one jar of Fair N Pink works out to ₹899, about ₹875 a jar in a pack of 2 and about ₹816 a jar in a pack of 3.</p>
