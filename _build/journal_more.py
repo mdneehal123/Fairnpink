@@ -6637,6 +6637,148 @@ MORE_ARTICLES = [
         <p>Once a week at most, and many people need it less. Oily skin does not need more scrubbing.</p>
         <h3>Does glutathione cream make skin fair?</h3>
         <p>No. It does not change your natural skin colour. With sunscreen, it can help tan and dark marks look lighter over weeks.</p>'''),
+    ('glutathione-cream-with-lactic-acid', 'Can you use lactic acid with glutathione cream?',
+     'Glutathione Cream with Lactic Acid: How to Use | Fair N Pink',
+     'Can you use lactic acid with glutathione cream? Yes, on separate nights or acid first. A weekly plan, who should skip it, and why sunscreen matters more.',
+     'Ingredients', 'Lactic acid serum or lotion with glutathione cream: whether you can use both, the right order, a simple weekly plan, what lactic acid can and cannot do, and who should skip it.', '''
+        <p>Yes, you can use lactic acid with glutathione cream, but not in a rush: use the lactic acid serum on 2 or 3 nights a week, let it settle for a few minutes, then a thin layer of the cream, and keep the other nights for the cream alone. Wear sunscreen every morning, because acids make skin burn and tan more easily.</p>
+        <p>Lactic acid is an AHA (alpha hydroxy acid), the same family as glycolic acid, but it is usually described as one of the gentler ones. It loosens dull surface cells and also helps skin hold water, which is why it turns up in face serums, night peels and body lotions for rough elbows and bumpy arms. Used gently, it can sit in the same routine as a glutathione cream. Used too often, it leaves skin red and stinging, and irritated brown skin can end up darker, not more even.</p>
+        <h2>1. What lactic acid can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Lactic acid gives smooth, soft skin"</td><td>Often true: regular gentle use can make rough, flaky skin feel smoother</td></tr>
+            <tr><td>"Lactic acid removes tan in a week"</td><td>No. It can help dull, tanned skin look a little brighter over weeks, with daily sunscreen</td></tr>
+            <tr><td>"It is gentle, so use it every night"</td><td>Gentle compared with stronger acids, not gentle enough for nightly use on most faces</td></tr>
+            <tr><td>"Acid first makes the cream work faster"</td><td>No. It can make the cream sting; it does not speed anything up</td></tr>
+            <tr><td>"Lactic acid makes skin fair"</td><td>No. Neither lactic acid nor glutathione cream changes your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <p>For honest timelines, read <a href="/journal/how-long-does-glutathione-cream-take-to-work/">how long glutathione cream takes to work</a>.</p>
+        <h2>2. Lactic acid vs glycolic acid</h2>
+        <p>Both are AHAs. Glycolic acid is the smaller molecule and tends to work faster and sting more; lactic acid is larger and usually feels softer, with a more hydrating finish. That makes lactic acid a common first acid for dry or normal skin, and for people who found glycolic too strong. The rules for using either with a glutathione cream are much the same, so if you already use glycolic, read <a href="/journal/glutathione-cream-with-glycolic-acid/">glutathione cream with glycolic acid</a> and do not add lactic acid on top. One exfoliating acid in the routine is enough.</p>
+        <h2>3. How to use lactic acid with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It does not contain lactic acid or any other exfoliating acid, so you add the acid as a separate step.</p>
+        <ol>
+          <li><b>Patch test the acid first</b> on your jawline for 2 or 3 nights before the whole face.</li>
+          <li><b>Wash</b> with a gentle face wash and pat skin completely dry. Acid on damp skin can sting more.</li>
+          <li><b>Apply the lactic acid serum</b> thinly, avoiding the eyes, the corners of the nose and the lips.</li>
+          <li><b>Wait 5 to 10 minutes</b> so it settles.</li>
+          <li><b>Apply a thin layer of the cream</b> on face and neck. If it tingles, wash it off and use only a plain moisturiser that night.</li>
+          <li><b>Next morning</b>: gentle face wash, moisturiser if you need one, and broad-spectrum sunscreen SPF 30 or more.</li>
+        </ol>
+        <p>Never mix the acid into the jar. It changes the cream and makes it hard to tell which product caused a reaction. Full steps for the cream are on <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>4. A simple weekly plan</h2>
+        <table>
+          <thead><tr><th>Week</th><th>Lactic acid nights</th><th>Other nights</th></tr></thead>
+          <tbody>
+            <tr><td>Weeks 1 to 2</td><td>Only the cream; no acid yet if the cream is also new</td><td>Cream</td></tr>
+            <tr><td>Weeks 3 to 4</td><td>1 night a week: acid, wait, then cream</td><td>Cream</td></tr>
+            <tr><td>Week 5 onwards</td><td>2, at most 3, nights a week if skin stays calm</td><td>Cream</td></tr>
+            <tr><td>Every morning</td><td colspan="2">Face wash and sunscreen SPF 30 or more</td></tr>
+          </tbody>
+        </table>
+        <p>Starting one product at a time keeps it easy to judge. If you already use other actives, read <a href="/journal/glutathione-cream-with-retinol/">glutathione cream with retinol</a> and <a href="/journal/glutathione-cream-with-salicylic-acid/">glutathione cream with salicylic acid</a> and give each active its own nights rather than stacking them.</p>
+        <h2>5. Indian weather and lactic acid</h2>
+        <ul>
+          <li><b>Winter (December and January)</b>: lactic acid can help flaky, rough cheeks feel smoother, but heater-dried skin also stings more easily. Use it once a week and add a plain moisturiser on top; see the <a href="/journal/glutathione-cream-in-winter/">winter guide</a>.</li>
+          <li><b>Summer</b>: skip acid nights before a day of long outdoor sun, travel or a beach trip, and reapply sunscreen every couple of hours outdoors.</li>
+          <li><b>Monsoon and humid cities</b>: skin feels oily but can still be irritated; keep layers thin and do not increase acid nights just because the weather is sticky.</li>
+        </ul>
+        <h2>6. Lactic acid body lotion with the cream</h2>
+        <p>Lactic acid body lotions are popular for dry, rough elbows, knees and the backs of the arms. That is a separate routine. You can use such a lotion on the body and the cream on the face; keep body acids off the face, which is thinner and more sensitive. For darker elbows or knuckles, read <a href="/journal/glutathione-cream-for-dark-knuckles/">glutathione cream for dark knuckles</a>.</p>
+        <h2>7. Who should skip lactic acid for now</h2>
+        <ul>
+          <li>Skin that is freshly waxed, threaded, shaved, bleached or sunburnt. Wait at least 2 to 3 days.</li>
+          <li>Very sensitive, eczema-prone or broken skin, or active painful pimples.</li>
+          <li>Anyone using prescription creams for acne or pigmentation; ask your dermatologist before adding an acid.</li>
+          <li>Pregnancy or breastfeeding: ask your doctor before starting any new active product.</li>
+        </ul>
+        <h2>8. Patch test and when to see a dermatologist</h2>
+        <p>Mild tingling for a minute can be normal with an acid. Burning, redness that lasts, peeling, itching or small bumps are not: stop the acid and use only a gentle wash, plain moisturiser and sunscreen until skin settles. See a dermatologist for a rash that spreads, painful or cystic acne, or brown patches on both cheeks that may be melasma. Our <a href="/journal/glutathione-cream-for-sensitive-skin/">sensitive skin guide</a> has more on going slowly.</p>
+        <h2>FAQ</h2>
+        <h3>Can I use lactic acid and glutathione cream on the same night?</h3>
+        <p>Yes, if your skin is used to both: acid first on dry skin, wait 5 to 10 minutes, then a thin layer of the cream. If it stings, use them on separate nights.</p>
+        <h3>Can I use lactic acid every day?</h3>
+        <p>Most faces do better with 2 or 3 nights a week at most. Daily use often leads to dryness and irritation, especially in winter.</p>
+        <h3>Should I use lactic acid in the morning or at night?</h3>
+        <p>At night is easiest, because acids make skin more sensitive to the sun. Whatever you choose, wear sunscreen every morning.</p>
+        <h3>Which is better with glutathione cream, lactic acid or glycolic acid?</h3>
+        <p>Lactic acid usually feels gentler and suits dry or first-time users; glycolic acid is stronger. Pick one, not both.</p>
+        <h3>Will lactic acid and glutathione cream make my skin fair?</h3>
+        <p>No. They do not change your natural skin colour. With sunscreen, they can help dull skin, tan and dark marks look more even over weeks.</p>'''),
+    ('glutathione-cream-with-mandelic-acid', 'Can you use mandelic acid with glutathione cream?',
+     'Glutathione Cream and Mandelic Acid: How to Use | Fair N Pink',
+     'Can you use mandelic acid with glutathione cream? Yes, acid first or on separate nights. A weekly plan for oily and acne-prone skin, and who should wait.',
+     'Ingredients', 'Mandelic acid serum or face wash with glutathione cream: whether they go together, the order, a weekly plan for oily and acne-prone skin, honest expectations and who should wait.', '''
+        <p>Yes, mandelic acid and glutathione cream can share one routine: use the mandelic acid serum on 2 or 3 nights a week on dry skin, wait a few minutes, then a thin layer of the cream, and use the cream alone on other nights. Sunscreen every morning is not optional, because any exfoliating acid makes skin tan more easily.</p>
+        <p>Mandelic acid is an AHA that comes from bitter almonds. It is a larger molecule than glycolic or lactic acid, so it moves into the skin more slowly and is often chosen by people whose skin found other acids too harsh. You will see it in serums, toners, face washes and peels, often marketed for oily, acne-prone or uneven-looking skin. Gentler does not mean harmless, though: too much of it, too often, still irritates.</p>
+        <h2>1. What mandelic acid can and cannot do</h2>
+        <table>
+          <thead><tr><th>Claim you may hear</th><th>What is true</th></tr></thead>
+          <tbody>
+            <tr><td>"Mandelic acid suits sensitive skin"</td><td>It is usually gentler than glycolic acid, but sensitive skin still needs a patch test and slow start</td></tr>
+            <tr><td>"It clears pimples"</td><td>It can help skin look smoother and less congested; frequent or painful pimples need a dermatologist</td></tr>
+            <tr><td>"It removes pimple marks fast"</td><td>No. Flat dark marks look lighter slowly, over many weeks, with daily sunscreen</td></tr>
+            <tr><td>"More acid nights, faster results"</td><td>No. Overuse causes redness and peeling, and irritation can leave new dark marks</td></tr>
+            <tr><td>"Mandelic acid makes skin fair"</td><td>No. Neither mandelic acid nor glutathione cream changes your natural skin colour</td></tr>
+          </tbody>
+        </table>
+        <p>For honest expectations about marks, read <a href="/journal/glutathione-cream-for-pimple-marks/">glutathione cream for pimple marks</a>.</p>
+        <h2>2. Mandelic acid vs other acids you may already use</h2>
+        <table>
+          <thead><tr><th>Acid</th><th>Usually feels</th><th>Often chosen for</th></tr></thead>
+          <tbody>
+            <tr><td>Glycolic acid (AHA)</td><td>Strongest of the three, can sting</td><td>Dull, rough skin in people used to acids</td></tr>
+            <tr><td>Lactic acid (AHA)</td><td>Gentler, more hydrating</td><td>Dry or first-time users</td></tr>
+            <tr><td>Mandelic acid (AHA)</td><td>Slow and mild</td><td>Oily, acne-prone or easily irritated skin</td></tr>
+            <tr><td>Salicylic acid (BHA)</td><td>Works inside oily pores</td><td>Blackheads and oily T-zone</td></tr>
+          </tbody>
+        </table>
+        <p>Choose one leave-on acid, not a stack. If you already use one, read <a href="/journal/glutathione-cream-with-glycolic-acid/">glutathione cream with glycolic acid</a> or <a href="/journal/glutathione-cream-with-salicylic-acid/">with salicylic acid</a> instead of adding mandelic acid on top.</p>
+        <h2>3. How to use mandelic acid with Fair N Pink cream</h2>
+        <p><a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide (vitamin B3) and alpha arbutin. It has no mandelic acid or other exfoliating acid, so the acid is a separate step.</p>
+        <ol>
+          <li><b>Patch test</b> the mandelic acid product on your jawline for 2 or 3 nights.</li>
+          <li><b>Wash</b> with a gentle face wash and pat skin fully dry.</li>
+          <li><b>Apply the serum or toner thinly</b>, avoiding eyes, lips and the corners of the nose.</li>
+          <li><b>Wait 5 to 10 minutes.</b></li>
+          <li><b>Apply a thin layer of the cream</b> on face and neck. If it stings, rinse and use a plain moisturiser that night instead.</li>
+          <li><b>Morning</b>: gentle face wash, moisturiser if needed, broad-spectrum sunscreen SPF 30 or more.</li>
+        </ol>
+        <p>A mandelic acid face wash is milder still, because it is rinsed off. On days you use it, you can apply the cream as usual afterwards if your skin feels calm. More on order and amounts: <a href="/how-to-use/">how to use Fair N Pink cream</a>.</p>
+        <h2>4. A starting plan</h2>
+        <table>
+          <thead><tr><th>Weeks</th><th>Plan</th></tr></thead>
+          <tbody>
+            <tr><td>1 to 2</td><td>Cream alone at night, sunscreen every morning (if both products are new)</td></tr>
+            <tr><td>3 to 4</td><td>Add mandelic acid 1 night a week, then the cream</td></tr>
+            <tr><td>5 onwards</td><td>2 or 3 acid nights a week if skin stays calm; cream alone on other nights</td></tr>
+            <tr><td>Any week</td><td>Skip acid nights before long outdoor sun, travel or a wedding function</td></tr>
+          </tbody>
+        </table>
+        <h2>5. Oily and acne-prone skin in Indian weather</h2>
+        <p>Oily skin tempts people to use more actives in sticky summers and monsoon. Usually the opposite works better: a gentle face wash twice a day, one acid a few nights a week, a thin layer of cream and sunscreen. In December and January, the same skin can turn tight and flaky around the nose and chin; cut acid nights down and add a plain moisturiser. See <a href="/journal/glutathione-cream-for-oily-skin/">glutathione cream for oily skin</a> and <a href="/journal/glutathione-cream-for-acne-prone-skin/">glutathione cream for acne-prone skin</a>.</p>
+        <h2>6. Who should wait</h2>
+        <ul>
+          <li>Skin that is freshly waxed, threaded, shaved, bleached or sunburnt (wait 2 to 3 days).</li>
+          <li>People already using retinol or prescription acne or pigmentation creams: ask your dermatologist before adding an acid.</li>
+          <li>Pregnancy or breastfeeding: ask your doctor before any new active.</li>
+          <li>Broken skin, eczema or open, painful pimples.</li>
+        </ul>
+        <h2>7. Patch test and when to see a dermatologist</h2>
+        <p>Stop the acid if you notice burning, redness that lasts, peeling, itching or small bumps, and go back to a gentle wash, plain moisturiser and sunscreen. See a dermatologist for cystic or painful acne, a spreading rash, or brown patches on both cheeks that may be melasma; supervised treatment is safer than adding more products at home. The <a href="/journal/fair-n-pink-cream-side-effects/">side effects guide</a> explains what is normal with the cream itself.</p>
+        <h2>FAQ</h2>
+        <h3>Can I use mandelic acid and glutathione cream together every night?</h3>
+        <p>Most people should not. Use the acid 2 or 3 nights a week and the cream alone on the other nights.</p>
+        <h3>Which goes first, mandelic acid or the cream?</h3>
+        <p>The acid goes first on clean, dry skin. Wait 5 to 10 minutes, then apply a thin layer of the cream.</p>
+        <h3>Can I use mandelic acid with niacinamide and alpha arbutin?</h3>
+        <p>Yes, many people do. If you feel stinging or flushing, use them on separate nights.</p>
+        <h3>Is mandelic acid good for dark skin tones?</h3>
+        <p>It is often chosen because it tends to irritate less, which matters on brown skin that can darken after irritation. Patch test and start slowly all the same.</p>
+        <h3>Will mandelic acid with glutathione cream make me fair?</h3>
+        <p>No. They do not change your natural skin colour. With daily sunscreen, they can help tan and marks look more even over weeks.</p>'''),
 ]
 SHORT.update({
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
@@ -6738,5 +6880,7 @@ SHORT.update({
  'glutathione-cream-with-baking-soda': 'No. Baking soda is strongly alkaline and gritty, so a paste or scrub dries and irritates the face and can leave tan and marks looking darker. Use a gentle face wash, the glutathione cream at night and sunscreen every morning instead.',
  'glutathione-cream-with-methi': 'Yes, as a separate step: apply a simple methi (fenugreek) pack on clean skin, rinse after 10 to 15 minutes, pat dry, then a thin layer of the glutathione cream, with sunscreen every morning. Never mix methi into the jar; a home pack will not remove spots or change skin colour.',
  'glutathione-cream-with-sugar-scrub': 'Only gently: a fine sugar and honey scrub once a week at most, with very light pressure, then a plain moisturiser that night and the glutathione cream from the next night. Scrubbing does not make the cream work faster, and rice flour or oats packs are softer on the face.',
+ 'glutathione-cream-with-lactic-acid': 'Yes: use a lactic acid serum on 2 or 3 nights a week on clean, dry skin, wait 5 to 10 minutes, then a thin layer of the glutathione cream, and use the cream alone on other nights. Wear sunscreen every morning; acids do not change natural skin colour.',
+ 'glutathione-cream-with-mandelic-acid': 'Yes: apply a mandelic acid serum on 2 or 3 nights a week on dry skin, wait a few minutes, then a thin layer of the glutathione cream, with the cream alone on other nights. Start slowly, patch test and wear sunscreen every morning.',
 })
 ARTICLES = ARTICLES + MORE_ARTICLES
