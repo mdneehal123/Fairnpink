@@ -94,6 +94,7 @@
 | 2026-12-05 | glutathione cream with sugar scrub | /journal/glutathione-cream-with-sugar-scrub/ | Results were only glutathione scrub/cream product pages (INCIDecoder, 1mg, Skinsort, NOW Foods, Watsons 'whitening' scrubs), no guide; honest: gentle scrub once a week at most, cream the next night, softer rice flour/oats/besan options |
 | 2026-12-06 | glutathione cream with lactic acid | /journal/glutathione-cream-with-lactic-acid/ | Results were only glutathione cream product listings (1mg, Clinikally, Apollo, IndiaMART), no guide on combining a lactic acid serum with a glutathione cream; claims table, lactic vs glycolic, order steps, weekly start plan, Indian-season notes, body lotion note |
 | 2026-12-06 | glutathione cream with mandelic acid | /journal/glutathione-cream-with-mandelic-acid/ | Results were foreign product pages (INCIDecoder, Skinsort, US/UK shops), nothing Indian on using mandelic acid with a glutathione cream; claims table, acid comparison table (glycolic/lactic/mandelic/salicylic), order steps, starting plan, oily/acne-prone skin in Indian weather |
+| 2026-12-07 | bindi mark on forehead | /journal/bindi-mark-on-forehead/ | Results were Apollo 247 Q&A threads, short news items and shop pages; table by colour of mark (brown / white / itchy), stop the sticker first, no brightening cream on pale patches, see a dermatologist early. Only 1 page today: "how much glutathione cream to apply" is already answered on /how-to-use/ and the price guide, and other ideas were near-duplicates of the "glutathione cream with X" set |
 
 ## Boosts
 

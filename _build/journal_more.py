@@ -6803,8 +6803,74 @@ MORE_ARTICLES = [
         <p>It is often chosen because it tends to irritate less, which matters on brown skin that can darken after irritation. Patch test and start slowly all the same.</p>
         <h3>Will mandelic acid with glutathione cream make me fair?</h3>
         <p>No. They do not change your natural skin colour. With daily sunscreen, they can help tan and marks look more even over weeks.</p>'''),
+    ('bindi-mark-on-forehead', 'Bindi mark on the forehead: dark, pale or itchy, and what to do',
+     'Bindi Mark on Forehead: Dark, White or Itchy? What to Do',
+     'Bindi mark on forehead? What a dark, white or itchy spot can mean, why to stop the sticker first, gentle care for brown marks and when to see a dermatologist.',
+     'Skin concerns', 'What a dark, pale or itchy spot under your bindi can mean, why the sticker has to stop first, safer ways to wear one, and when to see a dermatologist.', '''
+        <p>If a mark has appeared where you wear your bindi, stop wearing stick-on bindis on that spot first, because the glue and the daily peeling are the most common reasons. A flat brown mark usually looks lighter slowly over weeks to months with gentle care and sunscreen, but a white or pale patch, or a spot that keeps itching, should be shown to a dermatologist soon, not covered with another bindi or a cream.</p>
+        <p>A bindi sits on the same small circle of skin for hours, often every day for years. Sweat, glue, colour and peeling all land on that one point. So the colour of the mark matters: it tells you whether home care is reasonable or whether you need a doctor.</p>
+        <h2>1. What your bindi mark may mean</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Red, itchy or bumpy circle</td><td>Irritation or allergy to the glue or colour</td><td>Stop the bindi, use only a plain moisturiser, see a dermatologist if it does not settle in a few days</td></tr>
+            <tr><td>Flat brown or grey-brown spot, no itch</td><td>A mark left behind after irritation</td><td>Stop the trigger, wear sunscreen, be patient; see section 4</td></tr>
+            <tr><td>White or much paler patch</td><td>Loss of pigment linked to some bindi glues, or another condition</td><td>Stop at once and see a dermatologist early</td></tr>
+            <tr><td>A lighter circle only after summer</td><td>Skin under the bindi was covered while the rest tanned</td><td>Sunscreen on the whole forehead; check with a doctor if it does not even out</td></tr>
+            <tr><td>Reddish or maroon stain that washes away</td><td>Colour from kumkum, sindoor or liquid bindi</td><td>Clean gently at night; no scrubbing</td></tr>
+          </tbody>
+        </table>
+        <h2>2. Why stick-on bindis can cause trouble</h2>
+        <p>Some sticker bindis are made with a glue that contains a chemical called PTBP (para-tertiary butylphenol). Indian dermatology papers have linked it to pale patches in the middle of the forehead, sometimes after a spell of itching and sometimes only after months or years of use. Only a small share of people who wear bindis are affected, and wearing one day and night seems to be a common pattern. You can read <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2965911/" target="_blank" rel="noopener">this review of chemical leucoderma in India</a> for the detail.</p>
+        <p>Packets rarely list what is in the glue, so you cannot judge a bindi by its price or by the word "herbal". Your own skin is the better guide: itching is an early warning, not something to get used to.</p>
+        <h2>3. What to do this week</h2>
+        <ol>
+          <li><b>Stop stick-on bindis completely</b> on that area, even for functions. Moving the sticker a little higher is not enough if the glue is the problem.</li>
+          <li><b>Loosen old glue</b> with a drop of plain oil on cotton, then wash with a gentle face wash. Do not scrape with a nail.</li>
+          <li><b>Moisturise</b> with something plain, and leave other creams off the spot while it is red, itchy or peeling.</li>
+          <li><b>Wear sunscreen</b>, SPF 30 or higher, on the whole forehead every morning once the skin is not sore.</li>
+          <li><b>Take one clear photo</b> in daylight. Take another in two weeks, in the same place. It will help you, and your doctor, see any change.</li>
+          <li><b>Keep the packet</b> if you still have it, and show it to the dermatologist.</li>
+        </ol>
+        <h2>4. Caring for a flat brown bindi mark</h2>
+        <p>Brown marks after irritation are very common on Indian skin. They sit in the skin for a while and then usually soften, as long as the trigger is gone. Sunlight makes them look deeper, which is why sunscreen does most of the work. Our guides to <a href="/journal/how-to-reduce-dark-spots-on-face/">reducing the look of dark spots</a> and <a href="/journal/glutathione-cream-for-dark-forehead/">a dark forehead</a> cover the full routine.</p>
+        <p>Once the skin has been calm for about two weeks, with no itch, redness or flaking, you can add a cream for uneven-looking tone. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. After a patch test on the jaw, use a thin layer over the whole forehead, not just a dot on the mark, and give it 8 to 12 weeks with daily sunscreen. It can help a brown mark look softer and more even. It does not change your natural skin colour, and no cream can promise that a mark will go away fully.</p>
+        <p><b>Do not use this or any other brightening cream on a white or pale patch.</b> That skin has lost colour, so a product meant for dark spots is the wrong choice. It needs a doctor.</p>
+        <h2>5. Safer ways to wear a bindi again</h2>
+        <p>Wait until the skin is fully back to normal. If you had a pale patch or an allergy, ask your dermatologist before you try anything at all.</p>
+        <table>
+          <thead><tr><th>Option</th><th>Good points</th><th>Be careful about</th></tr></thead>
+          <tbody>
+            <tr><td>Drawn bindi with a skin-safe kajal or eyeliner pencil</td><td>No glue, easy to clean off</td><td>Use a pencil you already tolerate on your skin</td></tr>
+            <tr><td>Liquid bindi</td><td>No sticker</td><td>Dyes can irritate too; patch test behind the ear</td></tr>
+            <tr><td>Kumkum or sindoor powder</td><td>Traditional, no glue</td><td>Quality varies; avoid very bright loose powders with no label</td></tr>
+            <tr><td>Stick-on bindi, only for an occasion</td><td>Quick</td><td>Only if you have never reacted; a few hours, then off</td></tr>
+          </tbody>
+        </table>
+        <p>Whichever you choose, take it off before bed, wash the spot, and give your forehead bindi-free days each week. Do not reuse an old sticker with fresh glue, and never use nail glue or household glue.</p>
+        <h2>6. What to avoid</h2>
+        <ul>
+          <li><b>Covering the mark with a bigger bindi.</b> It hides the spot and keeps the cause going.</li>
+          <li><b>Lemon, baking soda or toothpaste.</b> They irritate skin that is already upset. See <a href="/journal/lemon-with-glutathione-cream/">why lemon is a poor idea</a>.</li>
+          <li><b>Steroid or mixed "spot" creams</b> bought without a prescription. Used wrongly on the face, they can cause new problems.</li>
+          <li><b>Face bleach to even it out.</b> Bleach on irritated skin can burn. Read <a href="/journal/glutathione-cream-after-bleach/">glutathione cream after bleach</a> for how sensitive skin is afterwards.</li>
+        </ul>
+        <h2>7. When to see a dermatologist</h2>
+        <p>Go soon if the patch is white or pale, if it is growing, if similar patches appear elsewhere, or if itching and redness continue after you have stopped the bindi. Go too if the spot is raised, bleeding or changing shape. Pale patches are worth showing early, because stopping the cause early gives the skin a better chance, and the doctor can check whether it is something else, such as vitiligo or a fungal infection.</p>
+        <h2>FAQ</h2>
+        <h3>Why do I have a dark spot where I wear my bindi?</h3>
+        <p>Most often it is a mark left after mild, repeated irritation from glue, colour or peeling. Stop the bindi on that spot, use sunscreen daily and give it a few months.</p>
+        <h3>Why has the skin under my bindi turned white?</h3>
+        <p>Some bindi glues contain a chemical linked to loss of skin colour. Other conditions can look similar, so stop the bindi and see a dermatologist early.</p>
+        <h3>Will a bindi mark go away on its own?</h3>
+        <p>A flat brown mark often softens over months once the cause is gone. A pale patch may or may not regain colour, so do not wait on it at home.</p>
+        <h3>Can I apply glutathione cream on a bindi mark?</h3>
+        <p>Only on a flat brown mark, once the skin is calm and after a patch test. Do not use it on a white patch, or on red, itchy or broken skin.</p>
+        <h3>Are velvet or designer bindis safer than plain ones?</h3>
+        <p>Not necessarily. The glue matters more than the top, and it is rarely listed on the packet.</p>'''),
 ]
 SHORT.update({
+ 'bindi-mark-on-forehead': 'Stop wearing stick-on bindis on that spot first, as glue and daily peeling are common causes. A flat brown mark usually looks softer over weeks to months with gentle care and sunscreen; a white or pale patch, or one that keeps itching, needs a dermatologist soon, not a brightening cream.',
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
  'glutathione-cream-with-sesame-oil': 'Yes, on dry skin: apply the glutathione cream first, wait a few minutes, then press one or two drops of plain cold-pressed sesame oil on dry areas at night, with sunscreen every morning. Oily and acne-prone faces usually skip it; avoid it if you are allergic to sesame.',
  'glutathione-cream-with-tranexamic-acid': 'Yes. Apply 2 to 3 drops of tranexamic acid serum on clean, dry skin first, wait a minute or two, then a thin layer of glutathione cream, with sunscreen every morning. Start the serum once a day; patches on both cheeks may be melasma and need a dermatologist.',
