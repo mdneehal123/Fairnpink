@@ -6868,8 +6868,153 @@ MORE_ARTICLES = [
         <p>Only on a flat brown mark, once the skin is calm and after a patch test. Do not use it on a white patch, or on red, itchy or broken skin.</p>
         <h3>Are velvet or designer bindis safer than plain ones?</h3>
         <p>Not necessarily. The glue matters more than the top, and it is rarely listed on the packet.</p>'''),
+    ('artificial-jewellery-marks-on-neck', 'Black or green marks on the neck from artificial jewellery: what they are and what to do',
+     'Artificial Jewellery Marks on Neck: Black, Green or Itchy',
+     'Artificial jewellery marks on neck? Black or green stains wash off with mild soap. Itchy or brown marks need other care. How to tell and prevent them.',
+     'Skin concerns', 'Black or green stain, itchy rash or brown line? How to tell which mark your chain has left, how to clean it gently, and how to wear wedding jewellery without it.', '''
+        <p>A black or green mark left by artificial jewellery is usually a metal stain on top of the skin, and it comes off with mild soap, lukewarm water and a soft cloth, often in one or two washes. If the mark itches, or a brown line stays after several washes, it is not a stain any more: it is irritation, an allergy or a mark left behind, and scrubbing will make it worse.</p>
+        <p>Imitation sets come out for every wedding, and they sit on the neck for hours with sweat, perfume and heavy fabric. Here is how to tell which mark you have and what each one needs.</p>
+        <h2>1. Which jewellery mark do you have?</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it usually is</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Green or blue-green line, no itch</td><td>Copper in the metal reacting with sweat</td><td>Wash off with mild soap</td></tr>
+            <tr><td>Black or grey smudge, no itch</td><td>Tarnish or fine metal dust rubbing off</td><td>Wash off with mild soap; clean the chain</td></tr>
+            <tr><td>Red, itchy, bumpy or weepy skin in the shape of the chain</td><td>Irritation or metal allergy, often to nickel</td><td>Take it off and do not wear it again; see a dermatologist if it does not settle</td></tr>
+            <tr><td>Flat brown line that does not wash off</td><td>A mark left after rubbing or an old rash</td><td>Stop the rubbing, sunscreen, patience; see section 4</td></tr>
+            <tr><td>Thick, velvety dark skin in the folds</td><td>Not from jewellery; can be linked to health conditions</td><td>See a doctor first</td></tr>
+          </tbody>
+        </table>
+        <p>A quick test: wipe the mark once with a damp cotton pad and a drop of face wash. If colour comes off on the cotton, it is a stain.</p>
+        <h2>2. How to remove a black or green stain gently</h2>
+        <ol>
+          <li><b>Take the jewellery off</b> and rinse the neck with lukewarm water.</li>
+          <li><b>Lather a mild face wash or body wash</b> in your palms and leave it on the stain for about 30 seconds.</li>
+          <li><b>Wipe with a soft, wet cloth.</b> Use light strokes. If your skin turns pink, stop.</li>
+          <li><b>Still there?</b> Press on a little micellar water or a few drops of plain oil for a minute, wipe, then wash again.</li>
+          <li><b>Pat dry and moisturise.</b></li>
+        </ol>
+        <p>If a faint tint remains, leave it for the next bath. Do not reach for lemon, baking soda, toothpaste or nail polish remover. They can irritate thin neck skin, and on Indian skin that irritation may leave a brown mark that lasts far longer than the stain. Read why <a href="/journal/glutathione-cream-with-baking-soda/">baking soda</a> and <a href="/journal/lemon-with-glutathione-cream/">lemon</a> are poor choices on the skin.</p>
+        <h2>3. If it itches: think allergy, not stain</h2>
+        <p>Nickel is a common cause of jewellery allergy, and it is used in many low-cost alloys. The rash can start a day or two after you wear the piece, so people often blame the food or the perfume instead. It may also show up under a watch buckle, a jeans button or an earring hook.</p>
+        <ul>
+          <li>Take the piece off and wash the area once, gently.</li>
+          <li>Use only a plain, fragrance-free moisturiser until the skin is calm. Pause brightening creams, acids and perfume there.</li>
+          <li>Do not cover the rash with another necklace, even a gold-plated one. Plating wears off and the metal below touches you again.</li>
+          <li>See a dermatologist if it is weeping, spreading or still itchy after a few days. They can test which metal you react to.</li>
+        </ul>
+        <h2>4. If a brown line stays behind</h2>
+        <p>A chain that rubs the same line every day, or a rash that has settled, can leave a flat brown mark. Once the cause is gone, it usually looks softer over weeks to months. Sun slows that down, so put sunscreen on the neck every morning, including the sides and back.</p>
+        <p>When the skin has been calm for about two weeks, you can add a cream for uneven-looking tone. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. It contains fragrance, so patch test first, and keep it off any itchy or broken skin. Spread a thin layer over the whole neck at night rather than only on the line, and judge it after 8 to 12 weeks. It can help a brown mark look lighter and more even; it does not change your natural skin colour. For tan, collars and other causes, see our guide to <a href="/journal/glutathione-cream-for-dark-neck/">glutathione cream for a dark neck</a>.</p>
+        <h2>5. How to wear artificial jewellery without marks</h2>
+        <p>Sweat, perfume and cream between metal and skin make stains more likely. Order matters on a function day:</p>
+        <ol>
+          <li><b>Moisturiser and sunscreen first.</b> Give them 10 to 15 minutes to settle.</li>
+          <li><b>Perfume next, on clothes.</b> Not on the neck under the set.</li>
+          <li><b>Jewellery last,</b> on dry skin.</li>
+          <li><b>Off first when you get home,</b> before you lie down. Wash your neck along with your face.</li>
+        </ol>
+        <table>
+          <thead><tr><th>Trick</th><th>Does it help?</th></tr></thead>
+          <tbody>
+            <tr><td>Clear nail polish on the back of the piece</td><td>It can reduce staining for a few wears, then chips. Let it dry fully. Do not rely on it if you have an allergy</td></tr>
+            <tr><td>Blouse or dupatta edge under a heavy necklace</td><td>Yes, fabric between metal and skin works well</td></tr>
+            <tr><td>Talcum powder under the chain</td><td>Takes up a little sweat, but cakes in the heat</td></tr>
+            <tr><td>Wiping the piece with a dry cotton cloth after each use</td><td>Yes, it removes sweat that tarnishes metal</td></tr>
+            <tr><td>Storing it in a zip pouch, away from the bathroom</td><td>Yes, damp air speeds up tarnish, especially in the monsoon and on the coast</td></tr>
+          </tbody>
+        </table>
+        <h2>6. Daily chains and mangalsutra</h2>
+        <p>A piece you never take off collects soap, sweat and cream behind it. Wash and dry behind it at every bath, let it sit on a slightly different spot when you can, and clean it regularly. If taking it off is not something you want to do, wear it over your kurta or blouse for part of the day so the skin gets a rest. If your skin reacts to it, ask a jeweller which metals are in the chain and the clasp, because the clasp is often a different alloy.</p>
+        <h2>7. Before a wedding</h2>
+        <p>Try the full set at home for an hour or two, about a week before the function, and check your neck and ears over the next two days. If you are having your neck waxed, bleached or threaded, leave a gap of a couple of days before wearing metal on it. Our guide to <a href="/journal/face-cream-after-facial-threading-waxing/">cream after facial, threading and waxing</a> covers that window. Wearing a bindi as well? See <a href="/journal/bindi-mark-on-forehead/">bindi marks on the forehead</a>.</p>
+        <h2>FAQ</h2>
+        <h3>Why does artificial jewellery turn my neck black?</h3>
+        <p>Tarnish and tiny metal particles rub off and mix with sweat, perfume and cream. It is usually a surface stain that washes off with mild soap.</p>
+        <h3>Is a green mark from jewellery harmful?</h3>
+        <p>On its own, a green stain from copper is generally harmless and washes off. Itching, redness or bumps are different: stop wearing the piece.</p>
+        <h3>Can I apply glutathione cream on a jewellery mark?</h3>
+        <p>Not on a stain, which only needs washing, and not on an itchy rash. You can use it on a flat brown mark once the skin is calm, after a patch test and with daily sunscreen.</p>
+        <h3>Can real gold also leave a black mark?</h3>
+        <p>Yes, sometimes. Gold jewellery is mixed with other metals for strength, and those can tarnish with sweat or cosmetics.</p>
+        <h3>How long does a brown chain mark take to fade?</h3>
+        <p>Often weeks to months after the rubbing stops, and longer without sunscreen. If it is spreading, raised or velvety, see a dermatologist.</p>'''),
+    ('nose-pin-mark-on-nose', 'Nose pin mark on the nose: dark ring, bump or old hole, and how to care for it',
+     'Nose Pin Mark on Nose: Dark Ring, Bump or Old Hole?',
+     'Nose pin mark on nose? What a dark ring, a bump or an old piercing hole needs, why to check the metal first, when a cream can help and when to see a doctor.',
+     'Skin concerns', 'Dark ring around the pin, a small bump or the hole left after you removed it: what each one needs, when a cream makes sense and when it does not.', '''
+        <p>A dark ring around a nose pin is usually a metal stain or a brown mark from irritation, so clean it gently and check the metal before you try any cream. A bump, pus or pain needs different care and often a doctor, and the hole itself cannot be closed or filled by a cream.</p>
+        <p>The nose pin stays in through sweat, colds, face wash, makeup and sleep, so the skin around it gets more wear than almost any other spot on the face. Start by working out which mark you have.</p>
+        <h2>1. What kind of nose pin mark is it?</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>First step</th></tr></thead>
+          <tbody>
+            <tr><td>Grey, black or green tint that wipes off</td><td>Tarnish or metal stain</td><td>Clean the skin and the pin; consider a better metal</td></tr>
+            <tr><td>Flat brown ring, no pain or itch</td><td>A mark left after old irritation</td><td>Remove the cause, sunscreen, patience</td></tr>
+            <tr><td>Red, itchy or flaky ring</td><td>Irritation or metal allergy, often nickel</td><td>Show a dermatologist; ask about changing the metal</td></tr>
+            <tr><td>Small soft bump beside the hole</td><td>Often irritation from movement or a poor fit</td><td>Stop touching it; get it looked at if it stays</td></tr>
+            <tr><td>Firm bump that keeps growing past the hole</td><td>Possibly a keloid scar</td><td>See a dermatologist early</td></tr>
+            <tr><td>Heat, swelling, yellow or green pus, throbbing</td><td>Possible infection</td><td>See a doctor promptly; do not pull the pin out yourself first</td></tr>
+            <tr><td>Tiny dent or dot after removing the pin</td><td>The old piercing hole</td><td>See section 5</td></tr>
+          </tbody>
+        </table>
+        <h2>2. Is the piercing new or old?</h2>
+        <p>This decides everything. A nose piercing can take several months to heal fully, even when it looks fine from outside. During that time it is a wound, not a mark.</p>
+        <ul>
+          <li><b>New piercing:</b> follow the aftercare your piercer or doctor gave you, usually sterile saline and clean hands. No brightening cream, night cream, haldi paste, oil, talc or makeup on or near the hole.</li>
+          <li><b>Old, settled piercing:</b> normal gentle face care is fine around it, and the steps below apply.</li>
+        </ul>
+        <h2>3. Cleaning around an old nose pin</h2>
+        <ol>
+          <li><b>Wash your hands.</b> Most trouble starts with fingers turning the pin.</li>
+          <li><b>Soften any crust</b> with a cotton bud dipped in sterile saline or clean, boiled and cooled water. Do not pick it dry.</li>
+          <li><b>Wash your face</b> with a mild face wash and let the lather run around the pin.</li>
+          <li><b>Rinse well.</b> Face wash, sunscreen and foundation collect under the stone and leave a dark rim that looks like a mark.</li>
+          <li><b>Pat dry with a clean tissue.</b> Towels catch on the pin, and each tug can irritate the hole.</li>
+        </ol>
+        <p>If a dark rim disappears after a few days of this, it was build-up. You do not need a cream for it.</p>
+        <h2>4. Caring for a flat brown ring</h2>
+        <p>On Indian skin, even mild irritation can leave a brown ring that stays for months. First stop what is causing it: a loose pin that moves, a tight one that presses, a metal you react to, or constant touching. A jeweller or piercer can check the fit. People who react to mixed metals often do better with implant-grade titanium or niobium, though a dermatologist should guide you if you have a known allergy.</p>
+        <p>Then protect the area with sunscreen every morning. Dab it around the pin with a cotton bud so it does not cake under the stone. See <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a> for the order.</p>
+        <p>Once the skin has been calm for at least two weeks, a cream for uneven-looking tone is an option. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. Patch test on the jaw, as it contains fragrance. Use a thin layer over the nose and the rest of your face at night, and stop just short of the hole so cream does not collect inside it. Look for a softer, more even-looking ring over 8 to 12 weeks, not days. It does not change your natural skin colour. If the whole nose looks darker, not just the ring, read <a href="/journal/glutathione-cream-for-dark-nose/">glutathione cream for a dark nose</a>.</p>
+        <h2>5. The hole left after you remove a nose pin</h2>
+        <p>If you have worn a pin for years, a tiny dot or dent often remains after you take it out. It may shrink over time, but it may not close fully. No cream, oil or home paste fills it, whatever a video says.</p>
+        <table>
+          <thead><tr><th>Goal</th><th>What is realistic</th></tr></thead>
+          <tbody>
+            <tr><td>Hide it for a day</td><td>A dot of concealer on a small brush, on fully healed skin, then powder</td></tr>
+            <tr><td>Make a brown rim less noticeable</td><td>Sunscreen and gentle care over weeks to months</td></tr>
+            <tr><td>Change the dent itself</td><td>Ask a dermatologist or plastic surgeon what is possible</td></tr>
+            <tr><td>Wear a pin again later</td><td>Do not force one through a half-closed hole; go to a professional</td></tr>
+          </tbody>
+        </table>
+        <h2>6. Bridal nath and clip-on nose rings</h2>
+        <p>A heavy nath pulls on the hole for hours. Ask for one with a support chain that hooks into the hair, so the weight is not on your nose. Try it at home for an hour before the wedding week. Clip-on rings pinch, so wear them only for the photos and the ceremony, and take them off if the skin goes numb or sore.</p>
+        <p>Do not get a first piercing just before a wedding. It needs months, not days. If an imitation set also marks your neck, see <a href="/journal/artificial-jewellery-marks-on-neck/">artificial jewellery marks on the neck</a>.</p>
+        <h2>7. What to avoid</h2>
+        <ul>
+          <li><b>Squeezing a bump.</b> It is not a pimple, and pressure can make it larger.</li>
+          <li><b>Toothpaste, lemon or undiluted tea tree oil.</b> They can burn and leave a darker ring. See <a href="/journal/glutathione-cream-with-tea-tree-oil/">tea tree oil and glutathione cream</a>.</li>
+          <li><b>Scrubs and pore strips near the pin.</b> They snag and tear.</li>
+          <li><b>Face bleach over the area.</b> It can seep into the hole.</li>
+        </ul>
+        <h2>8. When to see a doctor</h2>
+        <p>Go promptly for spreading redness, swelling, pus, fever or strong pain. See a dermatologist for a bump that grows or lasts more than a few weeks, an itchy rash, a pale patch, or a dark spot that changes shape or bleeds. Tell them if you or your family tend to get raised scars.</p>
+        <h2>FAQ</h2>
+        <h3>Why is the skin around my nose pin black?</h3>
+        <p>It may be metal tarnish, trapped makeup and oil, or a brown mark after irritation. If it wipes off, it was a stain or build-up.</p>
+        <h3>Can I apply glutathione cream near a nose piercing?</h3>
+        <p>Only around an old, fully healed piercing with calm skin, and not into the hole. Never on a new piercing, a bump or broken skin.</p>
+        <h3>Will a nose pin hole close after removing the pin?</h3>
+        <p>A recent one may close quickly. One worn for years often leaves a small dot or dent.</p>
+        <h3>Is a bump near my nose pin a keloid?</h3>
+        <p>Not always. Many are irritation bumps. A firm bump that keeps growing beyond the hole should be checked by a dermatologist early.</p>
+        <h3>Which metal is best for a nose pin on sensitive skin?</h3>
+        <p>Implant-grade titanium and niobium are common choices for people who react to nickel. Ask the seller what the stem is made of, not just the plating.</p>'''),
 ]
 SHORT.update({
+ 'artificial-jewellery-marks-on-neck': 'A black or green mark is usually a metal stain that washes off with mild soap, lukewarm water and a soft cloth. If it itches, stop wearing the piece, as it may be a metal allergy; a flat brown line looks softer over weeks to months with sunscreen and no rubbing.',
+ 'nose-pin-mark-on-nose': 'A dark ring is usually tarnish, build-up or a brown mark after irritation: clean gently, check the metal and fit, and use sunscreen. Keep creams off new piercings, bumps and broken skin. Pus, swelling or a growing bump needs a doctor, and no cream closes an old hole.',
  'bindi-mark-on-forehead': 'Stop wearing stick-on bindis on that spot first, as glue and daily peeling are common causes. A flat brown mark usually looks softer over weeks to months with gentle care and sunscreen; a white or pale patch, or one that keeps itching, needs a dermatologist soon, not a brightening cream.',
  'glutathione-cream-with-mulethi': 'Yes, as a separate step: apply a simple mulethi powder pack on clean skin, rinse after 10 to 15 minutes, pat dry, then the glutathione cream, with sunscreen every morning. Never mix powder into the jar; a home pack will not remove spots or change skin colour.',
  'glutathione-cream-with-sesame-oil': 'Yes, on dry skin: apply the glutathione cream first, wait a few minutes, then press one or two drops of plain cold-pressed sesame oil on dry areas at night, with sunscreen every morning. Oily and acne-prone faces usually skip it; avoid it if you are allergic to sesame.',
