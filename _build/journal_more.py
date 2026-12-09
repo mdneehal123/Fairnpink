@@ -7011,8 +7011,79 @@ MORE_ARTICLES = [
         <p>Not always. Many are irritation bumps. A firm bump that keeps growing beyond the hole should be checked by a dermatologist early.</p>
         <h3>Which metal is best for a nose pin on sensitive skin?</h3>
         <p>Implant-grade titanium and niobium are common choices for people who react to nickel. Ask the seller what the stem is made of, not just the plating.</p>'''),
+    ('dark-earlobes-from-earrings', 'Dark earlobes from earrings: why the skin around the hole turns black, and how to care for it',
+     'Dark Earlobes from Earrings: Causes and Gentle Care',
+     'Dark earlobes from earrings? It may be build-up, metal stain or a brown mark after irritation. How to clean, rest and protect them, and when to see a doctor.',
+     'Skin concerns', 'Black ring around the ear hole, a brown lobe or a sore stretched one: how to tell the difference, clean it safely and wear jhumkas with less trouble.', '''
+        <p>Dark earlobes from earrings are usually caused by one of three things: oil and dead skin collected behind the stud, a metal stain, or a brown mark left by irritation and constant pulling. The first two clean off with gentle washing; a brown mark needs the cause removed, sunscreen and several weeks of patience.</p>
+        <p>Many of us have worn the same studs since childhood and take them off only for a wedding set. The lobe is also the place that face wash, sunscreen and moisturiser miss. So begin with cleaning and a few days of rest, not with a cream.</p>
+        <h2>1. What kind of dark earlobe is it?</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>First step</th></tr></thead>
+          <tbody>
+            <tr><td>Black or grey ring that comes off on a damp cotton bud</td><td>Build-up of oil, dead skin and hair products, or tarnish</td><td>Clean the lobe and the earring</td></tr>
+            <tr><td>Soft, smelly, cheese-like bits from the hole</td><td>Dead skin and oil from inside an old piercing</td><td>Wash the area and the stud more often</td></tr>
+            <tr><td>Flat brown skin around the hole, no itch</td><td>A mark after an old rash, rubbing or weight</td><td>Rest, sunscreen, patience</td></tr>
+            <tr><td>Red, itchy, flaky or weeping lobe</td><td>Irritation or metal allergy, often to nickel</td><td>Stop wearing that pair; see a dermatologist</td></tr>
+            <tr><td>Small dark dot inside the lobe that will not wash off</td><td>Could be a blackhead, or a piece of metal in the skin</td><td>Do not dig; show a doctor</td></tr>
+            <tr><td>Firm lump that keeps growing</td><td>Possibly a keloid scar or a cyst</td><td>See a dermatologist early</td></tr>
+            <tr><td>Sudden blue-black colour with pain, swelling or after an injury</td><td>Bruising, infection or poor blood flow</td><td>See a doctor the same day</td></tr>
+          </tbody>
+        </table>
+        <h2>2. How to clean old, healed ear holes</h2>
+        <ol>
+          <li><b>Wash your hands</b> and take the earrings out over a towel, not over the sink.</li>
+          <li><b>Lather a mild face wash</b> between your fingers and massage the front and back of the lobe for about 30 seconds.</li>
+          <li><b>Rinse with lukewarm water,</b> letting it run over the hole.</li>
+          <li><b>Wipe the rim</b> with a damp cotton bud, front and back. Do not push it into the hole.</li>
+          <li><b>Clean the earring post and the screw.</b> Use warm water, a drop of mild soap and a soft old toothbrush for plain gold or steel. Follow the jeweller's advice for pearls, kundan and glued stones.</li>
+          <li><b>Dry both completely</b> before you put the pair back.</li>
+        </ol>
+        <p>Once a week is enough for studs you never remove, and after every hair-oiling or hair-colour day. If the ring has gone after two or three washes, it was never pigmentation.</p>
+        <p>New piercings are different. Until yours has healed fully, follow your piercer's or doctor's aftercare, and keep creams, haldi, oil and perfume away from it.</p>
+        <h2>3. Give the lobes a rest</h2>
+        <p>Sleep without heavy earrings. Screw-back studs are often done up too tight, and the back presses into the lobe all night. You should be able to see a little space between the disc and your skin.</p>
+        <p>If your holes are old, a night or a weekend without earrings is usually fine. A newer hole can close quickly, so ask your piercer first. Where you prefer not to leave the ears bare, a light, plain stud in a metal you tolerate is a good middle path.</p>
+        <h2>4. Caring for a brown mark on the lobe</h2>
+        <p>Brown skin often keeps a mark after irritation, and earlobes get sun every day, especially with tied-up hair or on a two-wheeler. Take your morning sunscreen over the front and back of both ears. The order is in <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a>.</p>
+        <p>When the skin has been calm for at least two weeks, with no itch, crust or soreness, you can try a cream for uneven-looking tone. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. It is a face cream, so use what is left on your fingertips after your face at night. Patch test first, as it contains fragrance, take the earrings out, and keep it away from the hole itself. Leave it to settle before you put a stud back. A mark may look softer over 8 to 12 weeks if the rubbing has stopped. Your natural skin colour stays the same.</p>
+        <p>Do you see similar marks from chains or a nose pin? Read <a href="/journal/artificial-jewellery-marks-on-neck/">artificial jewellery marks on the neck</a> and <a href="/journal/nose-pin-mark-on-nose/">nose pin marks</a>.</p>
+        <h2>5. Heavy jhumkas and wedding sets</h2>
+        <table>
+          <thead><tr><th>When</th><th>What helps</th></tr></thead>
+          <tbody>
+            <tr><td>A week before</td><td>Wear the pair at home for an hour to check for itching or pulling</td></tr>
+            <tr><td>On the day</td><td>Hook a sahara (support chain) into the hair so it carries the weight</td></tr>
+            <tr><td>Getting ready</td><td>Hairspray, perfume and makeup first, earrings last</td></tr>
+            <tr><td>Between functions</td><td>Change to light studs for travel, meals and sleep</td></tr>
+            <tr><td>Afterwards</td><td>Wash the lobes, pat dry and use a plain moisturiser; no heavy pair the next day if they are sore</td></tr>
+          </tbody>
+        </table>
+        <p>If the hole already looks like a long slit, stop hanging weight from it. A cream cannot tighten a stretched lobe. A dermatologist or plastic surgeon can tell you what is possible.</p>
+        <h2>6. What not to put on dark earlobes</h2>
+        <ul>
+          <li><b>Lemon, baking soda or toothpaste.</b> They sting, and irritation can leave the lobe darker. See <a href="/journal/lemon-with-glutathione-cream/">lemon and glutathione cream</a>.</li>
+          <li><b>Scrubs around the hole.</b> Grains get stuck inside it.</li>
+          <li><b>Nail polish on the post for long wear.</b> It chips, and some people react to the polish itself.</li>
+          <li><b>Mustard oil on a sore lobe.</b> It is an old habit, but it can irritate broken skin. There is more in <a href="/journal/glutathione-cream-with-mustard-oil/">mustard oil and glutathione cream</a>.</li>
+          <li><b>Pins and needles to dig out a black dot.</b> This is how lobes get infected.</li>
+        </ul>
+        <h2>7. When to see a doctor</h2>
+        <p>Go promptly for spreading redness, heat, pus, fever, strong pain, or an earring back that has sunk into the lobe. Pain and swelling in the hard upper part of the ear need attention quickly, because infections there can damage the cartilage. See a dermatologist for an itchy rash that returns with every pair, a growing lump, a pale patch, or a dark spot that changes or bleeds.</p>
+        <h2>FAQ</h2>
+        <h3>Why are my ear holes black?</h3>
+        <p>Most often it is oil, dead skin and tarnish collected around the post. Wash the lobe and the earring; if the colour stays, it may be a brown mark in the skin.</p>
+        <h3>Can gold earrings make earlobes dark?</h3>
+        <p>They can, in some people. Gold jewellery is mixed with other metals, and plated pieces wear down to the metal below. Build-up behind the stud is also common with real gold.</p>
+        <h3>Can I apply glutathione cream on my earlobes?</h3>
+        <p>On calm, fully healed skin, a very thin layer at night is an option after a patch test. Keep it out of the hole, and off itchy, sore or newly pierced ears.</p>
+        <h3>Which earrings are best for sensitive ears?</h3>
+        <p>Many people who react to nickel do better with implant-grade titanium or niobium. Ask what the post is made of, not only the front.</p>
+        <h3>How long does a brown mark on the earlobe take to fade?</h3>
+        <p>Often weeks to months once the rubbing or rash has stopped, and slower without sunscreen. If nothing changes after about three months, ask a dermatologist.</p>'''),
 ]
 SHORT.update({
+ 'dark-earlobes-from-earrings': 'Dark earlobes are usually build-up behind the stud, a metal stain or a brown mark after irritation. Wash the lobe and the earring gently, rest from heavy or itchy pairs and use sunscreen on the ears. A rash, pus, a growing lump or sudden dark colour with pain needs a doctor.',
  'artificial-jewellery-marks-on-neck': 'A black or green mark is usually a metal stain that washes off with mild soap, lukewarm water and a soft cloth. If it itches, stop wearing the piece, as it may be a metal allergy; a flat brown line looks softer over weeks to months with sunscreen and no rubbing.',
  'nose-pin-mark-on-nose': 'A dark ring is usually tarnish, build-up or a brown mark after irritation: clean gently, check the metal and fit, and use sunscreen. Keep creams off new piercings, bumps and broken skin. Pus, swelling or a growing bump needs a doctor, and no cream closes an old hole.',
  'bindi-mark-on-forehead': 'Stop wearing stick-on bindis on that spot first, as glue and daily peeling are common causes. A flat brown mark usually looks softer over weeks to months with gentle care and sunscreen; a white or pale patch, or one that keeps itching, needs a dermatologist soon, not a brightening cream.',
