@@ -7081,8 +7081,140 @@ MORE_ARTICLES = [
         <p>Many people who react to nickel do better with implant-grade titanium or niobium. Ask what the post is made of, not only the front.</p>
         <h3>How long does a brown mark on the earlobe take to fade?</h3>
         <p>Often weeks to months once the rubbing or rash has stopped, and slower without sunscreen. If nothing changes after about three months, ask a dermatologist.</p>'''),
+    ('sindoor-mark-on-hairline', 'Sindoor mark on the hairline: dark line, itching or a sore parting, and what to do',
+     'Sindoor Mark on Hairline: Dark Line or Itching? What to Do',
+     'Dark line or itching where you wear sindoor? How to tell a stain from a mark or allergy, wear sindoor more gently, and when to see a dermatologist.',
+     'Skin concerns', 'A dark line at the parting, a red itchy hairline or a stain that will not wash off: what each can mean, gentler ways to wear sindoor and when to see a doctor.', '''
+        <p>A dark line where you wear sindoor is usually one of two things: colour that has stained the skin and washes away with gentle cleaning, or a brown mark left behind by irritation from the powder. If the line itches, burns, flakes or comes with hair thinning at the parting, stop that sindoor and show it to a dermatologist, because it may be an allergy rather than a stain.</p>
+        <p>Sindoor sits on the same strip of skin every day, often for years, and it is rarely washed off fully at night. The hairline also gets sweat, hair oil, shampoo and sun. So start by finding out which kind of mark you have, and only then think about a cream.</p>
+        <h2>1. What the mark at your parting may mean</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>First step</th></tr></thead>
+          <tbody>
+            <tr><td>Red or orange tint that fades after a few washes</td><td>Colour stain from the sindoor</td><td>Gentle cleaning at night; no scrubbing</td></tr>
+            <tr><td>Flat brown or dark line, no itch</td><td>A mark left after irritation, rubbing or sun</td><td>Make the sindoor gentler, sunscreen on the hairline, patience</td></tr>
+            <tr><td>Red, itchy, bumpy or flaky line</td><td>Irritation or allergy to the powder, dye or fragrance</td><td>Stop that sindoor; see a dermatologist if it does not settle in a few days</td></tr>
+            <tr><td>Burning, oozing or crusting</td><td>A stronger reaction</td><td>Stop at once and see a doctor</td></tr>
+            <tr><td>Hair thinning or a widening parting</td><td>Pulling, rubbing or scalp inflammation</td><td>See a dermatologist; do not try home remedies first</td></tr>
+            <tr><td>Pale or white patch</td><td>Loss of pigment, which needs a proper diagnosis</td><td>See a dermatologist early</td></tr>
+          </tbody>
+        </table>
+        <h2>2. How to wear sindoor more gently</h2>
+        <ol>
+          <li><b>Patch test a new sindoor</b> on the inner arm for two days before it goes near your hairline.</li>
+          <li><b>Choose a product with a full ingredient list</b> and a maker you can contact. Some sindoor powders sold loose have been found to contain lead, and a loose powder with no label tells you nothing.</li>
+          <li><b>Put it on the hair, not into the skin.</b> A thin line with a clean applicator, comb tip or matchstick-thin brush is enough. Do not rub it in with a finger.</li>
+          <li><b>Keep it narrow.</b> A long, wide line on bare skin means more skin in contact with colour all day.</li>
+          <li><b>Apply sindoor after your face cream and sunscreen,</b> once they have settled, so creams do not spread the colour.</li>
+          <li><b>Change the spot slightly</b> if one line of skin keeps getting sore, and give the parting a rest on days at home if your family is comfortable with that.</li>
+        </ol>
+        <p>If you wear a bindi as well and see a mark there, read <a href="/journal/bindi-mark-on-forehead/">bindi mark on the forehead</a>.</p>
+        <h2>3. Cleaning the parting at night</h2>
+        <ol>
+          <li>Wet the hairline with lukewarm water.</li>
+          <li>Lather a mild face wash or shampoo between your fingers and press it gently along the parting for 20 to 30 seconds.</li>
+          <li>Rinse well and pat dry with a soft towel. A little colour left behind is fine; do not scrub until the skin is red.</li>
+          <li>If the skin feels tight, a thin layer of plain, fragrance-free moisturiser helps.</li>
+        </ol>
+        <p>Many women prefer not to wash sindoor off fully every night, and that is a personal choice. Even then, a gentle rinse on hair-wash days and keeping hair oil off the line makes irritation less likely. Coloured or oily build-up is the same problem we describe in <a href="/journal/dark-earlobes-from-earrings/">dark earlobes from earrings</a>.</p>
+        <h2>4. Caring for a brown line once the skin is calm</h2>
+        <p>Brown skin often keeps a mark after any irritation, and the parting and forehead hairline get sun every day. Sunscreen on the upper forehead and hairline each morning is the step that lets a mark look softer over time. The order is in <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a>.</p>
+        <p>When the skin has been calm for at least two weeks, with no itch, flaking or soreness, you can try a cream for uneven-looking tone on the forehead side of the hairline. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. Use a thin layer at night after a patch test, keep it on the skin and out of the scalp and parting, and stop if it stings. A mark may look softer over 8 to 12 weeks if the irritation has stopped. Your natural skin colour stays the same. For a darker forehead in general, see <a href="/journal/glutathione-cream-for-dark-forehead/">glutathione cream for a dark forehead</a>.</p>
+        <h2>5. Weddings, festivals and new sindoor</h2>
+        <table>
+          <thead><tr><th>When</th><th>What helps</th></tr></thead>
+          <tbody>
+            <tr><td>A week before</td><td>Patch test the sindoor and any new hair colour or hairspray you plan to use</td></tr>
+            <tr><td>On the day</td><td>Hairspray and makeup first; sindoor last, in a thin line on the hair</td></tr>
+            <tr><td>After long functions</td><td>Rinse the parting gently that night and moisturise</td></tr>
+            <tr><td>If it starts to itch</td><td>Rinse it off and switch back to a product you know suits you</td></tr>
+          </tbody>
+        </table>
+        <p>Hair colour and henna can also stain or irritate the hairline. Keep a gap of a couple of days between a hair-colour appointment and a new sindoor, so you know which one caused a problem.</p>
+        <h2>6. What not to put on the parting</h2>
+        <ul>
+          <li><b>Lemon, baking soda or toothpaste.</b> They sting and can leave the line darker. See <a href="/journal/lemon-with-glutathione-cream/">lemon and glutathione cream</a>.</li>
+          <li><b>Bleach or hair-removal creams</b> near the hairline to hide a mark.</li>
+          <li><b>Scrubs or rough towels</b> to rub colour off.</li>
+          <li><b>Strong hair oils on an itchy, red line.</b> Calm skin first.</li>
+          <li><b>A heavier layer of sindoor</b> to cover the mark. It keeps the irritation going.</li>
+        </ul>
+        <h2>7. When to see a dermatologist</h2>
+        <p>Go if the line itches or burns for more than a few days after stopping the product, if it oozes or crusts, if you notice hair thinning at the parting, or if you see a pale or white patch. Also see a doctor if a scalp rash spreads beyond the hairline. A dermatologist can check for an allergy and tell you which kinds of sindoor are likely to suit you.</p>
+        <h2>FAQ</h2>
+        <h3>Why is my sindoor line turning dark?</h3>
+        <p>Usually because colour has stained the skin, or because daily irritation has left a brown mark. A gentle rinse tells you which: a stain fades, a mark stays.</p>
+        <h3>Can sindoor cause allergy?</h3>
+        <p>It can in some people, from the dye, fragrance or other ingredients. Itching, redness and flaking along the parting are common signs; stop that product and see a dermatologist.</p>
+        <h3>Is liquid sindoor better than powder?</h3>
+        <p>Not always. Some people find liquid sindoor stays in place with less spreading; others react to its ingredients. Patch test either kind and choose one with a full ingredient list.</p>
+        <h3>Can I apply glutathione cream on the hairline?</h3>
+        <p>On calm skin along the forehead side, a thin layer at night is an option after a patch test. Keep it out of the parting and scalp, and off itchy or broken skin.</p>
+        <h3>How long does a sindoor mark take to fade?</h3>
+        <p>Often weeks to months once the irritation has stopped, and slower without sunscreen. If nothing changes after about three months, ask a dermatologist.</p>'''),
+    ('watch-mark-on-wrist', 'Watch mark on the wrist: tan line, dark band or itchy strap rash, and what to do',
+     'Watch Mark on Wrist: Tan Line, Dark Band or Rash? What to Do',
+     'Watch mark on your wrist? How to tell a tan line from a dark band or strap rash, care for sweaty straps in Indian weather and when to see a dermatologist.',
+     'Skin concerns', 'A pale tan line, a dark band under the strap or an itchy red patch from a smartwatch: what each one means, how to keep straps clean in Indian heat and when to see a doctor.', '''
+        <p>A watch mark on the wrist is usually one of three things: a pale tan line where the strap blocks the sun, a darker band from rubbing and sweat under the strap, or an itchy, red patch from irritation or an allergy to the strap or the metal back. A tan line evens out slowly with sunscreen on the whole wrist; a dark band needs a cleaner, looser strap; and an itchy rash needs a break from the watch and, if it does not settle, a dermatologist.</p>
+        <p>Smartwatches and fitness bands have put something on our wrists for many more hours a day, including while we sleep, walk and sweat. In Indian heat and humidity, that strip of skin rarely gets to breathe. Find out which kind of mark you have first.</p>
+        <h2>1. What kind of watch mark is it?</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>First step</th></tr></thead>
+          <tbody>
+            <tr><td>Paler band exactly where the strap sits</td><td>A tan line: the rest of the wrist has tanned</td><td>Sunscreen on the whole wrist and hand</td></tr>
+            <tr><td>Darker band, slightly rough, no itch</td><td>A mark from rubbing, sweat and pressure</td><td>Loosen and clean the strap; rest the wrist</td></tr>
+            <tr><td>Red, itchy or bumpy patch, often under the back of the watch</td><td>Irritation from sweat and soap trapped under it, or allergy to nickel, rubber or leather dyes</td><td>Take the watch off for a few days</td></tr>
+            <tr><td>Grey or green tint that washes off</td><td>Metal or dye stain</td><td>Wash with mild soap and water</td></tr>
+            <tr><td>Blisters, oozing, or a raw patch</td><td>A stronger reaction or friction injury</td><td>Stop wearing it and see a doctor</td></tr>
+          </tbody>
+        </table>
+        <h2>2. Wearing a watch more kindly in Indian weather</h2>
+        <ol>
+          <li><b>Wear it a finger's width loose</b> for everyday use, and tighten it only during workouts if your watch needs that for readings.</li>
+          <li><b>Move it a little up or down</b> the wrist every few days so the same skin is not under it all the time.</li>
+          <li><b>Take it off for sleep</b> if you do not need night tracking, or at least for an hour or two each day.</li>
+          <li><b>Dry the wrist and strap after sweating,</b> after a bath and after washing hands. Trapped water and soap are common causes of itching.</li>
+          <li><b>Choose the strap for the season.</b> Leather stays damp and can smell in the monsoon; silicone or nylon sports straps are easier to wash.</li>
+          <li><b>Apply hand cream or sunscreen first,</b> let it settle for a few minutes, then put the watch on.</li>
+        </ol>
+        <p>Similar marks from metal jewellery are covered in <a href="/journal/artificial-jewellery-marks-on-neck/">artificial jewellery marks on the neck</a>.</p>
+        <h2>3. Cleaning the strap and the back</h2>
+        <ul>
+          <li><b>Silicone and rubber straps:</b> wash with a drop of mild soap and water a few times a week, rinse well, and dry fully.</li>
+          <li><b>Steel bracelets:</b> a soft old toothbrush with mild soapy water, then dry, especially between the links.</li>
+          <li><b>Leather:</b> wipe with a barely damp cloth and let it air-dry away from direct heat; replace it once it stays smelly.</li>
+          <li><b>Smartwatch back:</b> wipe the sensor area as the maker's instructions say, and keep it dry.</li>
+        </ul>
+        <p>Wash the skin under the strap with mild soap at bath time. Pat it dry rather than rubbing.</p>
+        <h2>4. Evening out a watch tan line</h2>
+        <p>A pale band is not damage. It is the normal skin colour that the strap protected. Over time, with sunscreen on the wrist and the back of the hand every morning, the tanned skin around it slowly looks closer to the band. Take your sunscreen past the wristbone, and reapply on long rides or outdoor days. More on tan and sunscreen is in <a href="/journal/glutathione-cream-for-sun-tan/">glutathione cream for sun tan</a>.</p>
+        <h2>5. Caring for a dark band once the skin is calm</h2>
+        <p>When there has been no itch, redness or soreness for at least two weeks, you can use a cream for uneven-looking tone on the wrist at night, after the watch is off. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. It is made for the face, so a very thin layer of what is left on your fingertips after your face is enough; patch test first, as it contains fragrance, and let it settle before you put the watch back on in the morning. A band may look softer over 8 to 12 weeks once the rubbing has stopped. Your natural skin colour stays the same. Dark knuckles from the same daily friction are covered in <a href="/journal/glutathione-cream-for-dark-knuckles/">glutathione cream for dark knuckles</a>.</p>
+        <h2>6. What not to do</h2>
+        <ul>
+          <li><b>Lemon, baking soda or bleach</b> on the wrist. They irritate skin and can leave it darker. See <a href="/journal/lemon-with-glutathione-cream/">lemon and glutathione cream</a>.</li>
+          <li><b>Scrubbing the band</b> with a loofah or pumice.</li>
+          <li><b>Wearing the watch over an itchy rash</b> or covering it with a tighter strap.</li>
+          <li><b>Steroid creams bought without a prescription</b> for a wrist rash. Let a doctor decide.</li>
+        </ul>
+        <h2>7. When to see a dermatologist</h2>
+        <p>Go if the itching lasts more than a few days after you stop wearing the watch, if the patch blisters, oozes or spreads, or if you react to every metal buckle and earring. A dermatologist can check for a nickel or rubber allergy and suggest which strap materials are likely to suit you. Also see a doctor for a raw or painful patch that does not heal.</p>
+        <h2>FAQ</h2>
+        <h3>Why is the skin under my watch darker?</h3>
+        <p>Usually because of rubbing, sweat and pressure from a tight strap worn many hours a day. Loosen it, keep the area clean and dry, and give the wrist breaks.</p>
+        <h3>Why is the skin under my watch lighter?</h3>
+        <p>That is a tan line: the strap blocked the sun while the rest of the wrist tanned. Sunscreen on the whole wrist helps the two look closer over time.</p>
+        <h3>Can a smartwatch cause a rash?</h3>
+        <p>It can, from trapped sweat and soap, a tight fit, or allergy to the strap or the metal back. Take it off for a few days; see a dermatologist if the rash does not settle.</p>
+        <h3>Can I apply glutathione cream on my wrist?</h3>
+        <p>On calm, unbroken skin, a thin layer at night after a patch test is fine. Keep it off itchy or raw patches.</p>
+        <h3>Which watch strap is best for sensitive skin?</h3>
+        <p>Many people do well with a soft fabric or a washable silicone strap worn loosely. If you react to metal, ask a dermatologist about patch testing for nickel.</p>'''),
 ]
 SHORT.update({
+ 'sindoor-mark-on-hairline': 'A dark line at the parting is usually a colour stain that fades with gentle cleaning, or a brown mark left by irritation. Wear sindoor thinly on the hair, patch test new products and use sunscreen on the hairline. Itching, flaking or hair thinning needs a dermatologist.',
+ 'watch-mark-on-wrist': 'A pale band is a tan line, a dark band comes from rubbing and sweat under a tight strap, and an itchy red patch is irritation or allergy. Wear the watch looser, keep strap and skin clean and dry, and use sunscreen on the wrist; a rash that does not settle needs a dermatologist.',
  'dark-earlobes-from-earrings': 'Dark earlobes are usually build-up behind the stud, a metal stain or a brown mark after irritation. Wash the lobe and the earring gently, rest from heavy or itchy pairs and use sunscreen on the ears. A rash, pus, a growing lump or sudden dark colour with pain needs a doctor.',
  'artificial-jewellery-marks-on-neck': 'A black or green mark is usually a metal stain that washes off with mild soap, lukewarm water and a soft cloth. If it itches, stop wearing the piece, as it may be a metal allergy; a flat brown line looks softer over weeks to months with sunscreen and no rubbing.',
  'nose-pin-mark-on-nose': 'A dark ring is usually tarnish, build-up or a brown mark after irritation: clean gently, check the metal and fit, and use sunscreen. Keep creams off new piercings, bumps and broken skin. Pus, swelling or a growing bump needs a doctor, and no cream closes an old hole.',
