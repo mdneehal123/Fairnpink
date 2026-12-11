@@ -7211,8 +7211,127 @@ MORE_ARTICLES = [
         <p>On calm, unbroken skin, a thin layer at night after a patch test is fine. Keep it off itchy or raw patches.</p>
         <h3>Which watch strap is best for sensitive skin?</h3>
         <p>Many people do well with a soft fabric or a washable silicone strap worn loosely. If you react to metal, ask a dermatologist about patch testing for nickel.</p>'''),
+    ('petticoat-line-on-waist', 'Dark line on the waist from a petticoat or salwar drawstring: why it happens and what to do',
+     'Dark Line on Waist from Petticoat or Nada: Causes and Care',
+     'Dark line on your waist from a saree petticoat, salwar nada or tight jeans? Why it forms, how to tie and wear them more gently, and when to see a doctor.',
+     'Skin concerns', 'A brown band where the petticoat or salwar drawstring is tied every day: why rubbing and sweat darken it, how to loosen the pressure, gentle care and the signs that need a doctor.', '''
+        <p>A dark line on the waist is usually caused by a tight petticoat or salwar drawstring (nada), a belt or tight jeans pressing and rubbing on the same strip of skin every day, with sweat trapped under it. The first and most useful step is to take the pressure off: tie it looser, move the knot, and give the skin air. Gentle care and time come after that.</p>
+        <p>Women who wear a saree or salwar daily often tie the drawstring firmly so it does not slip, in the same place, for 12 hours or more. In Indian heat and humidity, that band of skin stays damp, rubbed and squeezed. Over months it can turn brown, rough and sometimes itchy.</p>
+        <h2>1. What the line on your waist may be</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>First step</th></tr></thead>
+          <tbody>
+            <tr><td>A flat brown band, no itch</td><td>Darkening from long-term rubbing and pressure</td><td>Loosen the drawstring and change where it sits</td></tr>
+            <tr><td>A red, itchy, sometimes bumpy band, worse in summer</td><td>Irritation from sweat, heat and friction</td><td>Keep it dry, wear cotton, rest from tight clothes</td></tr>
+            <tr><td>A rash with a red rim that spreads, very itchy</td><td>Possibly a fungal infection, common in skin folds in humid weather</td><td>See a doctor; do not put creams with actives on it</td></tr>
+            <tr><td>Itch only from one belt or elastic, under the metal button</td><td>Possibly an allergy to nickel or elastic</td><td>Stop wearing that item; cover metal buttons</td></tr>
+            <tr><td>Thick, cracked skin, a sore that does not heal, or a growing lump</td><td>Something that needs a doctor's check</td><td>See a dermatologist soon</td></tr>
+          </tbody>
+        </table>
+        <h2>2. Take the pressure off: how to tie and wear it more kindly</h2>
+        <ol>
+          <li><b>Tie it just firm enough</b> to hold. If the drawstring leaves a deep groove when you untie it at night, it is too tight.</li>
+          <li><b>Move the knot and the line.</b> Tie the petticoat a little higher or lower on different days, so the same skin is not squeezed every day.</li>
+          <li><b>Choose wider, softer ties.</b> A flat, wide cotton drawstring spreads the pressure; a thin cord cuts in. Many petticoats now come with a wider band or a side hook and elastic, which some women find gentler.</li>
+          <li><b>Cotton next to the skin.</b> Cotton petticoats and salwars let sweat dry; synthetic linings trap it.</li>
+          <li><b>Untie it when you can,</b> at home in the evening, and sleep in something loose at the waist.</li>
+          <li><b>Jeans and belts:</b> choose a size that does not dig in when you sit, and do not let the metal button rest on bare skin if it itches.</li>
+        </ol>
+        <h2>3. Daily care for the waist line</h2>
+        <ul>
+          <li><b>Wash the band</b> at bath time with a mild soap and lukewarm water, and rinse well; soap left in the fold itches.</li>
+          <li><b>Dry it fully,</b> patting with a soft towel, before you dress, especially in the monsoon.</li>
+          <li><b>Change out of sweaty clothes</b> after work, travel or cooking.</li>
+          <li><b>A plain, fragrance-free moisturiser</b> at night keeps rough skin softer.</li>
+          <li><b>Wash petticoats often</b> and dry them fully in the sun.</li>
+        </ul>
+        <p>The same idea of less rubbing, more air applies to other everyday marks, such as a <a href="/journal/watch-mark-on-wrist/">watch mark on the wrist</a> or <a href="/journal/artificial-jewellery-marks-on-neck/">jewellery marks on the neck</a>.</p>
+        <h2>4. Will the dark line fade?</h2>
+        <p>Often, slowly, once the rubbing stops. Skin renews over weeks, and darkening from friction usually looks softer over a few months when the pressure is gone. A line that has been there for years may only partly fade. No cream, home pack or scrub will make it disappear quickly, and the waist band is your natural skin colour plus months of friction, not something to bleach.</p>
+        <p>If you want a cream for uneven-looking tone there, wait until the skin has been calm for at least two weeks, with no itch, redness or broken skin. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. It is made for the face and contains fragrance, so patch test it on a small part of the band for a few days first, then use a very thin layer at night only, after you have untied the drawstring. Read <a href="/journal/fair-n-pink-cream-side-effects/">possible side effects</a> before you start. Your natural skin colour stays the same.</p>
+        <h2>5. What not to do</h2>
+        <ul>
+          <li><b>Lemon, baking soda or bleach</b> on the waist. They irritate skin that is already rubbed and can leave it darker. See <a href="/journal/glutathione-cream-with-baking-soda/">baking soda and glutathione cream</a>.</li>
+          <li><b>Scrubbing the line</b> with a loofah, pumice or a rough sugar scrub.</li>
+          <li><b>Steroid or "itch" creams bought without a prescription.</b> On a fungal rash they can make it worse.</li>
+          <li><b>Talcum powder caked in the fold</b> over sweaty skin all day.</li>
+          <li><b>Ignoring a sore</b> on the band that keeps coming back.</li>
+        </ul>
+        <p>Dark skin from friction in other places, such as the neck or knuckles, is covered in <a href="/journal/glutathione-cream-for-dark-neck/">dark neck</a> and <a href="/journal/glutathione-cream-for-dark-knuckles/">dark knuckles</a>.</p>
+        <h2>6. When to see a dermatologist</h2>
+        <p>See a doctor if the band itches a lot or spreads with a red edge, if the skin becomes thick, scaly or cracked, if there is a sore, ulcer or raw patch that does not heal in two or three weeks, or if you notice a lump. Doctors have reported that years of tight drawstrings rubbing the same skin can, rarely, lead to more serious skin changes there, so a non-healing patch on the waist line should always be checked rather than covered with cream. Also see a doctor if the waist darkening came with darker, velvety skin on the neck or underarms.</p>
+        <h2>FAQ</h2>
+        <h3>Why do I have a black line on my waist?</h3>
+        <p>Usually from a petticoat or salwar drawstring, belt or tight jeans pressing and rubbing the same strip of skin every day, with sweat trapped under it. Tie it looser and keep the area dry.</p>
+        <h3>Does the petticoat line go away?</h3>
+        <p>It often looks softer over a few months once the pressure and rubbing stop. Old lines may only partly fade, and no cream makes them vanish quickly.</p>
+        <h3>Which petticoat is better for the skin?</h3>
+        <p>A soft cotton petticoat with a wide, flat drawstring or a wider band, tied just firm enough to hold, and worn at slightly different heights on different days.</p>
+        <h3>Can I apply glutathione cream on my waist?</h3>
+        <p>On calm, unbroken skin, a thin layer at night after a patch test is fine. Keep it off itchy, red or raw patches, and see a doctor for those.</p>
+        <h3>Is the itching on my waist a fungal infection?</h3>
+        <p>It can be, especially if it is very itchy, has a red edge and spreads in humid weather. A doctor can tell and prescribe the right cream.</p>'''),
+    ('payal-marks-on-ankle', 'Payal marks on the ankle: black stains, dark rings and itchy rashes from anklets, and what to do',
+     'Payal Marks on Ankle: Black Stains, Dark Rings, What to Do',
+     'Black or dark marks on your ankle from a payal or anklet? How to tell a metal stain from a rubbing mark or an allergy, gentle care and when to see a doctor.',
+     'Skin concerns', 'A grey-black stain, a dark ring where the payal rubs, or an itchy rash: what each one means, how to clean anklets and skin, and when to see a dermatologist.', '''
+        <p>Black marks on the ankle from a payal are usually one of three things: a grey-black metal stain that washes off, a darker ring from the anklet rubbing the same skin all day, or an itchy rash from a reaction to the metal. A stain comes off with mild soap and water; a rubbing mark needs a lighter, smoother payal and time; an itchy rash needs a break from that anklet and, if it does not settle, a dermatologist.</p>
+        <p>Many women wear payals every day for years, through baths, housework, monsoon puddles and summer sweat. The ankle bone and the back of the ankle take most of the rubbing. Find out which kind of mark you have first.</p>
+        <h2>1. What kind of payal mark is it?</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>First step</th></tr></thead>
+          <tbody>
+            <tr><td>Grey or black smudge that rubs off on a wet cloth</td><td>Metal stain from tarnish, sweat and soap</td><td>Wash with mild soap and water; clean the payal</td></tr>
+            <tr><td>Green tint</td><td>Copper in plated or imitation metal reacting with sweat</td><td>Wash; wear that pair less or keep it dry</td></tr>
+            <tr><td>Flat brown ring around the ankle, no itch</td><td>Darkening from daily rubbing</td><td>Lighter, smoother payal; rest days</td></tr>
+            <tr><td>Red, itchy, bumpy patch where the metal sits</td><td>Irritation or allergy, often to nickel in imitation metal</td><td>Stop wearing that pair</td></tr>
+            <tr><td>Raw, cut or oozing skin</td><td>A rough edge or broken link scratching the skin</td><td>Take it off; keep the skin clean; see a doctor if it does not heal</td></tr>
+          </tbody>
+        </table>
+        <h2>2. Getting a black stain off the ankle</h2>
+        <ol>
+          <li>Take the payal off.</li>
+          <li>Wash the ankle with mild soap and lukewarm water, using your fingers or a soft cloth.</li>
+          <li>Rinse well and pat dry.</li>
+          <li>Put on a plain moisturiser if the skin feels dry.</li>
+        </ol>
+        <p>A true metal stain fades within a wash or two. If the mark does not wash off at all, it is not a stain; it is a change in the skin itself, so read on.</p>
+        <h2>3. Cleaning and wearing payals more kindly</h2>
+        <ul>
+          <li><b>Dry the ankle and the payal</b> after every bath and after walking in water. Soap and water trapped under the chain darken it and the skin.</li>
+          <li><b>Clean silver payals</b> regularly with mild soapy water and a soft old toothbrush, rinse and dry fully; use a jeweller's silver cleaner if you prefer, not toothpaste or harsh powders on the skin.</li>
+          <li><b>Check for rough edges.</b> A sharp hook, a broken link or a scratchy ghungroo keeps cutting the same spot; get it repaired.</li>
+          <li><b>Choose lighter, smoother pairs</b> for daily wear and keep heavy, bell-covered payals for occasions.</li>
+          <li><b>Give your ankles rest days,</b> or wear the payal slightly looser so it does not sit on the ankle bone all day.</li>
+          <li><b>Apply moisturiser or sunscreen first,</b> let it settle, then put the payal on.</li>
+        </ul>
+        <p>The same metal stains and allergies happen with necklaces, earrings and nose pins: see <a href="/journal/artificial-jewellery-marks-on-neck/">artificial jewellery marks on the neck</a> and <a href="/journal/dark-earlobes-from-earrings/">dark earlobes from earrings</a>.</p>
+        <h2>4. Caring for a dark ring once the skin is calm</h2>
+        <p>When there has been no itch, redness or broken skin for at least two weeks, you can use a cream for uneven-looking tone on the ankle at night, with the payal off. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. It is made for the face and contains fragrance, so patch test first and use only a very thin layer of what is left on your fingertips. A rubbing mark may look softer over 8 to 12 weeks once the rubbing has eased. Your natural skin colour stays the same. If your feet and ankles are exposed in chappals, sunscreen on the tops of the feet helps keep tan from adding to the mark; see <a href="/journal/glutathione-cream-for-sun-tan/">glutathione cream for sun tan</a>.</p>
+        <h2>5. What not to do</h2>
+        <ul>
+          <li><b>Lemon, bleach or baking soda</b> on the ankle. They irritate the skin and can leave it darker. See <a href="/journal/lemon-with-glutathione-cream/">lemon and glutathione cream</a>.</li>
+          <li><b>Scrubbing the ring</b> with pumice or a rough stone at bath time.</li>
+          <li><b>Coating the payal with nail polish</b> and wearing it over an itchy rash.</li>
+          <li><b>Steroid creams bought without a prescription.</b> Let a doctor decide what an itchy rash needs.</li>
+        </ul>
+        <h2>6. When to see a dermatologist</h2>
+        <p>See a doctor if the itch lasts more than a few days after you stop wearing the payal, if the patch blisters, oozes or spreads, if you react to every imitation piece, or if a cut on the ankle does not heal or becomes red, warm and painful. If you have diabetes or poor circulation in the legs, get any sore on the ankle checked early. A dermatologist can test for a nickel allergy and tell you which metals are likely to suit you.</p>
+        <h2>FAQ</h2>
+        <h3>Why does my payal leave black marks on my ankle?</h3>
+        <p>Usually because the metal tarnishes with sweat, water and soap and rubs off onto the skin. Wash the ankle and the payal, dry both well, and the stain should come off.</p>
+        <h3>Why is the skin under my anklet darker?</h3>
+        <p>Daily rubbing on the same spot can slowly darken skin. A lighter, smoother payal, rest days and gentle care help the ring look softer over weeks to months.</p>
+        <h3>Are silver payals better for the skin?</h3>
+        <p>Many people do well with real silver, though it still tarnishes and needs cleaning. Imitation metal more often contains nickel, a common cause of itchy rashes.</p>
+        <h3>Can I apply glutathione cream on my ankle?</h3>
+        <p>On calm, unbroken skin, a thin layer at night after a patch test is fine. Keep it off itchy, cut or raw patches.</p>
+        <h3>How do I stop my payal from irritating my skin?</h3>
+        <p>Keep the ankle and payal dry, fix rough edges, wear lighter pairs daily and take them off for a few days if the skin gets red or itchy.</p>'''),
 ]
 SHORT.update({
+ 'petticoat-line-on-waist': 'A dark line on the waist usually comes from a tight petticoat or salwar drawstring, belt or jeans rubbing the same skin daily with sweat trapped under it. Tie it looser, change where it sits, wear cotton and keep the skin dry; a sore, thick or spreading itchy patch needs a dermatologist.',
+ 'payal-marks-on-ankle': 'A black smudge is usually a metal stain that washes off with mild soap and water; a brown ring comes from daily rubbing; an itchy rash may be a metal allergy. Clean and dry the payal and ankle, choose lighter smooth pairs, and see a dermatologist if a rash does not settle.',
  'sindoor-mark-on-hairline': 'A dark line at the parting is usually a colour stain that fades with gentle cleaning, or a brown mark left by irritation. Wear sindoor thinly on the hair, patch test new products and use sunscreen on the hairline. Itching, flaking or hair thinning needs a dermatologist.',
  'watch-mark-on-wrist': 'A pale band is a tan line, a dark band comes from rubbing and sweat under a tight strap, and an itchy red patch is irritation or allergy. Wear the watch looser, keep strap and skin clean and dry, and use sunscreen on the wrist; a rash that does not settle needs a dermatologist.',
  'dark-earlobes-from-earrings': 'Dark earlobes are usually build-up behind the stud, a metal stain or a brown mark after irritation. Wash the lobe and the earring gently, rest from heavy or itchy pairs and use sunscreen on the ears. A rash, pus, a growing lump or sudden dark colour with pain needs a doctor.',

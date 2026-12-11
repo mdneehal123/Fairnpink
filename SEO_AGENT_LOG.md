@@ -100,6 +100,8 @@
 | 2026-12-09 | dark earlobes from earrings (black ear holes) | /journal/dark-earlobes-from-earrings/ | Results were a Greek clinic page, a RealSelf thread, encyclopedia pages and stretched-lobe articles, nothing practical for Indian studs and jhumkas; table by type of mark, cleaning old holes, resting lobes, wedding-set plan, doctor signs. Only 1 page today: kajal and dark circles, pimple patch order and hair dye stains had stronger results; petticoat waist marks are a medical topic |
 | 2026-12-10 | sindoor mark on hairline (dark line / itching at the parting) | /journal/sindoor-mark-on-hairline/ | Results were Wikipedia/encyclopedia pages, one clinic Blogspot post, a sindoor how-to and Apollo Q&A threads; nothing practical on stain vs mark vs allergy at the parting. Continues the bindi/jewellery marks series |
 | 2026-12-10 | watch mark on wrist (tan line, dark band, strap rash) | /journal/watch-mark-on-wrist/ | Results were only Apple/Garmin/Samsung forum threads, a strap shop and generic tan-removal blogs; nothing for Indian heat, sweaty straps or tan line vs dark band. Not chosen: spectacle marks on nose (several established Indian listicles and news pages rank) |
+| 2026-12-11 | dark line on waist from petticoat / salwar nada (petticoat line) | /journal/petticoat-line-on-waist/ | Results were news items on 'saree cancer', Apollo 24x7 Q&A threads and petticoat/shapewear shop listings; no practical guide on loosening, daily care and when to see a doctor. |
+| 2026-12-11 | payal marks on ankle (black marks from anklets) | /journal/payal-marks-on-ankle/ | Results were only anklet shops (Meesho, IndiaMART, jewellers) and Wikipedia; nothing on stains, rubbing marks or nickel rashes from payals. |
 
 ## Boosts
 
