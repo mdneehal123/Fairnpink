@@ -102,6 +102,8 @@
 | 2026-12-10 | watch mark on wrist (tan line, dark band, strap rash) | /journal/watch-mark-on-wrist/ | Results were only Apple/Garmin/Samsung forum threads, a strap shop and generic tan-removal blogs; nothing for Indian heat, sweaty straps or tan line vs dark band. Not chosen: spectacle marks on nose (several established Indian listicles and news pages rank) |
 | 2026-12-11 | dark line on waist from petticoat / salwar nada (petticoat line) | /journal/petticoat-line-on-waist/ | Results were news items on 'saree cancer', Apollo 24x7 Q&A threads and petticoat/shapewear shop listings; no practical guide on loosening, daily care and when to see a doctor. |
 | 2026-12-11 | payal marks on ankle (black marks from anklets) | /journal/payal-marks-on-ankle/ | Results were only anklet shops (Meesho, IndiaMART, jewellers) and Wikipedia; nothing on stains, rubbing marks or nickel rashes from payals. |
+| 2026-12-12 | helmet strap mark on chin (dark line / pimples under the chin strap) | /journal/helmet-strap-mark-on-chin/ | Results were only US cycling/climbing forum threads, helmet patents and strap product pages; nothing for Indian two-wheeler riders on friction lines, strap pimples, fit or cleaning. Existing pages mention helmets only in passing. |
+| 2026-12-12 | bangle marks on wrist (dark patch on wrist bone, black/green stains) | /journal/bangle-marks-on-wrist/ | Results were Apple Watch forum threads, generic wrist-rash and ring-tarnish pages; nothing on glass, metal, lac bangles or choora. Distinct from the watch-mark page (knocking on the wrist bone, sizing, chipped glass, bridal sets); links to the watch-mark page. |
 
 ## Boosts
 

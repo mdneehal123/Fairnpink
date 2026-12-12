@@ -7328,8 +7328,136 @@ MORE_ARTICLES = [
         <p>On calm, unbroken skin, a thin layer at night after a patch test is fine. Keep it off itchy, cut or raw patches.</p>
         <h3>How do I stop my payal from irritating my skin?</h3>
         <p>Keep the ankle and payal dry, fix rough edges, wear lighter pairs daily and take them off for a few days if the skin gets red or itchy.</p>'''),
+    ('helmet-strap-mark-on-chin', 'Helmet strap mark on the chin: dark lines, pimples and rashes from the chin strap, and what to do',
+     'Helmet Strap Mark on Chin: Dark Line, Pimples, What to Do',
+     'Dark line or pimples where your helmet strap sits? Why the chin strap marks skin, how to fit and clean it, an after-ride routine and when to see a doctor.',
+     'Skin concerns', 'A dark line under the jaw, a row of pimples or an itchy patch where the strap rubs: what each one means, how to wear and clean the helmet better, and simple skin care for daily riders.', '''
+        <p>A helmet strap mark on the chin is usually a darker line from the strap rubbing sweaty skin every day, a row of small pimples from heat, sweat and friction under the strap, or an itchy patch from a dirty or rough strap. Keep wearing the helmet, but fit the strap snugly rather than tightly, keep it and your skin clean and dry, and wash your face gently after long rides; a calm, flat mark then looks softer over weeks to months.</p>
+        <p>Daily two-wheeler riders in India spend hours in traffic, heat and dust with the strap pressed under the jaw. The skin there also gets shaved, sweats a lot and is easy to forget with sunscreen. First work out which kind of mark you have.</p>
+        <h2>1. What kind of strap mark is it?</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>First step</th></tr></thead>
+          <tbody>
+            <tr><td>A flat brown or dark line exactly where the strap sits</td><td>Darkening from daily rubbing and sweat</td><td>Better fit, a soft layer under the strap, time</td></tr>
+            <tr><td>A pale strip with tanned skin around it</td><td>A tan line: the strap shaded that skin</td><td>Sunscreen on the whole jaw and neck</td></tr>
+            <tr><td>Small red bumps or pimples along the strap line</td><td>Heat, sweat and friction under the strap blocking pores</td><td>Clean strap and face after rides; no squeezing</td></tr>
+            <tr><td>Red, itchy, scaly patch</td><td>Irritation from a dirty, rough or new strap, or from aftershave under it</td><td>Wash and dry the strap; a break from fragranced products</td></tr>
+            <tr><td>Raw, rubbed or cut skin</td><td>A sharp buckle edge or a strap that is too tight</td><td>Loosen or pad it; keep the skin clean until healed</td></tr>
+          </tbody>
+        </table>
+        <h2>2. Fit the strap without giving up safety</h2>
+        <p>Never ride with the strap open or the helmet off to save your skin. An unfastened helmet can come off in a fall. The aim is a strap that holds the helmet firmly without digging in.</p>
+        <ol>
+          <li>Fasten the strap so that you can slide one or two fingers between it and your chin, and no more.</li>
+          <li>Check that the strap sits under the jaw, not across the front of the chin or the throat.</li>
+          <li>Turn the buckle so its edge does not press on the same spot every day, if your helmet allows it.</li>
+          <li>If the strap feels rough, a soft cloth strap cover, or a clean cotton scarf or balaclava under the helmet, takes the friction off the skin.</li>
+          <li>If the helmet is the wrong size, the strap often ends up too tight to keep it still. A well-fitting helmet needs less pull on the strap.</li>
+        </ol>
+        <h2>3. Keep the strap and padding clean</h2>
+        <ul>
+          <li><b>Wipe the strap</b> with a damp cloth after sweaty rides and let it dry fully before the next ride.</li>
+          <li><b>Wash removable pads and strap covers</b> with mild soap every week or two, more often in summer and monsoon, and dry them in the shade.</li>
+          <li><b>Do not share helmets</b> for daily use, and wash any shared balaclava before wearing it.</li>
+          <li><b>Air the helmet</b> after rain instead of leaving it closed and damp in the boot of a scooter.</li>
+        </ul>
+        <h2>4. A simple after-ride routine</h2>
+        <ol>
+          <li>Wash your face with a gentle face wash and lukewarm water when you get home, especially after long or dusty rides.</li>
+          <li>Pat dry; do not rub the jaw with a rough towel.</li>
+          <li>Use a light moisturiser if the skin feels tight.</li>
+          <li>In the morning, put sunscreen on the chin, jawline and neck as well as the face, and let it settle before you fasten the strap. See <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a>.</li>
+        </ol>
+        <p>Pimples along the strap line usually settle once sweat and friction are reduced. Do not squeeze them; picked spots leave marks. More help is in <a href="/journal/glutathione-cream-for-acne-prone-skin/">glutathione cream for acne-prone skin</a>.</p>
+        <h2>5. For men who shave</h2>
+        <p>Shaving the same skin the strap rubs can leave it sore and bumpy. Shave after a warm wash, with a fresh blade and the direction of hair growth, and skip strong aftershave on days you ride. Give the skin a few hours to settle before a long ride. Read <a href="/journal/glutathione-cream-after-shaving/">glutathione cream after shaving</a> and <a href="/journal/glutathione-cream-for-men/">glutathione cream for men</a>.</p>
+        <h2>6. Caring for a dark line once the skin is calm</h2>
+        <p>When there has been no itch, pimples or broken skin along the line for about two weeks, you can use a cream for uneven-looking tone at night. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin; patch test it first and apply a thin layer on the chin and jaw. A rubbing mark may look softer over 8 to 12 weeks once the rubbing has eased, with sunscreen every morning. Your natural skin colour stays the same. For a darker chin overall, see <a href="/journal/glutathione-cream-for-dark-chin/">glutathione cream for a dark chin</a>.</p>
+        <h2>7. What not to do</h2>
+        <ul>
+          <li><b>Riding with the strap undone</b> to avoid a mark.</li>
+          <li><b>Lemon, bleach or baking soda</b> on the jaw. They irritate and can leave the line darker. See <a href="/journal/lemon-with-glutathione-cream/">lemon and glutathione cream</a>.</li>
+          <li><b>Scrubbing the line</b> hard every day.</li>
+          <li><b>Steroid creams bought without a prescription</b> for an itchy patch.</li>
+        </ul>
+        <h2>8. When to see a dermatologist</h2>
+        <p>See a doctor if pimples under the strap are painful, deep or keep coming back, if an itchy patch does not settle within a week or two of cleaning and padding the strap, if a sore does not heal, or if the dark area spreads well beyond the strap line, for example as velvety darkening on the neck. A dermatologist can tell friction marks apart from other causes that need treatment.</p>
+        <h2>FAQ</h2>
+        <h3>Why do I get a dark line on my chin from my helmet?</h3>
+        <p>Daily rubbing from the strap on sweaty skin slowly darkens it. A snug but not tight fit, a soft layer under the strap and a clean strap help the line look softer over time.</p>
+        <h3>Why do I get pimples where my helmet strap touches?</h3>
+        <p>Heat, sweat and friction under the strap can block pores. Washing your face after rides and cleaning the strap usually help; painful or deep pimples need a dermatologist.</p>
+        <h3>How tight should a helmet chin strap be?</h3>
+        <p>Firm enough that only one or two fingers fit between the strap and your chin. Never ride with it loose or open.</p>
+        <h3>Can I apply glutathione cream on my chin and jaw?</h3>
+        <p>Yes, on calm, unbroken skin, as a thin layer at night after a patch test, with sunscreen every morning. Keep it off pimples that are open or sore.</p>
+        <h3>Does a helmet cause tan on the face?</h3>
+        <p>A helmet with a visor shades much of the face, but the chin, jaw and neck often stay in the sun. Sunscreen on those areas matters for riders.</p>'''),
+    ('bangle-marks-on-wrist', 'Bangle marks on the wrist: dark patches, black stains and itchy rashes from bangles, and what to do',
+     'Bangle Marks on Wrist: Dark Patches, Stains, What to Do',
+     'Dark patches or black marks on your wrist from bangles? How to tell rubbing from a metal stain or an allergy, gentle care and when to see a dermatologist.',
+     'Skin concerns', 'A dark patch on the wrist bone, a grey-green stain from metal bangles or an itchy rash: what each one means, how to wear bangles more kindly and when to see a doctor.', '''
+        <p>Bangle marks on the wrist are usually a darker, slightly rough patch on the wrist bone from bangles knocking and rubbing the same spot all day, a grey, black or green stain from metal or imitation bangles, or an itchy rash from a reaction to the metal. A stain washes off with mild soap and water; a rubbing patch needs fewer or lighter bangles and time; an itchy rash needs a break from that set and, if it does not settle, a dermatologist.</p>
+        <p>Many women wear glass, metal, lac or gold bangles every day, and brides often wear a choora or a full set of bangles for weeks after the wedding. Men who wear a kada see the same marks. The bony outer side of the wrist takes most of the knocking. Find out which kind of mark you have first.</p>
+        <h2>1. What kind of bangle mark is it?</h2>
+        <table>
+          <thead><tr><th>What you see</th><th>What it may be</th><th>First step</th></tr></thead>
+          <tbody>
+            <tr><td>Grey or black smudge that comes off on a wet cloth</td><td>Tarnish from metal, sweat and soap</td><td>Wash with mild soap and water; clean the bangles</td></tr>
+            <tr><td>Green tint</td><td>Copper in brass, plated or imitation metal reacting with sweat</td><td>Wash; wear that set less or keep it dry</td></tr>
+            <tr><td>Red or coloured stain after rain or a bath</td><td>Colour or lacquer coming off lac or painted bangles</td><td>Wash; keep those bangles dry</td></tr>
+            <tr><td>Flat brown, slightly rough patch on the wrist bone, no itch</td><td>Darkening from daily knocking and rubbing</td><td>Fewer, lighter bangles; rest days</td></tr>
+            <tr><td>Red, itchy, bumpy band where the metal sits</td><td>Irritation or allergy, often to nickel in imitation metal</td><td>Stop wearing that set</td></tr>
+            <tr><td>Scratches or bruises on the hand</td><td>Tight bangles forced over the knuckles, or a chipped glass bangle</td><td>Choose the right size; discard chipped glass</td></tr>
+          </tbody>
+        </table>
+        <h2>2. Getting a stain off the wrist</h2>
+        <ol>
+          <li>Slide the bangles off, or push them up the arm.</li>
+          <li>Wash the wrist with mild soap and lukewarm water, using your fingers or a soft cloth.</li>
+          <li>Rinse and pat dry, including the skin under where the bangles sit.</li>
+          <li>Use a plain moisturiser if the skin feels dry.</li>
+        </ol>
+        <p>A true stain fades within a wash or two. If the mark does not wash off at all, it is a change in the skin itself, so read on.</p>
+        <h2>3. Wearing bangles more kindly</h2>
+        <ul>
+          <li><b>Pick the right size.</b> Bangles that need soap, oil and squeezing to go over the knuckles scrape and bruise the hand. Ones that are a little too loose knock the wrist bone more. Ask the shop to measure across your folded hand.</li>
+          <li><b>Wear fewer for daily work.</b> A full set clinks and rubs much more than two or three bangles, especially while cooking, washing and typing.</li>
+          <li><b>Dry under the bangles</b> after baths and washing dishes. Soap and water trapped against the skin add to tarnish and irritation.</li>
+          <li><b>Clean metal bangles</b> with mild soapy water and a soft brush, then dry fully. Wipe lac and painted bangles with a dry cloth only.</li>
+          <li><b>Throw away chipped or cracked glass bangles.</b> A sharp edge can cut the skin.</li>
+          <li><b>Give your wrists rest days,</b> or move the bangles to the other wrist for a while.</li>
+          <li><b>Apply moisturiser or sunscreen first,</b> let it settle, then put bangles on.</li>
+        </ul>
+        <p>If you also wear a watch on the same wrist, see <a href="/journal/watch-mark-on-wrist/">watch mark on wrist</a>. Metal stains and allergies from other jewellery are covered in <a href="/journal/artificial-jewellery-marks-on-neck/">artificial jewellery marks on the neck</a> and <a href="/journal/payal-marks-on-ankle/">payal marks on the ankle</a>.</p>
+        <h2>4. Brides and the weeks after the wedding</h2>
+        <p>A choora or a heavy set worn day and night for weeks can leave the wrists dry, itchy and darker where it rubs. Keep the skin under the bangles clean and dry, use a plain moisturiser around them, and take the bangles off and see a doctor if a rash, swelling or broken skin appears. Comfort and healthy skin matter more than a custom.</p>
+        <h2>5. Caring for a dark patch once the skin is calm</h2>
+        <p>When there has been no itch, redness or broken skin for at least two weeks, you can use a cream for uneven-looking tone on the wrist at night, with the bangles off. <a href="/">Fair N Pink Advance Radiance Cream</a> has L-glutathione, niacinamide and alpha arbutin. It is made for the face and contains fragrance, so patch test first and use only a thin layer of what is left on your fingertips. A rubbing patch may look softer over 8 to 12 weeks once the knocking has eased. Your natural skin colour stays the same. Hands and wrists are in the sun all day, so sunscreen on the backs of the hands and wrists helps; see <a href="/journal/glutathione-cream-with-sunscreen/">glutathione cream with sunscreen</a> and <a href="/journal/glutathione-cream-for-dark-knuckles/">glutathione cream for dark knuckles</a>.</p>
+        <h2>6. What not to do</h2>
+        <ul>
+          <li><b>Lemon, bleach or baking soda</b> on the wrist. They irritate and can leave the patch darker. See <a href="/journal/lemon-with-glutathione-cream/">lemon and glutathione cream</a>.</li>
+          <li><b>Scrubbing the wrist bone</b> with pumice or a rough stone.</li>
+          <li><b>Coating bangles with nail polish</b> and wearing them over an itchy rash.</li>
+          <li><b>Steroid creams bought without a prescription.</b> Let a doctor decide what an itchy rash needs.</li>
+        </ul>
+        <h2>7. When to see a dermatologist</h2>
+        <p>See a doctor if the itch lasts more than a few days after you stop wearing the bangles, if the patch blisters, oozes or spreads, if you react to every imitation piece, or if a cut from glass does not heal or becomes red, warm and painful. A dermatologist can test for a nickel allergy and tell you which metals are likely to suit you.</p>
+        <h2>FAQ</h2>
+        <h3>Why do bangles leave black marks on my wrist?</h3>
+        <p>Usually because the metal tarnishes with sweat, water and soap and rubs off onto the skin. Wash the wrist and the bangles and dry both well, and the stain should come off.</p>
+        <h3>Why is the skin on my wrist bone darker?</h3>
+        <p>Bangles knocking and rubbing the bony part of the wrist every day can slowly darken it. Fewer, lighter bangles, rest days and gentle care help it look softer over weeks to months.</p>
+        <h3>Are glass bangles or metal bangles better for the skin?</h3>
+        <p>Glass bangles do not cause metal allergies, but they knock the wrist and can chip. Real gold and silver usually suit most people; imitation metal more often contains nickel, a common cause of itchy rashes.</p>
+        <h3>Can I apply glutathione cream on my wrist?</h3>
+        <p>On calm, unbroken skin, a thin layer at night after a patch test is fine. Keep it off itchy, cut or raw patches.</p>
+        <h3>How do I stop bangles from irritating my skin?</h3>
+        <p>Choose the right size, wear fewer for daily work, keep the skin and bangles dry, discard chipped glass and take them off for a few days if the skin gets red or itchy.</p>'''),
 ]
 SHORT.update({
+ 'helmet-strap-mark-on-chin': 'A dark line under the jaw usually comes from the strap rubbing sweaty skin every day; pimples come from heat and friction. Keep the strap fastened but snug, not tight, keep it and your face clean, use sunscreen on the jaw and neck, and see a dermatologist for painful pimples or a rash that lasts.',
+ 'bangle-marks-on-wrist': 'A black or green smudge is usually a metal stain that washes off with mild soap and water; a brown patch on the wrist bone comes from daily knocking; an itchy rash may be a metal allergy. Wear fewer, well-sized bangles, keep skin dry, and see a dermatologist if a rash does not settle.',
  'petticoat-line-on-waist': 'A dark line on the waist usually comes from a tight petticoat or salwar drawstring, belt or jeans rubbing the same skin daily with sweat trapped under it. Tie it looser, change where it sits, wear cotton and keep the skin dry; a sore, thick or spreading itchy patch needs a dermatologist.',
  'payal-marks-on-ankle': 'A black smudge is usually a metal stain that washes off with mild soap and water; a brown ring comes from daily rubbing; an itchy rash may be a metal allergy. Clean and dry the payal and ankle, choose lighter smooth pairs, and see a dermatologist if a rash does not settle.',
  'sindoor-mark-on-hairline': 'A dark line at the parting is usually a colour stain that fades with gentle cleaning, or a brown mark left by irritation. Wear sindoor thinly on the hair, patch test new products and use sunscreen on the hairline. Itching, flaking or hair thinning needs a dermatologist.',
